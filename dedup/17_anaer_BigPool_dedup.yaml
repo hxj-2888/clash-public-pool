@@ -355,7 +355,6 @@ proxies:
   udp: true
   alterId: 0
   cipher: auto
-  xudp: true
 - name: 英国 002
   type: vmess
   network: tcp
@@ -368,7 +367,6 @@ proxies:
   udp: true
   alterId: 0
   cipher: auto
-  xudp: true
 - name: 德国 002
   type: vless
   network: tcp
@@ -377,70 +375,8 @@ proxies:
   uuid: d8b42cd5-b149-4356-9e61-444444444444
   tls: false
   udp: true
-  xudp: true
   ws-opts:
     path: /
-- name: 美国 013
-  type: vless
-  network: xhttp
-  server: 196.240.5.35
-  port: 443
-  uuid: bc28780a-98a3-409f-9343-70bf2260f31e
-  servername: bc28780a.ferrin.uk
-  tls: true
-  udp: true
-  client-fingerprint: firefox
-  xhttp-opts:
-    mode: auto
-    path: /
-  encryption: none
-  xudp: true
-- name: 伊朗 001
-  type: vless
-  network: http
-  server: inexall.cloudvipgamefall.ir
-  port: 8080
-  uuid: e9a36535-5426-4d6d-8010-55136b0e4945
-  servername: newnexip1.nexvpnfun.com
-  tls: true
-  udp: true
-  client-fingerprint: chrome
-  http-opts:
-    headers:
-      Host:
-      - inexall.cloudvipgamefall.ir
-    method: GET
-    path:
-    - /
-- name: 巴西 001
-  type: vless
-  network: xhttp
-  server: 177.3.254.154
-  port: 443
-  uuid: 4aa54b4c-55b0-42c7-8b30-d3847a9b0dde
-  servername: vector.yoopiyo.ru
-  tls: true
-  udp: true
-  client-fingerprint: chrome
-  xhttp-opts:
-    host: vector.yoopiyo.ru
-    mode: packet-up
-    path: /api/cart/sync/
-    sc-max-each-post-bytes: 262144
-- name: 巴西 002
-  type: vless
-  network: xhttp
-  server: 179.253.95.160
-  port: 2053
-  uuid: fbbdf872-2537-4cb3-bcf8-0b754789a7c2
-  servername: streamlive.portal-guard.com
-  tls: true
-  udp: true
-  client-fingerprint: firefox
-  xhttp-opts:
-    host: streamlive.portal-guard.com
-    mode: auto
-    path: /assets/stream-7e92c4/
 - name: 巴西 003
   type: vless
   network: ws
@@ -482,20 +418,6 @@ proxies:
     headers:
       Host: v5p.sabermusic.ir
     path: /
-- name: 乌克兰 001
-  type: vless
-  network: xhttp
-  server: 193.111.204.137
-  port: 8443
-  uuid: 4aa54b4c-55b0-42c7-8b30-d3847a9b0dde
-  servername: atlas.yoopiyo.ru
-  tls: true
-  udp: true
-  client-fingerprint: chrome
-  xhttp-opts:
-    host: atlas.yoopiyo.ru
-    mode: packet-up
-    path: /api/cart/sync/
 - name: 美国 014
   type: vless
   network: ws
@@ -534,7 +456,6 @@ proxies:
   tls: true
   udp: true
   client-fingerprint: chrome
-  packet-encoding: xudp
   ws-opts:
     headers:
       Host: imaginary-warren.video-streams.org
@@ -594,7 +515,6 @@ proxies:
   tls: true
   alterId: 0
   cipher: auto
-  delay: 2301
 - name: 美国 020
   type: vmess
   network: tcp
@@ -605,7 +525,6 @@ proxies:
   tls: true
   alterId: 0
   cipher: auto
-  delay: 2240
 - name: 美国 021
   type: vmess
   network: tcp
@@ -616,7 +535,6 @@ proxies:
   tls: true
   alterId: 0
   cipher: auto
-  delay: 2946
 - name: 美国 022
   type: vmess
   network: tcp
@@ -628,7 +546,6 @@ proxies:
   tls: true
   alterId: 1
   cipher: auto
-  delay: 1431
 - name: 英国 004
   type: vmess
   network: ws
@@ -905,7 +822,6 @@ proxies:
   alterId: 0
   cipher: auto
   client-fingerprint: chrome
-  tcp: true
   ws-opts:
     headers:
       Host: 1.1.1.1
@@ -923,7 +839,6 @@ proxies:
   alterId: 0
   cipher: auto
   client-fingerprint: chrome
-  tcp: true
   ws-opts:
     headers:
       Host: 1.1.1.2
@@ -941,7 +856,6 @@ proxies:
   alterId: 0
   cipher: auto
   client-fingerprint: chrome
-  tcp: true
   ws-opts:
     headers:
       Host: 1.1.1.3
@@ -959,7 +873,6 @@ proxies:
   alterId: 0
   cipher: auto
   client-fingerprint: chrome
-  tcp: true
   ws-opts:
     headers:
       Host: 1.1.1.4
@@ -4393,15 +4306,6 @@ proxies:
     headers:
       Host: lg10.cfcdn1.xyz
     path: /A2DJOPFT
-- name: 中国 007
-  type: vmess
-  network: http
-  server: 45.121.51.103
-  port: 20715
-  uuid: f6406b6d-5487-46da-f793-46611269a306
-  skip-cert-verify: true
-  alterId: 0
-  cipher: auto
 - name: 伯利兹 013
   type: vmess
   network: ws
@@ -5691,51 +5595,6 @@ proxies:
     headers:
       Host: 34.72img.xyz
     path: /
-- name: 德国 005
-  type: vmess
-  network: http
-  server: 157.90.20.18
-  port: 443
-  uuid: 6b7cbc41-fb80-41a8-8eb6-b5bdb0e86147
-  skip-cert-verify: true
-  alterId: 0
-  cipher: auto
-- name: 德国 006
-  type: vmess
-  network: http
-  server: 5.75.168.155
-  port: 443
-  uuid: 6b7cbc41-fb80-41a8-8eb6-b5bdb0e86147
-  skip-cert-verify: true
-  alterId: 0
-  cipher: auto
-- name: 德国 007
-  type: vmess
-  network: http
-  server: 94.130.25.155
-  port: 443
-  uuid: 6b7cbc41-fb80-41a8-8eb6-b5bdb0e86147
-  skip-cert-verify: true
-  alterId: 0
-  cipher: auto
-- name: 德国 008
-  type: vmess
-  network: http
-  server: 167.235.136.155
-  port: 443
-  uuid: 6b7cbc41-fb80-41a8-8eb6-b5bdb0e86147
-  skip-cert-verify: true
-  alterId: 0
-  cipher: auto
-- name: 德国 009
-  type: vmess
-  network: http
-  server: 65.21.240.108
-  port: 443
-  uuid: 6b7cbc41-fb80-41a8-8eb6-b5bdb0e86147
-  skip-cert-verify: true
-  alterId: 0
-  cipher: auto
 - name: 捷克 005
   type: vmess
   network: ws
@@ -5749,24 +5608,6 @@ proxies:
     headers:
       Host: sg-v.sshmax.xyz
     path: /vmess
-- name: 德国 010
-  type: vmess
-  network: http
-  server: 5.75.247.192
-  port: 443
-  uuid: 6b7cbc41-fb80-41a8-8eb6-b5bdb0e86147
-  skip-cert-verify: true
-  alterId: 0
-  cipher: auto
-- name: 德国 011
-  type: vmess
-  network: http
-  server: 88.198.104.211
-  port: 443
-  uuid: 6b7cbc41-fb80-41a8-8eb6-b5bdb0e86147
-  skip-cert-verify: true
-  alterId: 0
-  cipher: auto
 - name: 美国 260
   type: vmess
   network: ws
@@ -5808,15 +5649,6 @@ proxies:
     headers:
       Host: 17v2-cdn.hyproxy.xyz
     path: /hyproxy
-- name: 俄罗斯 003
-  type: vmess
-  network: http
-  server: 176.119.159.245
-  port: 37672
-  uuid: 86b4e35c-1061-47b3-8c6c-811d1853a477
-  skip-cert-verify: true
-  alterId: 64
-  cipher: auto
 - name: 中国 010
   type: vmess
   network: ws
@@ -10183,28 +10015,6 @@ proxies:
     headers:
       Host: tr-cd.sublink-vip2.com
     path: /
-- name: 美国 430
-  type: vless
-  network: xhttp
-  server: 168.113.143.154
-  port: 443
-  uuid: 009e50a6-b6fb-30c9-1444-25f5753bbcf6
-  servername: files.myfileboxes.online
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-- name: 美国 431
-  type: vless
-  network: xhttp
-  server: 168.113.143.175
-  port: 443
-  uuid: 009e50a6-b6fb-30c9-1444-25f5753bbcf6
-  servername: docs.myboxdocs.online
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
 - name: 捷克 012
   type: vless
   network: tcp
@@ -10367,18 +10177,6 @@ proxies:
   udp: true
   tfo: false
   flow: ''
-- name: 美国 438
-  type: vless
-  network: xhttp
-  server: 104.16.75.207
-  port: 443
-  uuid: 04d630b3-4b8d-422d-b53c-99addcb13191
-  servername: v3.sub1vpn.dpdns.org
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
 - name: 巴西 023
   type: vless
   network: ws
@@ -10441,18 +10239,6 @@ proxies:
     headers:
       Host: nl5.hap-plus.ru
     path: /api/v1/events
-- name: 瑞典 010
-  type: vless
-  network: xhttp
-  server: 146.75.57.111
-  port: 443
-  uuid: 0632a4e7-d55a-4d17-a47b-9958b471be90
-  servername: cdn.akamai.steamstatic.com
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
 - name: 美国 440
   type: vless
   network: ws
@@ -10647,88 +10433,6 @@ proxies:
     headers:
       Host: uu.caroptions.ir
     path: /pgcfws-r4
-- name: 英国 050
-  type: vless
-  network: xhttp
-  server: assets.onecloudtraining.com
-  port: 443
-  uuid: 0ad875ef-b751-46e3-aa89-e1ae20e43bcc
-  servername: assets.onecloudtraining.com
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
-- name: 英国 051
-  type: vless
-  network: xhttp
-  server: download.onecloudtraining.com
-  port: 443
-  uuid: 0ad875ef-b751-46e3-aa89-e1ae20e43bcc
-  servername: download.onecloudtraining.com
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
-- name: 英国 052
-  type: vless
-  network: xhttp
-  server: fetch.onecloudtraining.com
-  port: 443
-  uuid: 0ad875ef-b751-46e3-aa89-e1ae20e43bcc
-  servername: fetch.onecloudtraining.com
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
-- name: 英国 053
-  type: vless
-  network: xhttp
-  server: us.onecloudtraining.com
-  port: 443
-  uuid: 0ad875ef-b751-46e3-aa89-e1ae20e43bcc
-  servername: us.onecloudtraining.com
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
-- name: 加拿大 018
-  type: vless
-  network: xhttp
-  server: 104.234.135.88
-  port: 443
-  uuid: 0aec6598-7fb5-44e6-bff7-a4d550117830
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-- name: 法国 009
-  type: vless
-  network: xhttp
-  server: vpnosiris-id-1.avngshop.ir
-  port: 443
-  uuid: 0c611872-b684-00a2-98b7-19ac69585e77
-  servername: office.net
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
-- name: 法国 010
-  type: vless
-  network: xhttp
-  server: vpnosiris-id-3.avngshop.ir
-  port: 443
-  uuid: 0c611872-b684-00a2-98b7-19ac69585e77
-  servername: office.net
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
 - name: 美国 446
   type: vless
   network: ws
@@ -10795,52 +10499,6 @@ proxies:
   tls: true
   udp: true
   tfo: false
-- name: 伊朗 043
-  type: vless
-  network: xhttp
-  server: v2kingshop.cfd
-  port: 443
-  uuid: 0dfbc01e-db05-4db8-b7ec-dbfa82ec5c78
-  servername: v2kingshop.cfd
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-- name: 南非 002
-  type: vless
-  network: xhttp
-  server: cpxaz1.azangooo.ir
-  port: 443
-  uuid: 0dfd64b9-3592-40dd-a73a-194a5686cdc2
-  servername: decdn3.gymyoga.ir
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-- name: 乌克兰 020
-  type: vless
-  network: xhttp
-  server: ip.wit.cluod.avngshop.ir
-  port: 443
-  uuid: 0dfd64b9-3592-40dd-a73a-194a5686cdc2
-  servername: decdn5.gymyoga.ir
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
-- name: 法国 011
-  type: vless
-  network: xhttp
-  server: vpnosiris-id-2.avngshop.ir
-  port: 443
-  uuid: 0dfd64b9-3592-40dd-a73a-194a5686cdc2
-  servername: office.net
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
 - name: 美国 450
   type: vless
   network: ws
@@ -10914,54 +10572,6 @@ proxies:
   port: 8443
   uuid: 12987712-d3ff-45ec-add7-8dca1bb0da6a
   servername: vip.zetru.nl
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
-- name: 德国 030
-  type: vless
-  network: xhttp
-  server: 5.175.249.149
-  port: 443
-  uuid: 14b48651-3738-4926-bc09-4c04e87ff80b
-  servername: static.lotussec.com
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
-- name: 德国 031
-  type: vless
-  network: xhttp
-  server: 89.144.30.154
-  port: 443
-  uuid: 14b48651-3738-4926-bc09-4c04e87ff80b
-  servername: static.lotussec.com
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
-- name: 美国 452
-  type: vless
-  network: xhttp
-  server: soskeynets.lotussec.com
-  port: 443
-  uuid: 14b48651-3738-4926-bc09-4c04e87ff80b
-  servername: static.lotussec.com
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
-- name: 美国 453
-  type: vless
-  network: xhttp
-  server: static.lotussec.com
-  port: 443
-  uuid: 14b48651-3738-4926-bc09-4c04e87ff80b
-  servername: static.lotussec.com
   skip-cert-verify: false
   tls: true
   udp: true
@@ -11385,18 +10995,6 @@ proxies:
   tls: true
   udp: true
   tfo: false
-- name: 意大利 001
-  type: vless
-  network: xhttp
-  server: 45.86.86.145
-  port: 8443
-  uuid: 1c34f8b9-7be0-49ed-a14d-c68ead03fd31
-  servername: alvetris.shtoralink.com
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
 - name: 巴西 025
   type: vless
   network: grpc
@@ -11404,42 +11002,6 @@ proxies:
   port: 443
   uuid: 1c8a8bf6-f6a6-40a4-a573-4db5010b2bd2
   servername: graphregion.cleanfoodshop.org
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
-- name: 美国 468
-  type: vless
-  network: xhttp
-  server: 199.232.245.94
-  port: 443
-  uuid: 1cbf2f56-926e-4a69-a325-d2794a22d411
-  servername: global.fastly.com
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
-- name: 美国 469
-  type: vless
-  network: xhttp
-  server: 199.232.77.215
-  port: 443
-  uuid: 1cbf2f56-926e-4a69-a325-d2794a22d411
-  servername: global.fastly.com
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
-- name: 美国 470
-  type: vless
-  network: xhttp
-  server: 199.232.78.150
-  port: 443
-  uuid: 1cbf2f56-926e-4a69-a325-d2794a22d411
-  servername: global.fastly.com
   skip-cert-verify: false
   tls: true
   udp: true
@@ -11461,16 +11023,6 @@ proxies:
     headers:
       Host: cdn-ca.skyvora.app
     path: /fqg7aacd8s
-- name: 伊朗 045
-  type: vless
-  network: xhttp
-  server: fstg.apziin.ir
-  port: 8014
-  uuid: 1d908702-d0ad-45a2-b18e-b58adaa6ec79
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
 - name: 美国 472
   type: vless
   network: ws
@@ -11529,18 +11081,6 @@ proxies:
     headers:
       Host: parsi.parsi.sbs
     path: /
-- name: 法国 013
-  type: vless
-  network: xhttp
-  server: 54a2930ba989.salzivo.ir
-  port: 443
-  uuid: 1f95dfa5-feea-461a-a33f-9e9398256643
-  servername: office.net
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
 - name: 中国 019
   type: vless
   network: ws
@@ -11617,30 +11157,6 @@ proxies:
     headers:
       Host: war.does.not.determine.who.is.right_only.who.is.left.2.0.2.6.cEphAlon.BeauTy
     path: /
-- name: 伊朗 047
-  type: vless
-  network: xhttp
-  server: tun.pannexo.ir
-  port: 2053
-  uuid: 21d557b8-36cd-4e5b-983f-e94e933001a3
-  servername: tun2.pannexo.ir
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
-- name: 伊朗 048
-  type: vless
-  network: xhttp
-  server: tun.pannexo.ir
-  port: 8181
-  uuid: 21d557b8-36cd-4e5b-983f-e94e933001a3
-  servername: tun2.pannexo.ir
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
 - name: 美国 479
   type: vless
   network: tcp
@@ -11669,18 +11185,6 @@ proxies:
     headers:
       Host: auth-api-7e527c-gw.prod-relay-65065f.workers.dev
     path: /408be874076591ed?ed=2560
-- name: 伊朗 049
-  type: vless
-  network: xhttp
-  server: s2.zynetraq.ir
-  port: 2087
-  uuid: 22c6684b-cd4f-4c8e-62e3-a17fc698471f
-  servername: s2.zynetraq.ir
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
 - name: 美国 481
   type: vless
   network: ws
@@ -11888,18 +11392,6 @@ proxies:
     headers:
       Host: multipanel-production-c923.up.railway.app
     path: /ws/2875a288-7529-e166-3946-b30bfd0a54f9
-- name: 俄罗斯 012
-  type: vless
-  network: xhttp
-  server: pl1.efv.me
-  port: 443
-  uuid: 2a30e0a3-ec32-4524-b928-5a0d44da3b1e
-  servername: pl1.efv.me
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
 - name: 美国 492
   type: vless
   network: ws
@@ -11981,18 +11473,6 @@ proxies:
   tls: true
   udp: true
   tfo: false
-- name: 哈萨克斯坦 003
-  type: vless
-  network: xhttp
-  server: 185.136.12.190
-  port: 443
-  uuid: 2cca8201-c93e-40eb-bd8a-fea4170c169e
-  servername: deu683.lackerdeu.org
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
 - name: 美国 496
   type: vless
   network: ws
@@ -12129,18 +11609,6 @@ proxies:
     headers:
       Host: candidate-res-deposit-incidents.trycloudflare.com
     path: /api/v1/status
-- name: 荷兰 029
-  type: vless
-  network: xhttp
-  server: dl.clts.ir
-  port: 443
-  uuid: 2f6e60e1-0350-4983-8e66-1eae2e399f09
-  servername: dl.clts.ir
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
 - name: 英国 056
   type: vless
   network: tcp
@@ -12148,54 +11616,6 @@ proxies:
   port: 443
   uuid: 2f96b2b2-a5f5-417b-a5c5-77e106abcd02
   servername: static.108.112.28.2.clients.your-server.de
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
-- name: 美国 503
-  type: vless
-  network: xhttp
-  server: 104.16.174.81
-  port: 8443
-  uuid: 2fad05d3-9fab-45a0-addc-3fc229673c5e
-  servername: dl1.rahetejarat.com
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
-- name: 美国 504
-  type: vless
-  network: xhttp
-  server: 172.67.158.89
-  port: 8443
-  uuid: 2fad05d3-9fab-45a0-addc-3fc229673c5e
-  servername: dl1.rahetejarat.com
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
-- name: 巴西 028
-  type: vless
-  network: xhttp
-  server: 188.114.97.2
-  port: 8443
-  uuid: 2fad05d3-9fab-45a0-addc-3fc229673c5e
-  servername: dl1.rahetejarat.com
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
-- name: 巴西 029
-  type: vless
-  network: xhttp
-  server: 188.114.97.8
-  port: 8443
-  uuid: 2fad05d3-9fab-45a0-addc-3fc229673c5e
-  servername: dl1.rahetejarat.com
   skip-cert-verify: false
   tls: true
   udp: true
@@ -12217,18 +11637,6 @@ proxies:
     headers:
       Host: mos.rfiksma.top
     path: /
-- name: 美国 506
-  type: vless
-  network: xhttp
-  server: 199.232.78.160
-  port: 443
-  uuid: 30ed2f7b-35c1-49ca-8d9f-687983382360
-  servername: www.firefox.com
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
 - name: 伊朗 051
   type: vless
   network: ws
@@ -12271,17 +11679,6 @@ proxies:
   udp: true
   tfo: false
   flow: xtls-rprx-vision
-- name: 美国 507
-  type: vless
-  network: xhttp
-  server: 48.103.157.91
-  port: 443
-  uuid: 33657c78-c983-4a68-99cc-1758dfe42bf6
-  servername: mama5a.baklajann.ru
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
 - name: 加拿大 019
   type: vless
   network: ws
@@ -12314,18 +11711,6 @@ proxies:
     headers:
       Host: ghaymah-3482-proxy.1w-allw-eb-2.workers.dev
     path: /vless
-- name: 美国 509
-  type: vless
-  network: xhttp
-  server: 206.71.158.124
-  port: 443
-  uuid: 3536e1fa-0850-44d1-b123-925ce12476cf
-  servername: dey.lnmarketplace.net
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
 - name: 巴西 030
   type: vless
   network: tcp
@@ -12388,54 +11773,6 @@ proxies:
   tls: true
   udp: true
   tfo: false
-- name: 法国 014
-  type: vless
-  network: xhttp
-  server: ipfaast1.kingmna.com
-  port: 443
-  uuid: 3921ead0-84a9-4ea6-8e1c-e15510bd67e5
-  servername: office.net
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
-- name: 法国 015
-  type: vless
-  network: xhttp
-  server: ipfaast2.kingmna.com
-  port: 443
-  uuid: 3921ead0-84a9-4ea6-8e1c-e15510bd67e5
-  servername: office.net
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
-- name: 法国 016
-  type: vless
-  network: xhttp
-  server: ipfaast3.kingmna.com
-  port: 443
-  uuid: 3921ead0-84a9-4ea6-8e1c-e15510bd67e5
-  servername: office.net
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
-- name: 法国 017
-  type: vless
-  network: xhttp
-  server: ipfaast5.kingmna.com
-  port: 443
-  uuid: 3921ead0-84a9-4ea6-8e1c-e15510bd67e5
-  servername: office.net
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
 - name: 巴西 032
   type: vless
   network: tcp
@@ -12479,18 +11816,6 @@ proxies:
     headers:
       Host: wallweb-39fb-web-5686cfaf.hosted.cumin.dev
     path: /vless
-- name: 土耳其 004
-  type: vless
-  network: xhttp
-  server: de2.relayhub.icu
-  port: 8443
-  uuid: 3a4a4cef-d1b9-4b7e-9f92-038208791fb9
-  servername: de2.relayhub.icu
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
 - name: 美国 512
   type: vless
   network: ws
@@ -12507,18 +11832,6 @@ proxies:
     headers:
       Host: hidden-glacier-c2dd-production.up.railway.app
     path: /ws/3b4fb8d7-e166-93b1-55e5-076250c77a19
-- name: 伊朗 053
-  type: vless
-  network: xhttp
-  server: 212.80.9.143
-  port: 2087
-  uuid: 3c100886-f0c3-49da-9b0d-626201511d35
-  servername: sos.zompen.ir
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
 - name: 美国 513
   type: vless
   network: ws
@@ -12638,30 +11951,6 @@ proxies:
   tls: true
   udp: true
   tfo: false
-- name: 美国 517
-  type: vless
-  network: xhttp
-  server: 104.16.7.70
-  port: 443
-  uuid: 406d8436-0eb9-4eb2-84fb-960e076ffba6
-  servername: de.xn--q9jyb4c.online
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
-- name: 荷兰 031
-  type: vless
-  network: xhttp
-  server: 45.130.125.160
-  port: 443
-  uuid: 406d8436-0eb9-4eb2-84fb-960e076ffba6
-  servername: de.lezzatzone.ir
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
 - name: 德国 037
   type: vless
   network: tcp
@@ -12791,42 +12080,6 @@ proxies:
   tls: true
   udp: true
   tfo: false
-- name: 美国 520
-  type: vless
-  network: xhttp
-  server: 143.246.202.102
-  port: 8010
-  uuid: 43875cea-4940-4e9c-8362-b3858171968f
-  servername: ch2.skskks.top
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
-- name: 英国 060
-  type: vless
-  network: xhttp
-  server: 31.76.30.224
-  port: 8010
-  uuid: 43875cea-4940-4e9c-8362-b3858171968f
-  servername: fi1.detectivegame.world
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
-- name: 英国 061
-  type: vless
-  network: xhttp
-  server: 31.76.30.253
-  port: 8010
-  uuid: 43875cea-4940-4e9c-8362-b3858171968f
-  servername: fi2.detectivegame.world
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
 - name: 德国 038
   type: vless
   network: tcp
@@ -12993,18 +12246,6 @@ proxies:
     headers:
       Host: myapp-production-29caa70c.up.railway.app
     path: /api/v2/telemetry/stream/df167dae-b277-44fa-aa4a-774b1e40e06b?ed=2560
-- name: 伊朗 055
-  type: vless
-  network: xhttp
-  server: 94.241.172.107
-  port: 443
-  uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
-  servername: 94.241.172.107
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
 - name: 美国 531
   type: vless
   network: ws
@@ -13248,40 +12489,6 @@ proxies:
   tls: true
   udp: true
   tfo: false
-- name: 法国 021
-  type: vless
-  network: xhttp
-  server: ipv44.zedmodeonfu.cyou
-  port: 443
-  uuid: 4abc0bd1-3eac-4715-b248-c77418a0c8a1
-  servername: grok.com
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
-- name: 巴西 033
-  type: vless
-  network: xhttp
-  server: 201.8.87.57
-  port: 2053
-  uuid: 4afb90bf-2c5a-4268-8860-84b4b071655d
-  servername: media.flagmanvpn.com
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-- name: 美国 535
-  type: vless
-  network: xhttp
-  server: 45.66.160.9
-  port: 443
-  uuid: 4afb90bf-2c5a-4268-8860-84b4b071655d
-  servername: streamfin.portal-guard.com
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
 - name: 伊朗 059
   type: vless
   network: tcp
@@ -13466,18 +12673,6 @@ proxies:
   tls: true
   udp: true
   tfo: false
-- name: 德国 042
-  type: vless
-  network: xhttp
-  server: host.taghvimtime.ir
-  port: 8443
-  uuid: 501dd094-eb7e-4c52-9457-04333cc04744
-  servername: host.taghvimtime.ir
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
 - name: 美国 544
   type: vless
   network: ws
@@ -14170,18 +13365,6 @@ proxies:
   tls: true
   udp: true
   tfo: false
-- name: 美国 573
-  type: vless
-  network: xhttp
-  server: 216.24.57.18
-  port: 443
-  uuid: 61e9023c-0217-4bc1-baf4-582d4c1778e3
-  servername: decdn3.gymyoga.ir
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
 - name: 中国 022
   type: vless
   network: ws
@@ -14305,18 +13488,6 @@ proxies:
     headers:
       Host: nbhhh.mrcool.kdns.fr
     path: /
-- name: 巴西 039
-  type: vless
-  network: xhttp
-  server: cdn83.valdino.ir
-  port: 2083
-  uuid: 65dc1429-1d09-4392-8480-008f72b1a8e2
-  servername: cdn.altheora.ir
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
 - name: 英国 065
   type: vless
   network: tcp
@@ -14324,28 +13495,6 @@ proxies:
   port: 443
   uuid: 666821a2-5c3d-0001-a56f-5a3a562d7324
   servername: szqbx-ru-77dc.my-fade.cloud
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
-- name: 白俄罗斯 001
-  type: vless
-  network: xhttp
-  server: 185.66.68.201
-  port: 8080
-  uuid: 669b15b9-a618-47a6-ab0b-6210767ba6fd
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-- name: 美国 578
-  type: vless
-  network: xhttp
-  server: ip1.avngshop.ir
-  port: 443
-  uuid: 66d4ea4d-e5dd-4c5f-aae3-ff6af5180656
-  servername: decdn3.gymyoga.ir
   skip-cert-verify: false
   tls: true
   udp: true
@@ -14379,16 +13528,6 @@ proxies:
     headers:
       Host: ca.adobe-connect.top
     path: /
-- name: 荷兰 034
-  type: vless
-  network: xhttp
-  server: 194.120.116.157
-  port: 35551
-  uuid: 69794ea1-58df-4a7c-b41b-8e5d2f5ca6d6
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
 - name: 美国 580
   type: vless
   network: ws
@@ -14532,19 +13671,6 @@ proxies:
   tls: true
   udp: true
   tfo: false
-- name: 美国 585
-  type: vless
-  network: xhttp
-  server: holand.nexavps.ir
-  port: 443
-  uuid: 72b8fcc1-d767-4c83-9009-8516a7f63db6
-  servername: holand.nexavps.ir.
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
 - name: 立陶宛 003
   type: vless
   network: tcp
@@ -15021,66 +14147,6 @@ proxies:
     headers:
       Host: morning-sound-6fa2-ppal03.tinemo7285.workers.dev
     path: /?ed=2560
-- name: 日本 011
-  type: vless
-  network: xhttp
-  server: 103.27.157.212
-  port: 8443
-  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
-  servername: de1.relaysurf.icu
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
-- name: 美国 603
-  type: vless
-  network: xhttp
-  server: 132.243.65.76
-  port: 8443
-  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
-  servername: ee2.relaysurf.icu
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
-- name: 美国 604
-  type: vless
-  network: xhttp
-  server: 185.241.211.36
-  port: 8443
-  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
-  servername: us2.relayhub.icu
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
-- name: 英国 068
-  type: vless
-  network: xhttp
-  server: 31.77.30.169
-  port: 8443
-  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
-  servername: ee1.relayhub.icu
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
-- name: 丹麦 008
-  type: vless
-  network: xhttp
-  server: 87.58.201.152
-  port: 8443
-  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
-  servername: nl1.relayhub.icu
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
 - name: 日本 012
   type: vless
   network: tcp
@@ -15091,18 +14157,6 @@ proxies:
   tls: true
   udp: true
   tfo: false
-- name: 美国 605
-  type: vless
-  network: xhttp
-  server: dl.bluemusic.us.ci
-  port: 2087
-  uuid: 7f63f25e-ebda-4768-815d-53316d8fba5e
-  servername: dl.bluenetdm.dpdns.org
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
 - name: 美国 606
   type: vless
   network: ws
@@ -15438,18 +14492,6 @@ proxies:
     headers:
       Host: aged-leaf-04aa-ppal03.midosib237.workers.dev
     path: /?ed=2560
-- name: 美国 626
-  type: vless
-  network: xhttp
-  server: 199.232.78.143
-  port: 443
-  uuid: 854860c4-b5e8-453c-a047-90d451fe9c58
-  servername: default.ssl.fastly.net
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
 - name: 美国 627
   type: vless
   network: ws
@@ -15487,16 +14529,6 @@ proxies:
   server: 213.182.213.242
   port: 8080
   uuid: 86e8ed47-229c-46b3-9065-c0bad5ff9433
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-- name: 伊朗 068
-  type: vless
-  network: xhttp
-  server: fsst.zfastpro.ir
-  port: 8012
-  uuid: 8706c62e-bde2-4293-a0aa-ecbd04f2f690
   skip-cert-verify: false
   tls: true
   udp: true
@@ -15592,29 +14624,6 @@ proxies:
   tls: true
   udp: true
   tfo: false
-- name: 美国 629
-  type: vless
-  network: xhttp
-  server: ip1.fastt.ir
-  port: 2096
-  uuid: 8bcdddb3-3154-49e1-ab64-1998e1131c02
-  servername: commm.varzeshfotsal.ir
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-- name: 美国 630
-  type: vless
-  network: xhttp
-  server: b2n.ir
-  port: 2087
-  uuid: 8c561eb2-f643-49ce-b5b6-81690ec268c0
-  servername: fish.kaftarkakolbesarwifi.ir
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
 - name: 法国 023
   type: vless
   network: grpc
@@ -15681,16 +14690,6 @@ proxies:
   server: sca20.exodnsdir.xyz
   port: 8880
   uuid: 8dc7722c-2767-4eea-a28b-2f8daacc07e3
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-- name: 美国 631
-  type: vless
-  network: xhttp
-  server: Spd-mynames.global.ssl.fastly.net
-  port: 80
-  uuid: 8e378a41-d5e1-427a-aaf8-30190d4be0a0
   skip-cert-verify: false
   tls: true
   udp: true
@@ -15778,16 +14777,6 @@ proxies:
   tfo: false
   client-fingerprint: chrome
   flow: xtls-rprx-vision
-- name: 美国 634
-  type: vless
-  network: xhttp
-  server: openai.com
-  port: 8880
-  uuid: 91a32c70-7a90-42ca-94d5-cd44b98cd262
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
 - name: 爱尔兰 005
   type: vless
   network: tcp
@@ -15914,17 +14903,6 @@ proxies:
   tls: true
   udp: true
   tfo: false
-- name: 印度 005
-  type: vless
-  network: xhttp
-  server: 199.232.20.113
-  port: 443
-  uuid: 93761b91-be43-4f3f-af40-65ea34d3eae2
-  servername: community.fastly.steamstatic.com
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
 - name: 美国 636
   type: vless
   network: ws
@@ -15977,18 +14955,6 @@ proxies:
   port: 443
   uuid: 95f85937-7b95-45c4-8d69-95da6a978569
   servername: dl.megadrishto.com
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
-- name: 荷兰 040
-  type: vless
-  network: xhttp
-  server: 45.130.125.158
-  port: 443
-  uuid: 965fef48-24c7-4727-b51e-6d3b2b8873c8
-  servername: mahsa97.manhamunamkeyeruz.ir
   skip-cert-verify: false
   tls: true
   udp: true
@@ -16092,17 +15058,6 @@ proxies:
     headers:
       Host: uk.safebridge.ir
     path: /
-- name: 美国 641
-  type: vless
-  network: xhttp
-  server: 104.17.107.134
-  port: 8443
-  uuid: 99c3a53c-28b3-463f-89d7-63f04505eb32
-  servername: www.66913.ir
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
 - name: 美国 642
   type: vless
   network: ws
@@ -16266,18 +15221,6 @@ proxies:
     headers:
       Host: tsaj-production-9b39.up.railway.app
     path: /vl-ws
-- name: 罗马尼亚 009
-  type: vless
-  network: xhttp
-  server: 178.250.187.122
-  port: 443
-  uuid: 9d8bab78-bd7d-44e9-a5c4-75a71a6d5826
-  servername: velaroorts.ir
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
 - name: 瑞士 009
   type: vless
   network: tcp
@@ -16334,18 +15277,6 @@ proxies:
     headers:
       Host: muddy-sun-f05e-ppal03.nakojof452.workers.dev
     path: /?ed=2560
-- name: 美国 653
-  type: vless
-  network: xhttp
-  server: 104.18.152.233
-  port: 443
-  uuid: 9f135709-60a1-4a9b-b31c-78d326d8752a
-  servername: www.middle.cc.cd
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
 - name: 德国 064
   type: vless
   network: tcp
@@ -16430,18 +15361,6 @@ proxies:
     headers:
       Host: alfi.yas-nowin.ir
     path: /?ed=2048
-- name: 美国 657
-  type: vless
-  network: xhttp
-  server: 199.232.237.245
-  port: 443
-  uuid: AlfredConfig
-  servername: global.fastly.com
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
 - name: 荷兰 042
   type: vless
   network: ws
@@ -16458,48 +15377,6 @@ proxies:
     headers:
       Host: alfi.yas-nowin.ir
     path: /?ed=2048
-- name: 美国 658
-  type: vless
-  network: xhttp
-  server: 151.101.129.57
-  port: 80
-  uuid: InternetAzadRobot-AliKiller
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-- name: 美国 659
-  type: vless
-  network: xhttp
-  server: 151.101.1.57
-  port: 80
-  uuid: InternetAzadRobot
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-- name: 美国 660
-  type: vless
-  network: xhttp
-  server: fastly.com
-  port: 80
-  uuid: InternetAzadRobot
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-- name: 德国 065
-  type: vless
-  network: xhttp
-  server: 31.185.108.84
-  port: 443
-  uuid: Daredevil_404
-  servername: daredevil2.manufacturingcity.ir
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
 - name: 德国 066
   type: vless
   network: tcp
@@ -16510,42 +15387,6 @@ proxies:
   tls: true
   udp: true
   tfo: false
-- name: 美国 661
-  type: vless
-  network: xhttp
-  server: 8.47.69.100
-  port: 443
-  uuid: Daredevil_404
-  servername: daredevil2.manufacturingcity.ir
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
-- name: 德国 067
-  type: vless
-  network: xhttp
-  server: 94.237.83.139
-  port: 443
-  uuid: V2XNET-V2XNET
-  servername: 3x-ui-upgrade2.seenode.app
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
-- name: 美国 662
-  type: vless
-  network: xhttp
-  server: 192.0.54.181
-  port: 443
-  uuid: V2XNET
-  servername: fierce-meadow-1087.de.deplexo.com
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
 - name: 美国 663
   type: vless
   network: tcp
@@ -16652,18 +15493,6 @@ proxies:
     headers:
       Host: wallweb-a214.acq.lat
     path: /vless
-- name: 美国 667
-  type: vless
-  network: xhttp
-  server: 153.52.255.5
-  port: 443
-  uuid: a3396eaf-ef72-42a4-b758-75e85366c83a
-  servername: web-production-7db15763.up.railway.app
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
 - name: 美国 668
   type: vless
   network: ws
@@ -16694,28 +15523,6 @@ proxies:
     headers:
       Host: polished-limit-deb9-ppal03.latopi8673.workers.dev
     path: /?ed=2560
-- name: 伊朗 074
-  type: vless
-  network: xhttp
-  server: 91.98.96.161
-  port: 10034
-  uuid: a44417af-3be2-4ae4-aceb-3286e3910f02
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-- name: 英国 074
-  type: vless
-  network: xhttp
-  server: es1.efv.me
-  port: 443
-  uuid: a44e64bc-72fb-41e6-97ac-54ab1b97d7b9
-  servername: es1.efv.me
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
 - name: 美国 670
   type: vless
   network: ws
@@ -16769,69 +15576,6 @@ proxies:
     headers:
       Host: war.does.not.determine.who.is.right_only.who.is.left.2.0.2.6.cEphAlon.BeauTy
     path: /
-- name: 中国 024
-  type: vless
-  network: xhttp
-  server: 01--ir.napsternetx.ir
-  port: 1014
-  uuid: a8d41546-37ba-4be7-b466-a6b4075650ca
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-- name: 中国 025
-  type: vless
-  network: xhttp
-  server: 04--gr.napsternetx.ir
-  port: 999
-  uuid: a8d41546-37ba-4be7-b466-a6b4075650ca
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-- name: 中国 026
-  type: vless
-  network: xhttp
-  server: dubai.napsternetx.ir
-  port: 1008
-  uuid: a8d41546-37ba-4be7-b466-a6b4075650ca
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-- name: 中国 027
-  type: vless
-  network: xhttp
-  server: hyz.napsternetx.ir
-  port: 1017
-  uuid: a8d41546-37ba-4be7-b466-a6b4075650ca
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-- name: 荷兰 043
-  type: vless
-  network: xhttp
-  server: 45.130.125.6
-  port: 443
-  uuid: ac006062-f051-43c6-bd4c-f409285c8635
-  servername: germany4.alibaba1405.org
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
-- name: 加拿大 022
-  type: vless
-  network: xhttp
-  server: url.valuenethealth.ir
-  port: 443
-  uuid: ac88a344-1b86-0372-ca31-ab403f46ec85
-  servername: sni.valuenethealth.ir
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
 - name: 伊朗 075
   type: vless
   network: tcp
@@ -17069,18 +15813,6 @@ proxies:
   tls: true
   udp: true
   tfo: false
-- name: 俄罗斯 022
-  type: vless
-  network: xhttp
-  server: 95.129.234.108
-  port: 8443
-  uuid: b229d38c-35ec-4a0b-9c86-8fceba243d6c
-  servername: hazel-beacon.cdn.cachefleet.com
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
 - name: 伊朗 077
   type: vless
   network: tcp
@@ -17148,18 +15880,6 @@ proxies:
     headers:
       Host: shazam.wbciran.com
     path: /u7HtaBd
-- name: 瑞典 015
-  type: vless
-  network: xhttp
-  server: 146.75.57.238
-  port: 443
-  uuid: b59d913d-e686-4e89-b37b-00b56de6f7ba
-  servername: cdn.akamai.steamstatic.com
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
 - name: 德国 070
   type: vless
   network: tcp
@@ -17207,16 +15927,6 @@ proxies:
     headers:
       Host: up.code-academy.ir
     path: /?ed=2048
-- name: 美国 683
-  type: vless
-  network: xhttp
-  server: 23.235.33.98
-  port: 80
-  uuid: b742d8e7-ed7d-4f7d-bb16-bf49bdb4cb44
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
 - name: 美国 684
   type: vless
   network: tcp
@@ -17273,41 +15983,6 @@ proxies:
     headers:
       Host: freenettunneling.sahanwickraramasinghe.tech
     path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
-- name: 美国 686
-  type: vless
-  network: xhttp
-  server: 196.240.4.34
-  port: 443
-  uuid: bc28780a-98a3-409f-9343-70bf2260f31e
-  servername: bc28780a.ferrin.uk
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
-- name: 美国 687
-  type: vless
-  network: xhttp
-  server: 196.240.7.7
-  port: 443
-  uuid: bc28780a-98a3-409f-9343-70bf2260f31e
-  servername: bc28780a.ferrin.uk
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
-- name: 美国 688
-  type: vless
-  network: xhttp
-  server: 196.240.7.9
-  port: 443
-  uuid: bc28780a-98a3-409f-9343-70bf2260f31e
-  servername: bc28780a.ferrin.uk
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
 - name: 英国 075
   type: vless
   network: tcp
@@ -17532,18 +16207,6 @@ proxies:
     headers:
       Host: ghaymah-bf4d-proxy.1w-allw-eb-2.workers.dev
     path: /vless
-- name: 欧洲 006
-  type: vless
-  network: xhttp
-  server: 193.148.253.228
-  port: 443
-  uuid: bfa64ad8-5318-405f-a715-06d5b3479681
-  servername: mama7a.baklajann.ru
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
 - name: 美国 700
   type: vless
   network: ws
@@ -17598,30 +16261,6 @@ proxies:
     headers:
       Host: aizen-panel-production.up.railway.app
     path: /stream/1ef3def6-064f-4eb8-9624-7dd6f29dff72?ed=2560
-- name: 伊朗 080
-  type: vless
-  network: xhttp
-  server: fatht.netbazshop.ir
-  port: 2083
-  uuid: c4b5963f-0767-4f89-bcd9-8cc1a980b4a9
-  servername: ssl.netbazshop.ir
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
-- name: 德国 073
-  type: vless
-  network: xhttp
-  server: kala.fortresshost.ir
-  port: 443
-  uuid: c60cd62f-8dc5-415f-826b-abb7856027d1
-  servername: kala.fortresshost.ir
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
 - name: 日本 014
   type: vless
   network: ws
@@ -17637,66 +16276,6 @@ proxies:
     headers:
       Host: pan1.global.ssl.fastly.net
     path: /
-- name: 美国 702
-  type: vless
-  network: xhttp
-  server: files.pythonhosted.org
-  port: 80
-  uuid: c890cd6d-45dc-4389-bffd-d1e8fe4d2852
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-- name: 美国 703
-  type: vless
-  network: xhttp
-  server: github.githubassets.com
-  port: 80
-  uuid: c890cd6d-45dc-4389-bffd-d1e8fe4d2852
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-- name: 美国 704
-  type: vless
-  network: xhttp
-  server: pypi.org
-  port: 80
-  uuid: c890cd6d-45dc-4389-bffd-d1e8fe4d2852
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-- name: 美国 705
-  type: vless
-  network: xhttp
-  server: raw.githubusercontent.com
-  port: 80
-  uuid: c890cd6d-45dc-4389-bffd-d1e8fe4d2852
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-- name: 美国 706
-  type: vless
-  network: xhttp
-  server: rubygems.org
-  port: 80
-  uuid: c890cd6d-45dc-4389-bffd-d1e8fe4d2852
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-- name: 美国 707
-  type: vless
-  network: xhttp
-  server: s.vnexjet.ir
-  port: 2020
-  uuid: c890cd6d-45dc-4389-bffd-d1e8fe4d2852
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
 - name: 美国 708
   type: vless
   network: tcp
@@ -17749,18 +16328,6 @@ proxies:
     headers:
       Host: mild-wolf.nyc.boxd.sh
     path: /api
-- name: 伊朗 081
-  type: vless
-  network: xhttp
-  server: 31.57.24.177
-  port: 443
-  uuid: c934b37d-f794-4b7d-a590-13f736ea5cab
-  servername: slv04.subsconnect.com
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
 - name: 美国 712
   type: vless
   network: ws
@@ -17818,16 +16385,6 @@ proxies:
     headers:
       Host: max-gb1.global.ssl.fastly.net
     path: /
-- name: 中国 028
-  type: vless
-  network: xhttp
-  server: cf-mci.coixconqwe1.ir
-  port: 2086
-  uuid: cbc5c74f-95f8-4c52-835c-c6e3429cb9f4
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
 - name: 美国 715
   type: vless
   network: tcp
@@ -17926,18 +16483,6 @@ proxies:
   tfo: false
   client-fingerprint: chrome
   flow: xtls-rprx-vision
-- name: 斯洛伐克 001
-  type: vless
-  network: xhttp
-  server: dwgurq.whitechannel-x1-cdn.ru
-  port: 443
-  uuid: cdf82f01-e04f-4bdc-aab9-47a8e7fe06b4
-  servername: dwgurq.whitechannel-x1-cdn.ru
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
 - name: 美国 722
   type: vless
   network: ws
@@ -18413,30 +16958,6 @@ proxies:
   ws-opts:
     headers:
       Host: lucky-cell-d20c.78-107.workers.dev
-- name: 荷兰 047
-  type: vless
-  network: xhttp
-  server: 45.88.176.223
-  port: 443
-  uuid: d73e3cdc-a80b-4e73-a11b-cc467d7a84f8
-  servername: m.yourvibe.my
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
-- name: 美国 746
-  type: vless
-  network: xhttp
-  server: xnforo.ir
-  port: 8443
-  uuid: d85711cf-c5f5-4166-8000-25958322b13f
-  servername: sausage.esmbegudota.ir
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
 - name: 美国 747
   type: vless
   network: ws
@@ -18625,18 +17146,6 @@ proxies:
   tfo: false
   client-fingerprint: chrome
   flow: xtls-rprx-vision
-- name: 德国 077
-  type: vless
-  network: xhttp
-  server: freeiran.lookanet.app
-  port: 443
-  uuid: ddb4b81b-3c9d-43b9-b854-372cfb5f2bd3
-  servername: ssd-hardcore.esportplusnews.top
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
 - name: 德国 078
   type: vless
   network: tcp
@@ -18704,18 +17213,6 @@ proxies:
     headers:
       Host: auth-api-7e527c-gw.prod-relay-65065f.workers.dev
     path: /408be874076591ed?ed=2560
-- name: 美国 759
-  type: vless
-  network: xhttp
-  server: render.com
-  port: 443
-  uuid: e328b4a8-ccb7-49f0-a471-f0bd0502c04d
-  servername: us-cdn.nexavps.com.tr
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
 - name: 日本 015
   type: vless
   network: grpc
@@ -18726,18 +17223,6 @@ proxies:
   tls: true
   udp: true
   tfo: false
-- name: 美国 760
-  type: vless
-  network: xhttp
-  server: 185.203.4.218
-  port: 443
-  uuid: e3ec2866-96cd-4cc3-86c9-e7336ea2fbc2
-  servername: ger-04.hello-there.ru
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
 - name: 伊朗 088
   type: vless
   network: tcp
@@ -19219,18 +17704,6 @@ proxies:
   tfo: false
   client-fingerprint: chrome
   flow: xtls-rprx-vision
-- name: 美国 784
-  type: vless
-  network: xhttp
-  server: 167.82.76.31
-  port: 443
-  uuid: e86d9264-a736-46c3-adcc-f5f0cc088a72
-  servername: default.ssl.fastly.net
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
 - name: 美国 785
   type: vless
   network: tcp
@@ -19302,16 +17775,6 @@ proxies:
     headers:
       Host: YjF03nNq0B.sOlEnTrAa.InFo
     path: /?TELEGRAM-MARAMBASHI_MARAMBASHI_MARAMBASHI_MARAMBASHI_MARAMBASHI?ed=2048
-- name: 中国 030
-  type: vless
-  network: xhttp
-  server: 01-grnet.napsternetx.ir
-  port: 1007
-  uuid: e9e5e3e4-13e3-48a4-81ca-712d8d6420a3
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
 - name: 美国 790
   type: vless
   network: ws
@@ -19390,17 +17853,6 @@ proxies:
     headers:
       Host: round-truth-4e97-ppal03.vegasow726.workers.dev
     path: /?ed=2560
-- name: 荷兰 050
-  type: vless
-  network: xhttp
-  server: 185.132.55.139
-  port: 443
-  uuid: ec25f1e3-9a28-4222-ab0e-1f2d8ac8d426
-  servername: 185.132.55.139
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
 - name: 美国 795
   type: vless
   network: ws
@@ -19604,16 +18056,6 @@ proxies:
     headers:
       Host: blue-fog-bc9c.seyed-arash.workers.dev
     path: /eyJqdW5rIjoiZVE5MVBWYlpVZ2siLCJwcm90b2NvbCI6InZsIiwibW9kZSI6InByb3h5aXAiLCJwYW5lbElQcyI6WyI4OS41OC40MC4xNzciXX0=
-- name: 伊朗 090
-  type: vless
-  network: xhttp
-  server: 31.57.185.189
-  port: 443
-  uuid: f3550e69-15fa-48aa-a182-1778175b57e2
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
 - name: 澳大利亚 013
   type: vless
   network: ws
@@ -19630,16 +18072,6 @@ proxies:
     headers:
       Host: botw.ircloud.space
     path: /ss
-- name: 美国 806
-  type: vless
-  network: xhttp
-  server: 199.232.78.159
-  port: 80
-  uuid: f47c506e-9b4a-41ce-a07c-ef084c16468c
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
 - name: 德国 084
   type: vless
   network: ws
@@ -19656,18 +18088,6 @@ proxies:
     headers:
       Host: mh.sudonetwork.com
     path: /?ed=2560
-- name: 德国 085
-  type: vless
-  network: xhttp
-  server: www.tgju.org
-  port: 443
-  uuid: f4e1ae51-3b3d-48b5-ae26-dd71bd4af38a
-  servername: 1Z6i1nhm.85858569.Xyz
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
 - name: 德国 086
   type: vless
   network: tcp
@@ -19964,14 +18384,9 @@ proxy-groups:
   - 瑞士 002
   - 英国 002
   - 德国 002
-  - 美国 013
-  - 伊朗 001
-  - 巴西 001
-  - 巴西 002
   - 巴西 003
   - 中国 001
   - 伊朗 002
-  - 乌克兰 001
   - 美国 014
   - 瑞典 002
   - 美国 015
@@ -20261,7 +18676,6 @@ proxy-groups:
   - 伯利兹 012
   - 美国 190
   - 英国 008
-  - 中国 007
   - 伯利兹 013
   - 美国 191
   - 美国 192
@@ -20356,18 +18770,10 @@ proxy-groups:
   - 美国 257
   - 美国 258
   - 美国 259
-  - 德国 005
-  - 德国 006
-  - 德国 007
-  - 德国 008
-  - 德国 009
   - 捷克 005
-  - 德国 010
-  - 德国 011
   - 美国 260
   - 中国 009
   - 美国 261
-  - 俄罗斯 003
   - 中国 010
   - 捷克 006
   - 美国 262
@@ -20758,8 +19164,6 @@ proxy-groups:
   - 俄罗斯 011
   - 德国 024
   - 美国 429
-  - 美国 430
-  - 美国 431
   - 捷克 012
   - 荷兰 016
   - 伊朗 035
@@ -20773,12 +19177,10 @@ proxy-groups:
   - 美国 436
   - 美国 437
   - 伊朗 037
-  - 美国 438
   - 巴西 023
   - 美国 439
   - 德国 025
   - 保加利亚 001
-  - 瑞典 010
   - 美国 440
   - 美国 441
   - 美国 442
@@ -20794,32 +19196,17 @@ proxy-groups:
   - 荷兰 020
   - 德国 026
   - 美国 445
-  - 英国 050
-  - 英国 051
-  - 英国 052
-  - 英国 053
-  - 加拿大 018
-  - 法国 009
-  - 法国 010
   - 美国 446
   - 美国 447
   - 美国 448
   - 美国 449
   - 德国 027
-  - 伊朗 043
-  - 南非 002
-  - 乌克兰 020
-  - 法国 011
   - 美国 450
   - 美国 451
   - 德国 028
   - 巴西 024
   - 伊朗 044
   - 德国 029
-  - 德国 030
-  - 德国 031
-  - 美国 452
-  - 美国 453
   - 荷兰 021
   - 美国 454
   - 德国 032
@@ -20851,28 +19238,19 @@ proxy-groups:
   - 波兰 005
   - 法国 012
   - 荷兰 027
-  - 意大利 001
   - 巴西 025
-  - 美国 468
-  - 美国 469
-  - 美国 470
   - 美国 471
-  - 伊朗 045
   - 美国 472
   - 伊朗 046
   - 美国 473
   - 美国 474
-  - 法国 013
   - 中国 019
   - 美国 475
   - 美国 476
   - 美国 477
   - 美国 478
-  - 伊朗 047
-  - 伊朗 048
   - 美国 479
   - 美国 480
-  - 伊朗 049
   - 美国 481
   - 美国 482
   - 美国 483
@@ -20887,14 +19265,12 @@ proxy-groups:
   - 美国 489
   - 美国 490
   - 美国 491
-  - 俄罗斯 012
   - 美国 492
   - 美国 493
   - 美国 494
   - 美国 495
   - 澳大利亚 012
   - 伊朗 050
-  - 哈萨克斯坦 003
   - 美国 496
   - 美国 497
   - 巴西 027
@@ -20905,36 +19281,22 @@ proxy-groups:
   - 美国 501
   - 德国 034
   - 美国 502
-  - 荷兰 029
   - 英国 056
-  - 美国 503
-  - 美国 504
-  - 巴西 028
-  - 巴西 029
   - 美国 505
-  - 美国 506
   - 伊朗 051
   - 英国 057
   - 英国 058
-  - 美国 507
   - 加拿大 019
   - 美国 508
-  - 美国 509
   - 巴西 030
   - 巴西 031
   - 伊朗 052
   - 美国 510
   - 德国 035
-  - 法国 014
-  - 法国 015
-  - 法国 016
-  - 法国 017
   - 巴西 032
   - 美国 511
   - 加拿大 020
-  - 土耳其 004
   - 美国 512
-  - 伊朗 053
   - 美国 513
   - 美国 514
   - 泰国 002
@@ -20944,8 +19306,6 @@ proxy-groups:
   - 立陶宛 001
   - 德国 036
   - 美国 516
-  - 美国 517
-  - 荷兰 031
   - 德国 037
   - 马来西亚 002
   - 法国 018
@@ -20956,9 +19316,6 @@ proxy-groups:
   - 伊朗 054
   - 日本 010
   - 中国 020
-  - 美国 520
-  - 英国 060
-  - 英国 061
   - 德国 038
   - 美国 521
   - 美国 522
@@ -20970,7 +19327,6 @@ proxy-groups:
   - 美国 528
   - 美国 529
   - 美国 530
-  - 伊朗 055
   - 美国 531
   - 英国 062
   - 荷兰 032
@@ -20989,9 +19345,6 @@ proxy-groups:
   - 美国 533
   - 美国 534
   - 俄罗斯 013
-  - 法国 021
-  - 巴西 033
-  - 美国 535
   - 伊朗 059
   - 美国 536
   - 美国 537
@@ -21006,7 +19359,6 @@ proxy-groups:
   - 美国 541
   - 美国 542
   - 美国 543
-  - 德国 042
   - 美国 544
   - 美国 545
   - 美国 546
@@ -21055,7 +19407,6 @@ proxy-groups:
   - 法国 022
   - 美国 572
   - 以色列 004
-  - 美国 573
   - 中国 022
   - 中国 023
   - 美国 574
@@ -21065,13 +19416,9 @@ proxy-groups:
   - 伊朗 064
   - 美国 576
   - 美国 577
-  - 巴西 039
   - 英国 065
-  - 白俄罗斯 001
-  - 美国 578
   - 伊朗 065
   - 美国 579
-  - 荷兰 034
   - 美国 580
   - 印度 003
   - 美国 581
@@ -21083,7 +19430,6 @@ proxy-groups:
   - 美国 583
   - 美国 584
   - 加拿大 021
-  - 美国 585
   - 立陶宛 003
   - 美国 586
   - 伊朗 067
@@ -21120,13 +19466,7 @@ proxy-groups:
   - 捷克 015
   - 美国 601
   - 美国 602
-  - 日本 011
-  - 美国 603
-  - 美国 604
-  - 英国 068
-  - 丹麦 008
   - 日本 012
-  - 美国 605
   - 美国 606
   - 美国 607
   - 德国 053
@@ -21150,11 +19490,9 @@ proxy-groups:
   - 美国 623
   - 美国 624
   - 美国 625
-  - 美国 626
   - 美国 627
   - 美国 628
   - 罗马尼亚 008
-  - 伊朗 068
   - 瑞士 008
   - 俄罗斯 019
   - 立陶宛 004
@@ -21162,8 +19500,6 @@ proxy-groups:
   - 德国 055
   - 爱尔兰 003
   - 伊朗 069
-  - 美国 629
-  - 美国 630
   - 法国 023
   - 法国 024
   - 法国 025
@@ -21171,14 +19507,12 @@ proxy-groups:
   - 法国 027
   - 法国 028
   - 法国 029
-  - 美国 631
   - 爱尔兰 004
   - 美国 632
   - 英国 069
   - 瑞典 013
   - 美国 633
   - 伊朗 070
-  - 美国 634
   - 爱尔兰 005
   - 德国 056
   - 德国 057
@@ -21190,12 +19524,10 @@ proxy-groups:
   - 巴基斯坦 001
   - 美国 635
   - 德国 063
-  - 印度 005
   - 美国 636
   - 美国 637
   - 其他 038
   - 英国 070
-  - 荷兰 040
   - 荷兰 041
   - 美国 638
   - 英国 071
@@ -21203,7 +19535,6 @@ proxy-groups:
   - 美国 639
   - 美国 640
   - 伊朗 071
-  - 美国 641
   - 美国 642
   - 美国 643
   - 美国 644
@@ -21215,28 +19546,18 @@ proxy-groups:
   - 美国 649
   - 巴西 042
   - 美国 650
-  - 罗马尼亚 009
   - 瑞士 009
   - 比利时 006
   - 美国 651
   - 美国 652
-  - 美国 653
   - 德国 064
   - 伊朗 073
   - 美国 654
   - 美国 655
   - 英国 073
   - 美国 656
-  - 美国 657
   - 荷兰 042
-  - 美国 658
-  - 美国 659
-  - 美国 660
-  - 德国 065
   - 德国 066
-  - 美国 661
-  - 德国 067
-  - 美国 662
   - 美国 663
   - 美国 664
   - 美国 665
@@ -21245,21 +19566,12 @@ proxy-groups:
   - 日本 013
   - 瑞典 014
   - 美国 666
-  - 美国 667
   - 美国 668
   - 美国 669
-  - 伊朗 074
-  - 英国 074
   - 美国 670
   - 德国 069
   - 巴西 043
   - 美国 671
-  - 中国 024
-  - 中国 025
-  - 中国 026
-  - 中国 027
-  - 荷兰 043
-  - 加拿大 022
   - 伊朗 075
   - 美国 672
   - 美国 673
@@ -21278,25 +19590,19 @@ proxy-groups:
   - 美国 680
   - 美国 681
   - 其他 039
-  - 俄罗斯 022
   - 伊朗 077
   - 荷兰 044
   - 奥地利 001
   - 俄罗斯 023
   - 美国 682
-  - 瑞典 015
   - 德国 070
   - 伊朗 078
   - 俄罗斯 024
   - 德国 071
-  - 美国 683
   - 美国 684
   - 俄罗斯 025
   - 美国 685
   - 巴西 047
-  - 美国 686
-  - 美国 687
-  - 美国 688
   - 英国 075
   - 德国 072
   - 美国 689
@@ -21312,30 +19618,19 @@ proxy-groups:
   - 英国 076
   - 美国 698
   - 美国 699
-  - 欧洲 006
   - 美国 700
   - 荷兰 045
   - 伊朗 079
   - 美国 701
-  - 伊朗 080
-  - 德国 073
   - 日本 014
-  - 美国 702
-  - 美国 703
-  - 美国 704
-  - 美国 705
-  - 美国 706
-  - 美国 707
   - 美国 708
   - 美国 709
   - 美国 710
   - 美国 711
-  - 伊朗 081
   - 美国 712
   - 美国 713
   - 德国 074
   - 美国 714
-  - 中国 028
   - 美国 715
   - 美国 716
   - 美国 717
@@ -21343,7 +19638,6 @@ proxy-groups:
   - 美国 719
   - 美国 720
   - 美国 721
-  - 斯洛伐克 001
   - 美国 722
   - 美国 723
   - 伊朗 082
@@ -21377,8 +19671,6 @@ proxy-groups:
   - 伊朗 084
   - 伊朗 085
   - 美国 745
-  - 荷兰 047
-  - 美国 746
   - 美国 747
   - 美国 748
   - 伊朗 086
@@ -21393,15 +19685,12 @@ proxy-groups:
   - 荷兰 049
   - 美国 754
   - 伊朗 087
-  - 德国 077
   - 德国 078
   - 美国 755
   - 美国 756
   - 美国 757
   - 美国 758
-  - 美国 759
   - 日本 015
-  - 美国 760
   - 伊朗 088
   - 美国 761
   - 美国 762
@@ -21447,19 +19736,16 @@ proxy-groups:
   - 俄罗斯 027
   - 德国 079
   - 德国 080
-  - 美国 784
   - 美国 785
   - 美国 786
   - 美国 787
   - 美国 788
   - 美国 789
-  - 中国 030
   - 美国 790
   - 美国 791
   - 美国 792
   - 美国 793
   - 美国 794
-  - 荷兰 050
   - 美国 795
   - 德国 081
   - 德国 082
@@ -21475,11 +19761,8 @@ proxy-groups:
   - 美国 804
   - 伊朗 089
   - 美国 805
-  - 伊朗 090
   - 澳大利亚 013
-  - 美国 806
   - 德国 084
-  - 德国 085
   - 德国 086
   - 德国 087
   - 德国 088
@@ -21515,7 +19798,6 @@ proxy-groups:
   - 美国 010
   - 美国 011
   - 美国 012
-  - 美国 013
   - 美国 014
   - 美国 015
   - 美国 016
@@ -21583,75 +19865,76 @@ proxy-groups:
   - 美国 078
   - 美国 079
   - 美国 080
+  - 美国 081
   - 🌐 Global
   - DIRECT
 - name: ⚡ 自动优选
   type: url-test
   proxies:
   - 印度 001
-  - 瑞典 001
+  - 瑞士 001
   - 英国 003
-  - 澳大利亚 003
-  - 科威特 001
-  - 美国 056
-  - 美国 075
-  - 荷兰 002
-  - 美国 099
-  - 美国 116
-  - 美国 125
-  - 美国 148
-  - 伯利兹 001
+  - 澳大利亚 002
+  - 乌克兰 002
+  - 美国 053
+  - 加拿大 007
+  - 美国 085
+  - 德国 003
+  - 美国 107
+  - 美国 120
+  - 美国 130
+  - 美国 152
+  - 英国 005
   - 美国 185
-  - 美国 201
-  - 新加坡 004
-  - 荷兰 006
-  - 美国 252
-  - 美国 263
-  - 美国 279
-  - 美国 296
-  - 美国 315
-  - 德国 013
-  - 丹麦 001
-  - 伊朗 008
-  - 伊朗 013
-  - 乌克兰 010
-  - 新加坡 008
-  - 英国 032
-  - 美国 387
-  - 美国 397
-  - 乌克兰 016
-  - 美国 419
-  - 伊朗 026
-  - 荷兰 017
-  - 美国 443
-  - 巴西 024
-  - 荷兰 025
-  - 法国 013
-  - 美国 491
-  - 美国 505
-  - 美国 513
-  - 美国 521
-  - 德国 041
-  - 美国 546
-  - 美国 561
-  - 美国 574
-  - 加拿大 021
-  - 印度 004
-  - 美国 609
-  - 俄罗斯 019
-  - 德国 056
+  - 美国 199
+  - 美国 216
+  - 荷兰 004
+  - 泰国 001
+  - 捷克 006
+  - 美国 276
+  - 日本 007
+  - 捷克 008
+  - 美国 323
+  - 美国 335
+  - 伊朗 006
+  - 罗马尼亚 003
+  - 俄罗斯 005
+  - 俄罗斯 006
+  - 德国 016
+  - 英国 030
+  - 中国 018
+  - 欧洲 005
+  - 美国 413
+  - 新西兰 001
+  - 德国 021
+  - 伊朗 033
+  - 美国 439
+  - 德国 027
+  - 西班牙 015
+  - 美国 475
+  - 美国 494
+  - 伊朗 052
+  - 美国 519
+  - 英国 063
+  - 美国 542
+  - 美国 557
+  - 伊朗 063
+  - 英国 066
+  - 德国 048
+  - 美国 607
+  - 美国 628
+  - 爱尔兰 005
   - 美国 643
-  - 美国 658
-  - 中国 024
-  - 俄罗斯 022
-  - 美国 693
-  - 美国 709
-  - 美国 729
+  - 美国 663
+  - 美国 676
+  - 英国 075
+  - 美国 710
+  - 美国 730
   - 美国 745
-  - 美国 760
+  - 美国 761
   - 英国 082
-  - 美国 787
-  - 美国 805
+  - 美国 786
+  - 伊朗 089
   url: https://www.gstatic.com/generate_204
   interval: 3600
   timeout: 5000
