@@ -196,6 +196,20 @@ def parse_uri_line(line: str, idx: int) -> dict | None:
     return None
 
 
+ALLOWED_KEYS = {
+    "name", "type", "server", "port", "udp", "network",
+    "password", "username", "cipher", "uuid", "alterId", "alter-id",
+    "tls", "sni", "servername", "skip-cert-verify", "fingerprint", "client-fingerprint",
+    "alpn", "flow", "encryption", "tfo", "mptcp",
+    "ws-opts", "grpc-opts", "h2-opts", "http-opts", "reality-opts", "reality-opts",
+    "obfs", "obfs-password", "auth-str", "auth", "token",
+    "protocol", "protocol-param", "obfs-param", "obfs_param",
+    "up", "down", "private-key", "public-key", "pre-shared-key", "ip", "ipv6", "mtu", "reserved", "workers",
+    "ip-version", "interface-name", "routing-mark", "dialer-proxy", "domains",
+}
+COMMON_EXTRA_TYPES = ("ss", "vmess", "vless", "trojan", "hysteria", "hysteria2", "http", "socks5", "tuic")
+
+
 def sanitize_proxy(p) -> dict | None:
     if not isinstance(p, dict):
         return None
@@ -205,24 +219,30 @@ def sanitize_proxy(p) -> dict | None:
         port = int(p.get("port", 0))
     except Exception:
         return None
-    if t not in ("ss", "ssr", "vmess", "vless", "trojan", "hysteria", "hysteria2", "tuic", "socks5", "http", "wireguard") or not server:
+    if t not in COMMON_EXTRA_TYPES or not server:
         return None
     if port <= 0 or port > 65535 or server.lower() in ("127.0.0.1", "localhost", "0.0.0.0"):
         return None
-    # Drop ss plugins / obfuscation wrappers that frequently break cross-core validation
-    if t == "ss" and ("plugin" in p):
-        p = {k: v for k, v in p.items() if k != "plugin" and k != "plugin-opts"}
-    p = dict(p)
-    p["type"] = t
-    p["port"] = port
-    p.setdefault("name", f"{t}_{server}_{port}")
-    p["name"] = str(p["name"])
-    return p
+    net = str(p.get("network", "tcp")).lower()
+    if net not in ("tcp", "ws", "grpc", "h2", "hysteria", ""):
+        # Exclude xhttp and other non-universal transports that fail on some mobile cores
+        return None
+    if "xhttp-opts" in p:
+        return None
+    if t == "hysteria2":
+        p = {k: v for k, v in p.items() if k != "password" or isinstance(v, str)}
+    clean = {k: v for k, v in p.items() if k in ALLOWED_KEYS}
+    clean["type"] = t
+    clean["port"] = port
+    clean["name"] = str(clean.get("name") or f"{t}_{server}_{port}")
+    # drop None / empty-dict noise values
+    clean = {k: v for k, v in clean.items() if v is not None and v != {} and v != []}
+    return clean
 
 
 def dedup_key(p: dict) -> tuple:
     t = p.get("type", "")
-    cred = p.get("uuid") or p.get("password") or p.get("auth-str") or p.get("auth_str") or p.get("private-key") or ""
+    cred = (str(p.get("username", "")) + ":" if p.get("username") else "") + str(p.get("uuid") or p.get("password") or p.get("auth-str") or p.get("auth_str") or p.get("private-key") or "")
     extra = p.get("servername") or p.get("sni") or ""
     path = ""
     if isinstance(p.get("ws-opts"), dict):
@@ -367,8 +387,17 @@ def main() -> None:
                 seen_cross.add(k)
                 all_unique_for_cross.append(p)
 
-    # Cross-pool deduplicated pool (00)
-    cross_dedup = dedupe_proxies(all_unique_for_cross)
+    # Cross-pool deduplicated pool (00): balanced per-source pre-sample + cap at ~600 for mobile usability
+    balanced_pool = []
+    seen_b = set()
+    for code, name, pr in results:
+        for p in pr[:35]:
+            k = dedup_key(p)
+            if k not in seen_b:
+                seen_b.add(k)
+                balanced_pool.append(p)
+    cross_dedup = sample_evenly(balanced_pool, 600)
+    cross_dedup = dedupe_proxies(cross_dedup)
     cross_cfg = build_pool_config(cross_dedup)
     cross_fn = "00_CrossPool_All_Dedup.yaml"
     (out_dir / cross_fn).write_text(yaml.safe_dump(cross_cfg, allow_unicode=True, sort_keys=False, width=4096), encoding="utf-8")
