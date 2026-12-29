@@ -26,14 +26,12 @@ proxies:
   tls: true
   type: hysteria
   up: '11'
-  x-toolall-mihomo: true
 - name: A🟢🇫🇷res[🤖💬🔮🧩]_dokng.com_d91d95ac
   password: eb2c21bf-ac84-442e-8869-c0f208ef9a4c
   port: 8443
   server: 135.126.18.11
   sni: fr.static-s3.org
   type: hysteria2
-  x-toolall-mihomo: true
 - alpn:
   - h3
   auth-str: dongtaiwang.com
@@ -48,7 +46,6 @@ proxies:
   tls: true
   type: hysteria
   up: '11'
-  x-toolall-mihomo: true
 - name: C🟠🇯🇵hos[🤖🎞️🐙]_dokng.com_11b284bd
   port: 443
   server: 18.182.134.122
@@ -69,14 +66,12 @@ proxies:
   tls: true
   type: hysteria
   up: '11'
-  x-toolall-mihomo: true
 - name: D🔴🇩🇪hos[🤖💬🔮🧩]_dokng.com_8533eb59
   password: b652305a-0c63-4527-8cb3-0ea582076124
   port: 2443
   server: 195.128.101.253
   sni: ka2.freeguard.org
   type: hysteria2
-  x-toolall-mihomo: true
 - alpn:
   - h3
   auth-str: dongtaiwang.com
@@ -87,7 +82,6 @@ proxies:
   skip-cert-verify: true
   type: hysteria
   up: '11'
-  x-toolall-mihomo: true
 - name: C🟠🇸🇪hos[🤖💬🧩🎵]_dokng.com_65bbdef6
   obfs: salamander
   obfs-password: 6fVTIiYlXO9n11yNt-VhOa6lRTcIoplD
@@ -97,7 +91,6 @@ proxies:
   skip-cert-verify: true
   sni: api.push.apple.com
   type: hysteria2
-  x-toolall-mihomo: true
 - cipher: aes-256-gcm
   name: D🔴🇩🇪hos[🤖💬🧩📺]_dokng.com_6f155033
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -105,7 +98,6 @@ proxies:
   server: 82.153.62.181
   type: ss
   udp: true
-  x-toolall-mihomo: true
 - cipher: 2022-blake3-chacha20-poly1305
   name: D🔴🇩🇪mob[🤖💬🔮🧩]_dokng.com_36a8a1a0
   password: N1nfdDhh6qR5gkgv/z+AB0rU2t3zkKDM2vSWQ2kK4aU=
@@ -124,18 +116,6 @@ proxies:
   port: 443
   server: 8.220.81.25
   type: ss
-- ip: 172.16.0.2
-  ipv6: 2606:4700:110:8af2:447b:a9b9:b420:ebff
-  mtu: 1420
-  name: D🔴🇨🇳hos[🐙]_dokng.com_50b76078
-  port: 878
-  private-key: eGpcqvonUvA7/m1lcaERbf2opGESbp375ieSliLc3WU=
-  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
-  server: 8.6.112.100
-  sub_tag: P002-260618
-  type: wireguard
-  udp: true
-  x-toolall-mihomo: true
 - alpn:
   - h3
   auth-str: dongtaiwang.com
@@ -146,7 +126,6 @@ proxies:
   skip-cert-verify: true
   type: hysteria
   up: '11'
-  x-toolall-mihomo: true
 - name: C🟠🇳🇱hos[🤖💬🧩📺]_dokng.com_cb171489
   port: 443
   server: 149.36.51.129
@@ -154,18 +133,15 @@ proxies:
   tls: true
   type: http
   udp: true
-  x-toolall-mihomo: true
 - name: D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_d16eb79e
   password: ''
   port: 443
   server: 172.64.68.89
   skip-cert-verify: true
-  sub_tag: K001-260618
   tls: true
   type: http
   udp: true
   username: ''
-  x-toolall-mihomo: true
 - alpn:
   - h3
   auth-str: dongtaiwang.com
@@ -176,7 +152,6 @@ proxies:
   skip-cert-verify: true
   type: hysteria
   up: '20'
-  x-toolall-mihomo: true
 - cipher: 2022-blake3-chacha20-poly1305
   name: D🔴🇩🇪mob[🤖💬🔮🧩]_dokng.com_836f3c93
   password: N1nfdDhh6qR5gkgv/z+AB0rU2t3zkKDM2vSWQ2kK4aU=
@@ -184,7 +159,6 @@ proxies:
   server: 108.131.254.105
   type: ss
   udp: true
-  x-toolall-mihomo: true
 - client-fingerprint: random
   flow: xtls-rprx-vision
   name: A🟢🇧🇪res[🤖💬🧩🎵]_dokng.com_83a7aef9
@@ -198,7 +172,6 @@ proxies:
   tls: true
   type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  x-toolall-mihomo: true
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
   name: C🟠🇰🇿hos[🤖💬🔮🧩]_dokng.com_7618aa0d
@@ -213,7 +186,6 @@ proxies:
   tls: true
   type: vless
   uuid: 2a33b816-991a-4a10-8dd4-d570758dc484
-  x-toolall-mihomo: true
 - cipher: 2022-blake3-chacha20-poly1305
   name: D🔴🇩🇪mob[🤖💬🔮🧩]_dokng.com_4760637c
   password: JT2I/ehYTjSdyuy6FCYeoGStYCLm9npTQhgTZnpOqRw=
@@ -231,7 +203,6 @@ proxies:
   skip-cert-verify: true
   type: hysteria
   up: '11'
-  x-toolall-mihomo: true
 - name: D🔴🇩🇪hos[🤖💬🔮🧩]_dokng.com_778456a6
   obfs: salamander
   obfs-password: 3EVwb0oCVHdstdqF
@@ -241,22 +212,6 @@ proxies:
   skip-cert-verify: true
   sni: vpn.local
   type: hysteria2
-  x-toolall-mihomo: true
-- ip: 172.16.0.2
-  ipv6: 2606:4700:110:8e4e:939b:b987:39aa:c46c
-  mtu: 1280
-  name: U⚪🏳️ukn_dokng.com_b6d779ca
-  port: 1180
-  private-key: OEysS/3kryZt7O/RobQFlmPatDWuUl9bwef0IoMX/Uo=
-  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
-  reserved:
-  - 0
-  - 0
-  - 0
-  server: 8.6.112.246
-  type: wireguard
-  udp: true
-  x-toolall-mihomo: true
 - name: D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_a0228fd5
   port: 443
   server: 172.64.69.89
@@ -264,18 +219,15 @@ proxies:
   tls: true
   type: http
   udp: true
-  x-toolall-mihomo: true
 - name: D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_488acb25
   password: 'null'
   port: 443
   server: 172.64.68.89
   skip-cert-verify: true
-  sub_tag: K001-260618
   tls: true
   type: http
   udp: true
   username: 'null'
-  x-toolall-mihomo: true
 - alpn:
   - h3
   auth-str: dongtaiwang.com
@@ -286,7 +238,6 @@ proxies:
   skip-cert-verify: true
   type: hysteria
   up: '100'
-  x-toolall-mihomo: true
 - alpn:
   - h3
   auth-str: dongtaiwang.com
@@ -301,22 +252,6 @@ proxies:
   tls: true
   type: hysteria
   up: '100'
-  x-toolall-mihomo: true
-- ip: 172.16.0.2/32
-  ipv6: 2606:4700:110:8e4e:939b:b987:39aa:c46c/128
-  mtu: 1280
-  name: D🔴🇨🇳hos[🐙]_dokng.com_949194d9
-  port: 908
-  private-key: OEysS/3kryZt7O/RobQFlmPatDWuUl9bwef0IoMX/Uo=
-  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
-  reserved:
-  - 0
-  - 0
-  - 0
-  server: 8.6.112.58
-  type: wireguard
-  udp: true
-  x-toolall-mihomo: true
 - alpn:
   - h3
   auth-str: dongtaiwang.com
@@ -331,7 +266,6 @@ proxies:
   tls: true
   type: hysteria
   up: '20'
-  x-toolall-mihomo: true
 - name: C🟠🇯🇵hos[🤖💬🧩🎵]_dokng.com_351d19b4
   network: ws
   port: 52923
@@ -351,7 +285,6 @@ proxies:
   skip-cert-verify: true
   sni: vpn.local
   type: hysteria2
-  x-toolall-mihomo: true
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: C🟠🇩🇪hos[🤖💬🔮🧩]_dokng.com_adb3c056
@@ -365,7 +298,6 @@ proxies:
   tls: true
   type: vless
   uuid: 62042f4d-edda-48f7-9988-6e4e99c2ee2b
-  x-toolall-mihomo: true
 - alpn:
   - h3
   auth-str: dongtaiwang.com
@@ -377,13 +309,11 @@ proxies:
   skip-cert-verify: true
   type: hysteria
   up: '20'
-  x-toolall-mihomo: true
 - client-fingerprint: firefox
   grpc-opts:
     grpc-service-name: grpc-yandex
   name: D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_7a5830bb
   network: grpc
-  packet-encoding: xudp
   port: 443
   reality-opts:
     public-key: 8h8t5eBWL9oERK7xWHQLFJE5j6sZdgNDQAs3EGnNbho
@@ -393,7 +323,6 @@ proxies:
   tls: true
   type: vless
   uuid: 095449e5-bd3d-41d6-9166-347774880281
-  x-toolall-mihomo: true
 - alpn:
   - h3
   auth-str: dongtaiwang.com
@@ -404,7 +333,6 @@ proxies:
   skip-cert-verify: true
   type: hysteria
   up: '11'
-  x-toolall-mihomo: true
 - alpn:
   - h3
   auth-str: dongtaiwang.com
@@ -416,7 +344,6 @@ proxies:
   skip-cert-verify: true
   type: hysteria
   up: '11'
-  x-toolall-mihomo: true
 - name: D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_7e2a1103
   port: 9443
   server: 38.95.111.226
@@ -446,7 +373,6 @@ proxies:
   tls: true
   type: vless
   uuid: 2a32bb23-ba3c-4c61-a6ae-0a13bea2e347
-  x-toolall-mihomo: true
 - name: D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_6520b963
   password: 'null'
   port: 9002
@@ -456,7 +382,6 @@ proxies:
   type: http
   udp: true
   username: 'null'
-  x-toolall-mihomo: true
 - name: D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_34d7ef9b
   password: 'null'
   port: 9002
@@ -466,19 +391,16 @@ proxies:
   type: http
   udp: true
   username: 'null'
-  x-toolall-mihomo: true
 - name: D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_5d8180cd
   password: 'null'
   port: 9002
   server: 138.199.35.214
   skip-cert-verify: true
   sni: 138.199.35.214
-  sub_tag: R002-260618
   tls: true
   type: http
   udp: true
   username: 'null'
-  x-toolall-mihomo: true
 - alpn:
   - h3
   auth-str: dongtaiwang.com
@@ -489,18 +411,15 @@ proxies:
   skip-cert-verify: true
   type: hysteria
   up: '20'
-  x-toolall-mihomo: true
 - name: D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_9c988b50
   password: ''
   port: 9002
   server: 138.199.35.195
   skip-cert-verify: true
-  sub_tag: K001-260618
   tls: true
   type: http
   udp: true
   username: ''
-  x-toolall-mihomo: true
 - name: D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_401affc1
   password: None
   port: 9002
@@ -509,7 +428,6 @@ proxies:
   tls: true
   type: http
   udp: true
-  x-toolall-mihomo: true
 - name: D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_6572aef9
   password: ''
   port: 9002
@@ -519,7 +437,6 @@ proxies:
   type: http
   udp: true
   username: ''
-  x-toolall-mihomo: true
 - name: D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_7ebbee76
   port: 9002
   server: 138.199.35.196
@@ -527,26 +444,21 @@ proxies:
   tls: true
   type: http
   udp: true
-  x-toolall-mihomo: true
 - name: D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_9e97733a
   password: None
   port: 9002
   server: 138.199.35.208
   skip-cert-verify: true
-  sub_tag: Z001-260618
   tls: true
   type: http
   udp: true
-  x-toolall-mihomo: true
 - name: D🔴🇺🇸hos[🤖💬🧩📺]_dokng.com_4c7fa0b5
   port: 9002
   server: 138.199.35.216
   skip-cert-verify: true
-  sub_tag: P002-260618
   tls: true
   type: http
   udp: true
-  x-toolall-mihomo: true
 - name: D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_931b2c39
   port: 9002
   server: 138.199.35.199
@@ -554,18 +466,15 @@ proxies:
   tls: true
   type: http
   udp: true
-  x-toolall-mihomo: true
 - name: D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_91fb4e5d
   password: None
   port: 9002
   server: 138.199.35.216
   skip-cert-verify: true
-  sub_tag: R002-260618
   tls: true
   type: http
   udp: true
   username: 'null'
-  x-toolall-mihomo: true
 - name: D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_9bb41e55
   password: None
   port: 9002
@@ -574,7 +483,6 @@ proxies:
   tls: true
   type: http
   udp: true
-  x-toolall-mihomo: true
 - name: D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_6f796898
   port: 9002
   server: 193.176.84.37
@@ -582,7 +490,6 @@ proxies:
   tls: true
   type: http
   udp: true
-  x-toolall-mihomo: true
 - name: D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_5d053ea7
   password: None
   port: 9002
@@ -591,7 +498,6 @@ proxies:
   tls: true
   type: http
   udp: true
-  x-toolall-mihomo: true
 - alpn:
   - h3
   auth-str: dongtaiwang.com
@@ -606,22 +512,6 @@ proxies:
   tls: true
   type: hysteria
   up: '20'
-  x-toolall-mihomo: true
-- ip: 172.16.0.2/32
-  ipv6: 2606:4700:110:87d9:118e:a4cc:8d4d:f827/128
-  mtu: 1280
-  name: D🔴🇨🇳hos[🐙]_dokng.com_48496f55
-  port: 1387
-  private-key: x54c2sqnoNG/zWZxtShcWQqc9qMbPrp0bZw1TehnbaY=
-  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
-  reserved:
-  - 0
-  - 0
-  - 0
-  server: 8.6.112.251
-  type: wireguard
-  udp: true
-  x-toolall-mihomo: true
 - name: D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_b89269ab
   port: 9002
   server: 138.199.35.211
@@ -629,7 +519,6 @@ proxies:
   tls: true
   type: http
   udp: true
-  x-toolall-mihomo: true
 - name: D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_422a39ff
   password: None
   port: 9002
@@ -638,16 +527,13 @@ proxies:
   tls: true
   type: http
   udp: true
-  x-toolall-mihomo: true
 - name: D🔴🇺🇸hos[🤖💬🧩📺]_dokng.com_48cfe241
   port: 9002
   server: 138.199.35.215
   skip-cert-verify: true
-  sub_tag: Z001-260618
   tls: true
   type: http
   udp: true
-  x-toolall-mihomo: true
 - name: D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_7695d5a0
   password: None
   port: 9002
@@ -656,7 +542,6 @@ proxies:
   tls: true
   type: http
   udp: true
-  x-toolall-mihomo: true
 - name: D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_d2ba0ed9
   password: None
   port: 9002
@@ -665,7 +550,6 @@ proxies:
   tls: true
   type: http
   udp: true
-  x-toolall-mihomo: true
 - name: D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_86fd6822
   port: 9002
   server: 84.17.47.125
@@ -673,7 +557,6 @@ proxies:
   tls: true
   type: http
   udp: true
-  x-toolall-mihomo: true
 - name: D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_41453a1e
   password: 'null'
   port: 9002
@@ -683,7 +566,6 @@ proxies:
   type: http
   udp: true
   username: 'null'
-  x-toolall-mihomo: true
 - name: D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_cd5c1241
   port: 9002
   server: 138.199.35.214
@@ -691,18 +573,15 @@ proxies:
   tls: true
   type: http
   udp: true
-  x-toolall-mihomo: true
 - name: D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_8c115aeb
   password: 'null'
   port: 9002
   server: 138.199.35.195
   skip-cert-verify: true
-  sub_tag: R002-260618
   tls: true
   type: http
   udp: true
   username: 'null'
-  x-toolall-mihomo: true
 - alpn:
   - h3
   auth-str: dongtaiwang.com
@@ -717,7 +596,6 @@ proxies:
   tls: true
   type: hysteria
   up: '20'
-  x-toolall-mihomo: true
 - name: D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_8ef0180a
   password: ''
   port: 9002
@@ -727,16 +605,13 @@ proxies:
   type: http
   udp: true
   username: ''
-  x-toolall-mihomo: true
 - cipher: aes-256-gcm
   name: D🔴🇩🇪hos[🤖💬🧩🎵]_dokng.com_7e83367a
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 82.153.62.145
-  sub_tag: K001-260618
   type: ss
   udp: true
-  x-toolall-mihomo: true
 - name: D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_c850f553
   port: 9002
   server: 84.17.47.146
@@ -744,18 +619,15 @@ proxies:
   tls: true
   type: http
   udp: true
-  x-toolall-mihomo: true
 - name: D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_5cada377
   password: 'null'
   port: 9002
   server: 138.199.35.215
   skip-cert-verify: true
-  sub_tag: Z001-260618
   tls: true
   type: http
   udp: true
   username: 'null'
-  x-toolall-mihomo: true
 - client-fingerprint: firefox
   grpc-opts:
     grpc-service-name: TunService
@@ -769,25 +641,20 @@ proxies:
   tls: true
   type: vless
   uuid: b9f79ce7-4e4e-9cb2-9e91-b72fbc347f7c
-  x-toolall-mihomo: true
 - name: D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_cdb83b1e
   port: 9002
   server: 138.199.35.202
   skip-cert-verify: true
-  sub_tag: Z001-260618
   tls: true
   type: http
   udp: true
-  x-toolall-mihomo: true
 - name: D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_9e8e2f2a
   port: 9002
   server: 138.199.35.208
   skip-cert-verify: true
-  sub_tag: Z001-260618
   tls: true
   type: http
   udp: true
-  x-toolall-mihomo: true
 - name: D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_a9bbdb53
   password: None
   port: 9002
@@ -796,7 +663,6 @@ proxies:
   tls: true
   type: http
   udp: true
-  x-toolall-mihomo: true
 - name: D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_7b64c972
   password: ''
   port: 9002
@@ -806,7 +672,6 @@ proxies:
   type: http
   udp: true
   username: ''
-  x-toolall-mihomo: true
 - name: D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_6044f04f
   password: 'null'
   port: 9002
@@ -816,7 +681,6 @@ proxies:
   type: http
   udp: true
   username: 'null'
-  x-toolall-mihomo: true
 - name: D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_39bd15bb
   password: None
   port: 9002
@@ -825,18 +689,15 @@ proxies:
   tls: true
   type: http
   udp: true
-  x-toolall-mihomo: true
 - name: D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_cc882d92
   password: 'null'
   port: 9002
   server: 138.199.35.207
   skip-cert-verify: true
-  sub_tag: R002-260618
   tls: true
   type: http
   udp: true
   username: 'null'
-  x-toolall-mihomo: true
 - alterId: 0
   cipher: auto
   name: A🟢🇩🇪res[🤖💬🧩📺]_dokng.com_8feb9ad6
@@ -848,17 +709,14 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  x-toolall-mihomo: true
 - name: D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_76bec5a4
   password: None
   port: 9002
   server: 138.199.35.195
   skip-cert-verify: true
-  sub_tag: Z001-260618
   tls: true
   type: http
   udp: true
-  x-toolall-mihomo: true
 - name: C🟠🇫🇷hos[🤖💬🔮🧩]_dokng.com_a19214b2
   password: freeuser1
   port: 9251
@@ -879,7 +737,6 @@ proxies:
   tls: true
   type: http
   udp: true
-  x-toolall-mihomo: true
 - name: D🔴🇩🇪hos[🤖💬🧩🎵]_dokng.com_8d208906
   password: None
   port: 9002
@@ -888,16 +745,13 @@ proxies:
   tls: true
   type: http
   udp: true
-  x-toolall-mihomo: true
 - name: D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_9aeda9fd
   port: 9002
   server: 138.199.35.210
   skip-cert-verify: true
-  sub_tag: Z001-260618
   tls: true
   type: http
   udp: true
-  x-toolall-mihomo: true
 - name: D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_b6f7616c
   password: 'null'
   port: 9002
@@ -907,7 +761,6 @@ proxies:
   type: http
   udp: true
   username: 'null'
-  x-toolall-mihomo: true
 - name: D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_5b359064
   password: 'null'
   port: 9002
@@ -917,7 +770,6 @@ proxies:
   type: http
   udp: true
   username: 'null'
-  x-toolall-mihomo: true
 - name: D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_78669a9e
   password: 'null'
   port: 9002
@@ -927,7 +779,6 @@ proxies:
   type: http
   udp: true
   username: 'null'
-  x-toolall-mihomo: true
 - name: D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_caa83497
   password: 'null'
   port: 9002
@@ -941,12 +792,10 @@ proxies:
   port: 9002
   server: 138.199.35.201
   skip-cert-verify: true
-  sub_tag: Z001-260618
   tls: true
   type: http
   udp: true
   username: 'null'
-  x-toolall-mihomo: true
 - name: D🔴🇩🇪hos[🤖💬🧩🎵]_dokng.com_64330430
   port: 9002
   server: 158.173.154.3
@@ -954,7 +803,6 @@ proxies:
   tls: true
   type: http
   udp: true
-  x-toolall-mihomo: true
 - name: D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_39fdf616
   password: None
   port: 9002
@@ -973,7 +821,6 @@ proxies:
   type: http
   udp: true
   username: 'null'
-  x-toolall-mihomo: true
 - name: D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_86f2528c
   password: 'null'
   port: 9002
@@ -983,7 +830,6 @@ proxies:
   type: http
   udp: true
   username: 'null'
-  x-toolall-mihomo: true
 - alpn:
   - h3
   auth-str: dongtaiwang.com
@@ -998,7 +844,6 @@ proxies:
   tls: true
   type: hysteria
   up: '11'
-  x-toolall-mihomo: true
 - name: D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_eb1387d5
   port: 9002
   server: 138.199.35.203
@@ -1006,7 +851,6 @@ proxies:
   tls: true
   type: http
   udp: true
-  x-toolall-mihomo: true
 - client-fingerprint: firefox
   grpc-opts:
     grpc-service-name: TunService
@@ -1020,17 +864,14 @@ proxies:
   tls: true
   type: vless
   uuid: b9f79ce7-4e4e-9cb2-9e91-b72fbc347f7c
-  x-toolall-mihomo: true
 - name: D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_73c8575f
   port: 9002
   server: 138.199.35.198
   skip-cert-verify: true
   sni: 138.199.35.198
-  sub_tag: R002-260618
   tls: true
   type: http
   udp: true
-  x-toolall-mihomo: true
 - name: D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_cc9cfe69
   password: ''
   port: 9002
@@ -1040,7 +881,6 @@ proxies:
   type: http
   udp: true
   username: ''
-  x-toolall-mihomo: true
 - client-fingerprint: chrome
   name: D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_6f36651a
   network: ws
@@ -1055,7 +895,6 @@ proxies:
     headers:
       Host: barbered-mattocks.video-streams.org
     path: /ws
-  x-toolall-mihomo: true
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: U⚪🏳️ukn[🤖💬🔮🧩]_dokng.com_150c7eec
@@ -1069,7 +908,6 @@ proxies:
   tls: true
   type: vless
   uuid: a19f042a-2749-4fee-a7d6-78e1c49e18b4
-  x-toolall-mihomo: true
 - name: D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_65beaca9
   password: 'null'
   port: 9002
@@ -1092,12 +930,10 @@ proxies:
   server: 138.199.35.202
   skip-cert-verify: true
   sni: 138.199.35.202
-  sub_tag: R002-260618
   tls: true
   type: http
   udp: true
   username: 'null'
-  x-toolall-mihomo: true
 - name: D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_9b101db6
   password: 'null'
   port: 9002
@@ -1112,11 +948,9 @@ proxies:
   server: 138.199.35.220
   skip-cert-verify: true
   sni: 138.199.35.220
-  sub_tag: R002-260618
   tls: true
   type: http
   udp: true
-  x-toolall-mihomo: true
 - name: D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_690c5e10
   port: 9002
   server: 193.176.84.19
@@ -1139,26 +973,21 @@ proxies:
   type: vless
   udp: true
   uuid: 5d01aab9-4daf-4d0b-b4b7-467774895419
-  x-toolall-mihomo: true
 - name: D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_9c80833a
   port: 9002
   server: 138.199.35.198
   skip-cert-verify: true
-  sub_tag: R002-260618
   tls: true
   type: http
   udp: true
-  x-toolall-mihomo: true
 - name: D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_795b2e43
   password: None
   port: 9002
   server: 138.199.35.220
   skip-cert-verify: true
-  sub_tag: Z001-260618
   tls: true
   type: http
   udp: true
-  x-toolall-mihomo: true
 - name: D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_d0eef705
   port: 9002
   server: 138.199.35.213
@@ -1166,7 +995,6 @@ proxies:
   tls: true
   type: http
   udp: true
-  x-toolall-mihomo: true
 - cipher: 2022-blake3-chacha20-poly1305
   name: D🔴🇩🇪mob[🤖💬🔮🧩]_dokng.com_78826688
   password: 4NylaYpFTREdOuhqhyAc6MIY08DKl5f86vioCfRaBpU=
@@ -1182,7 +1010,15 @@ proxies:
   type: http
   udp: true
   username: ''
-  x-toolall-mihomo: true
+- name: D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_808c9c02
+  password: None
+  port: 9002
+  server: 138.199.35.197
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
 - name: D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_86400615
   password: None
   port: 9002
@@ -1192,7 +1028,6 @@ proxies:
   type: http
   udp: true
   username: 'null'
-  x-toolall-mihomo: true
 - name: D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_c8b57947
   port: 9002
   server: 193.176.84.36
@@ -1218,7 +1053,6 @@ proxies:
   skip-cert-verify: true
   type: hysteria
   up: '20'
-  x-toolall-mihomo: true
 - name: D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_935a8963
   password: None
   port: 9002
@@ -1227,7 +1061,6 @@ proxies:
   tls: true
   type: http
   udp: true
-  x-toolall-mihomo: true
 - name: D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_701a18bd
   port: 9002
   server: 84.17.47.126
@@ -1235,18 +1068,15 @@ proxies:
   tls: true
   type: http
   udp: true
-  x-toolall-mihomo: true
 - name: D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_8f7e5664
   password: None
   port: 9002
   server: 138.199.35.198
   skip-cert-verify: true
-  sub_tag: R002-260618
   tls: true
   type: http
   udp: true
   username: 'null'
-  x-toolall-mihomo: true
 - name: D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_6f3feebb
   password: 'null'
   port: 9002
@@ -1256,7 +1086,6 @@ proxies:
   type: http
   udp: true
   username: 'null'
-  x-toolall-mihomo: true
 - name: D🔴🇩🇪hos[🤖💬🧩🎵]_dokng.com_7e3e5c4a
   port: 9002
   server: 158.173.154.2
@@ -1264,7 +1093,6 @@ proxies:
   tls: true
   type: http
   udp: true
-  x-toolall-mihomo: true
 - alpn:
   - http/1.1
   client-fingerprint: chrome
@@ -1280,7 +1108,6 @@ proxies:
     headers:
       Host: piracy-android.video-streams.org
     path: /ws
-  x-toolall-mihomo: true
 - name: D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_4ecd7fd2
   password: None
   port: 9002
@@ -1298,18 +1125,15 @@ proxies:
   tls: true
   type: http
   udp: true
-  x-toolall-mihomo: true
 - name: D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_d46dc559
   password: 'null'
   port: 9002
   server: 138.199.35.198
   skip-cert-verify: true
-  sub_tag: Z001-260618
   tls: true
   type: http
   udp: true
   username: 'null'
-  x-toolall-mihomo: true
 - alterId: 0
   cipher: auto
   name: C🟠🇰🇿hos[🤖💬🔮🧩]_dokng.com_71f40dcb
@@ -1329,16 +1153,13 @@ proxies:
   tls: true
   type: http
   udp: true
-  x-toolall-mihomo: true
 - name: D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_72b8fb82
   port: 9002
   server: 138.199.35.205
   skip-cert-verify: true
-  sub_tag: R002-260618
   tls: true
   type: http
   udp: true
-  x-toolall-mihomo: true
 - name: D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_3d8ef397
   password: 'null'
   port: 9002
@@ -1349,7 +1170,6 @@ proxies:
   type: http
   udp: true
   username: 'null'
-  x-toolall-mihomo: true
 - name: D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_7a217f0f
   password: ''
   port: 23856
@@ -1359,7 +1179,6 @@ proxies:
   type: http
   udp: true
   username: ''
-  x-toolall-mihomo: true
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: A🟢🇳🇱res[🤖💬🔮🧩]_dokng.com_400babf2
@@ -1373,18 +1192,15 @@ proxies:
   tls: true
   type: vless
   uuid: 62042f4d-edda-48f7-9988-6e4e99c2ee2b
-  x-toolall-mihomo: true
 - name: D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_b40da37e
   password: 'null'
   port: 9002
   server: 138.199.35.217
   skip-cert-verify: true
-  sub_tag: K001-260618
   tls: true
   type: http
   udp: true
   username: 'null'
-  x-toolall-mihomo: true
 - alterId: 0
   cipher: auto
   name: A🟢🇲🇽res[🤖💬🧩🎵]_dokng.com_810cdf21
@@ -1393,12 +1209,10 @@ proxies:
   server: 151.242.20.26
   servername: xmfhlpy.com
   skip-cert-verify: false
-  sub_tag: Z001-260618
   tls: true
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  x-toolall-mihomo: true
 - name: C🟠🇯🇵hos[🤖💬🔮🧩]_dokng.com_164c2b62
   network: ws
   port: 443
@@ -1418,18 +1232,15 @@ proxies:
   type: http
   udp: true
   username: 'null'
-  x-toolall-mihomo: true
 - name: D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_c35ee482
   password: 'null'
   port: 9002
   server: 138.199.35.208
   skip-cert-verify: true
-  sub_tag: Z001-260618
   tls: true
   type: http
   udp: true
   username: 'null'
-  x-toolall-mihomo: true
 - name: D🔴🇩🇪hos[🤖💬🔮🧩]_dokng.com_92e8593b
   port: 443
   server: 213.109.163.119
@@ -1437,7 +1248,6 @@ proxies:
   tls: true
   type: http
   udp: true
-  x-toolall-mihomo: true
 - name: D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_4f44ec71
   password: 'null'
   port: 9002
@@ -1447,7 +1257,6 @@ proxies:
   type: http
   udp: true
   username: 'null'
-  x-toolall-mihomo: true
 - name: C🟠🇫🇷hos[🤖💬🔮🧩]_dokng.com_7a980292
   password: freeuser1
   port: 9251
@@ -1468,18 +1277,15 @@ proxies:
   tls: true
   type: vless
   uuid: be0b86c7-0784-4f34-8776-10f8410d9220
-  x-toolall-mihomo: true
 - name: D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_ebfd5d9a
   password: 'null'
   port: 9002
   server: 138.199.35.205
   skip-cert-verify: true
-  sub_tag: R002-260618
   tls: true
   type: http
   udp: true
   username: 'null'
-  x-toolall-mihomo: true
 - name: D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_b7c7656f
   password: 'null'
   port: 9002
@@ -1489,7 +1295,6 @@ proxies:
   type: http
   udp: true
   username: 'null'
-  x-toolall-mihomo: true
 - name: D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_461db3e8
   password: None
   port: 9002
@@ -1498,7 +1303,6 @@ proxies:
   tls: true
   type: http
   udp: true
-  x-toolall-mihomo: true
 - name: D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_e6da0f6d
   password: 'null'
   port: 23856
@@ -1508,7 +1312,6 @@ proxies:
   type: http
   udp: true
   username: 'null'
-  x-toolall-mihomo: true
 - name: D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_93e551ec
   password: 'null'
   port: 9002
@@ -1518,7 +1321,6 @@ proxies:
   type: http
   udp: true
   username: 'null'
-  x-toolall-mihomo: true
 - name: U⚪🇳🇱ukn[🤖💬🔮🧩]_dokng.com_87b7a060
   password: freeuser1
   port: 9251
@@ -1534,7 +1336,6 @@ proxies:
   tls: true
   type: http
   udp: true
-  x-toolall-mihomo: true
 - name: D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_6f30940a
   port: 9002
   server: 84.17.47.147
@@ -1542,7 +1343,6 @@ proxies:
   tls: true
   type: http
   udp: true
-  x-toolall-mihomo: true
 - name: D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_cf54b49d
   password: 'null'
   port: 9002
@@ -1558,7 +1358,6 @@ proxies:
   tls: true
   type: http
   udp: true
-  x-toolall-mihomo: true
 - name: D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_c4a93193
   port: 9002
   server: 138.199.35.209
@@ -1566,7 +1365,6 @@ proxies:
   tls: true
   type: http
   udp: true
-  x-toolall-mihomo: true
 - name: D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_3c315f0a
   port: 9002
   server: 138.199.35.220
@@ -1574,7 +1372,6 @@ proxies:
   tls: true
   type: http
   udp: true
-  x-toolall-mihomo: true
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: A🟢🇩🇪res[🤖💬🔮🧩]_dokng.com_1e2b47e6
@@ -1587,48 +1384,39 @@ proxies:
   tls: true
   type: vless
   uuid: 7e0bf8a1-f160-419a-bdb9-a6d3fd6431fa
-  x-toolall-mihomo: true
 - name: D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_44b965bd
   password: None
   port: 9002
   server: 138.199.35.210
   skip-cert-verify: true
-  sub_tag: Z001-260618
   tls: true
   type: http
   udp: true
-  x-toolall-mihomo: true
 - name: D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_652faead
   port: 9002
   server: 138.199.35.206
   skip-cert-verify: true
-  sub_tag: R002-260618
   tls: true
   type: http
   udp: true
-  x-toolall-mihomo: true
 - name: D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_a4ae99ea
   password: 'null'
   port: 9002
   server: 138.199.35.209
   skip-cert-verify: true
-  sub_tag: Z001-260618
   tls: true
   type: http
   udp: true
   username: 'null'
-  x-toolall-mihomo: true
 - name: D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_53793297
   password: ''
   port: 9002
   server: 138.199.35.207
   skip-cert-verify: true
-  sub_tag: R002-260618
   tls: true
   type: http
   udp: true
   username: ''
-  x-toolall-mihomo: true
 - name: D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_4eb955fc
   password: 'null'
   port: 9002
@@ -1647,19 +1435,16 @@ proxies:
   skip-cert-verify: true
   type: hysteria
   up: '11'
-  x-toolall-mihomo: true
 - name: D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_c625d6b8
   password: 'null'
   port: 443
   server: 23.133.176.14
   skip-cert-verify: true
   sni: 23.133.176.14
-  sub_tag: R002-260618
   tls: true
   type: http
   udp: true
   username: 'null'
-  x-toolall-mihomo: true
 - name: A🟢🇯🇵res[🤖💬🔮🎵]_dokng.com_c88e8594
   password: exaxgqkKkd0TAMrCxeonWg==
   port: 443
@@ -1676,7 +1461,6 @@ proxies:
   type: http
   udp: true
   username: ''
-  x-toolall-mihomo: true
 - name: D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_aa103132
   password: None
   port: 9002
@@ -1685,7 +1469,6 @@ proxies:
   tls: true
   type: http
   udp: true
-  x-toolall-mihomo: true
 - name: D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_ec745fdb
   password: 'null'
   port: 9002
@@ -1695,7 +1478,6 @@ proxies:
   type: http
   udp: true
   username: 'null'
-  x-toolall-mihomo: true
 - name: A🟢🇺🇸res[🤖💬🔮🎵]_dokng.com_c6a5604f
   port: 443
   server: 162.217.114.50
@@ -1703,7 +1485,6 @@ proxies:
   tls: true
   type: http
   udp: true
-  x-toolall-mihomo: true
 - name: A🟢🇬🇧res[🤖💬🔮🧩]_dokng.com_58a5ec79
   port: 837
   server: 187.55.33.19
@@ -1722,7 +1503,6 @@ proxies:
   tls: true
   type: vless
   uuid: 8e8aed49-cd8c-4673-9673-28f274a1f861
-  x-toolall-mihomo: true
 - name: U⚪🇳🇱ukn[🤖💬🔮🧩]_dokng.com_53aa4a87
   password: freeuser1
   port: 9251
@@ -1735,24 +1515,20 @@ proxies:
   port: 9002
   server: 138.199.35.214
   skip-cert-verify: true
-  sub_tag: K001-260618
   tls: true
   type: http
   udp: true
   username: 'null'
-  x-toolall-mihomo: true
 - name: D🔴🇺🇸hos[🤖💬🧩📺]_dokng.com_51603dae
   password: 'null'
   port: 9002
   server: 138.199.35.195
   skip-cert-verify: true
   sni: 138.199.35.195
-  sub_tag: R002-260618
   tls: true
   type: http
   udp: true
   username: 'null'
-  x-toolall-mihomo: true
 - name: D🔴🇬🇷hos[🤖💬🧩🎵]_dokng.com_8d8bfa9f
   password: ''
   port: 443
@@ -1762,7 +1538,6 @@ proxies:
   type: http
   udp: true
   username: ''
-  x-toolall-mihomo: true
 - name: D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_a57a3277
   port: 19362
   server: 51.159.225.197
@@ -1770,7 +1545,6 @@ proxies:
   tls: true
   type: http
   udp: true
-  x-toolall-mihomo: true
 - name: D🔴🇧🇪hos[🤖💬🔮🧩]_dokng.com_a857dfda
   port: 443
   server: 146.70.123.98
@@ -1778,29 +1552,24 @@ proxies:
   tls: true
   type: http
   udp: true
-  x-toolall-mihomo: true
 - name: D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_9f7c6cb0
   password: ''
   port: 443
   server: 167.88.60.242
   skip-cert-verify: true
-  sub_tag: K001-260618
   tls: true
   type: http
   udp: true
   username: ''
-  x-toolall-mihomo: true
 - name: D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_a18937fd
   password: ''
   port: 443
   server: 3.224.225.34
   skip-cert-verify: true
-  sub_tag: K001-260618
   tls: true
   type: http
   udp: true
   username: ''
-  x-toolall-mihomo: true
 - name: D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_6aa8ff67
   password: 'null'
   port: 9002
@@ -1813,22 +1582,18 @@ proxies:
   port: 9443
   server: 149.102.227.91
   skip-cert-verify: true
-  sub_tag: R002-260618
   tls: true
   type: http
   udp: true
-  x-toolall-mihomo: true
 - alpn:
   - http/1.1
   client-fingerprint: chrome
   encryption: none
   name: D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_9c617b0b
   network: ws
-  packet-encoding: xudp
   port: 443
   server: adheres-scruple.quick-cdn.net
   servername: adheres-scruple.quick-cdn.net
-  sub_tag: M003-260806
   tls: true
   type: vless
   udp: true
@@ -1838,8 +1603,6 @@ proxies:
       Host: adheres-scruple.quick-cdn.net
       User-Agent: Mozilla/5.0 (Windows; U; Windows NT 6.1; en-US) AppleWebKit/534.10 (KHTML, like Gecko) Chrome/8.0.552.237 Safari/534.10
     path: /ws
-  x-toolall-mihomo: true
-  xudp: true
 - name: D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_5c86a543
   password: None
   port: 9002
@@ -1848,7 +1611,6 @@ proxies:
   tls: true
   type: http
   udp: true
-  x-toolall-mihomo: true
 - name: D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_834e9703
   port: 9002
   server: 193.176.84.37
@@ -1872,7 +1634,6 @@ proxies:
     headers:
       Host: joyfuller-altruists.quick-cdn.net
     path: /ws
-  x-toolall-mihomo: true
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
   name: D🔴🇯🇵hos[🤖💬🧩📺]_dokng.com_b7d97168
@@ -1886,7 +1647,6 @@ proxies:
   tls: true
   type: vless
   uuid: 91a538f2-e8d6-4fd1-b00a-d39522f20c35
-  x-toolall-mihomo: true
 - name: D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_b56341df
   port: 9002
   server: 84.17.47.150
@@ -1894,18 +1654,15 @@ proxies:
   tls: true
   type: http
   udp: true
-  x-toolall-mihomo: true
 - name: D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_b2ed8844
   password: None
   port: 9002
   server: 138.199.35.206
   skip-cert-verify: true
-  sub_tag: R002-260618
   tls: true
   type: http
   udp: true
   username: 'null'
-  x-toolall-mihomo: true
 - name: D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_6639edfc
   port: 443
   server: 51.15.24.45
@@ -1915,7 +1672,6 @@ proxies:
 - client-fingerprint: chrome
   name: D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_ea96e0bb
   network: ws
-  packet-encoding: xudp
   port: 443
   server: imaginary-warren.video-streams.org
   servername: imaginary-warren.video-streams.org
@@ -1926,7 +1682,6 @@ proxies:
     headers:
       Host: imaginary-warren.video-streams.org
     path: /ws
-  x-toolall-mihomo: true
 - name: D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_5a16ef58
   password: None
   port: 9002
@@ -1935,7 +1690,6 @@ proxies:
   tls: true
   type: http
   udp: true
-  x-toolall-mihomo: true
 - name: D🔴🇫🇷hos[🤖💬🔮🧩]_dokng.com_c90073ce
   port: 443
   server: 82.66.235.221
@@ -1943,11 +1697,9 @@ proxies:
   tls: true
   type: http
   udp: true
-  x-toolall-mihomo: true
 - client-fingerprint: chrome
   name: D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_62c927ce
   network: ws
-  packet-encoding: xudp
   port: 443
   server: guessable-turnpikes.cdn-content.com
   servername: guessable-turnpikes.cdn-content.com
@@ -1959,7 +1711,6 @@ proxies:
     headers:
       Host: guessable-turnpikes.cdn-content.com
     path: /ws
-  x-toolall-mihomo: true
 - name: D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_e7ebb9e0
   password: None
   port: 9002
@@ -1968,7 +1719,6 @@ proxies:
   tls: true
   type: http
   udp: true
-  x-toolall-mihomo: true
 - alpn:
   - h3
   auth-str: dongtaiwang.com
@@ -1979,7 +1729,6 @@ proxies:
   skip-cert-verify: true
   type: hysteria
   up: '11'
-  x-toolall-mihomo: true
 - client-fingerprint: firefox
   grpc-opts:
     grpc-service-name: TunService
@@ -1993,11 +1742,9 @@ proxies:
   tls: true
   type: vless
   uuid: b9f79ce7-4e4e-9cb2-9e91-b72fbc347f7c
-  x-toolall-mihomo: true
 - client-fingerprint: chrome
   name: D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_363ba492
   network: ws
-  packet-encoding: xudp
   port: 443
   server: barbered-mattocks.video-streams.org
   servername: barbered-mattocks.video-streams.org
@@ -2008,7 +1755,6 @@ proxies:
     headers:
       Host: barbered-mattocks.video-streams.org
     path: /ws
-  x-toolall-mihomo: true
 - name: D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_700e2444
   port: 9002
   server: 193.176.84.38
@@ -2016,7 +1762,6 @@ proxies:
   tls: true
   type: http
   udp: true
-  x-toolall-mihomo: true
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: C🟠🇯🇵hos[🤖💬🧩🎵]_dokng.com_e26366a5
@@ -2030,7 +1775,6 @@ proxies:
   tls: true
   type: vless
   uuid: 5fdf9447-06e8-46a9-9cd2-67e949f32f17
-  x-toolall-mihomo: true
 - name: D🔴🇰🇷hos_dokng.com_e6634bb5
   port: 1080
   server: 183.106.215.208
@@ -2044,7 +1788,6 @@ proxies:
   type: http
   udp: true
   username: 'null'
-  x-toolall-mihomo: true
 - name: D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_a64e2ecd
   port: 9002
   server: 193.176.84.22
@@ -2052,7 +1795,6 @@ proxies:
   tls: true
   type: http
   udp: true
-  x-toolall-mihomo: true
 - client-fingerprint: chrome
   name: D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_6c5eea78
   network: ws
@@ -2069,7 +1811,6 @@ proxies:
     headers:
       Host: anecdotal-part.video-streams.org
     path: /ws
-  x-toolall-mihomo: true
 - client-fingerprint: chrome
   name: D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_f8ed7ce5
   network: ws
@@ -2086,12 +1827,10 @@ proxies:
     headers:
       Host: sparkling-gadabout.quick-cdn.net
     path: /ws
-  x-toolall-mihomo: true
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: C🟠🇬🇧hos[🤖💬🔮🧩]_dokng.com_6374b796
   network: tcp
-  packet-encoding: xudp
   port: 443
   reality-opts:
     public-key: eDY1YyoxhNWwBG3upVuAGL0XbaJTrRId_ZVktZDDfT4
@@ -2101,7 +1840,6 @@ proxies:
   tls: true
   type: vless
   uuid: 8e8aed49-cd8c-0004-9673-28f274a1f861
-  x-toolall-mihomo: true
 - client-fingerprint: firefox
   grpc-opts:
     grpc-service-name: TunService
@@ -2115,7 +1853,6 @@ proxies:
   tls: true
   type: vless
   uuid: b9f79ce7-4e4e-9cb2-9e91-b72fbc347f7c
-  x-toolall-mihomo: true
 - name: D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_49894881
   port: 9002
   server: 193.176.84.25
@@ -2138,7 +1875,6 @@ proxies:
   tls: true
   type: http
   udp: true
-  x-toolall-mihomo: true
 - client-fingerprint: chrome
   name: D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_f6092dd9
   network: ws
@@ -2150,7 +1886,6 @@ proxies:
   uuid: d2285863-72f2-4ba5-8046-21f5066877ab
   ws-opts:
     path: /ws
-  x-toolall-mihomo: true
 - alpn:
   - h3
   auth-str: dongtaiwang.com
@@ -2165,7 +1900,6 @@ proxies:
   tls: true
   type: hysteria
   up: '11'
-  x-toolall-mihomo: true
 - name: A🟢🇬🇧res[🤖💬🔮🧩]_dokng.com_6ca8181b
   port: 824
   server: 187.55.33.19
@@ -2179,7 +1913,6 @@ proxies:
   tls: true
   type: http
   udp: true
-  x-toolall-mihomo: true
 - client-fingerprint: chrome
   name: D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_7a493283
   network: ws
@@ -2194,7 +1927,6 @@ proxies:
     headers:
       Host: joyfuller-altruists.quick-cdn.net
     path: /ws
-  x-toolall-mihomo: true
 - name: D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_9efa9355
   password: 'null'
   port: 9002
@@ -2204,7 +1936,6 @@ proxies:
   type: http
   udp: true
   username: 'null'
-  x-toolall-mihomo: true
 - alpn:
   - http/1.1
   client-fingerprint: chrome
@@ -2220,17 +1951,14 @@ proxies:
     headers:
       Host: sowt-analitics.me
     path: /gateway/v1/ws/4988a090b20f2c75aede7e1984d20ad9
-  x-toolall-mihomo: true
 - name: A+🟢🇺🇸mob[📺]_dokng.com_a81b464f
   password: tta09q3b
   port: 62000
   server: 23.230.200.136
   skip-cert-verify: true
-  sub_tag: K001-260618
   type: socks5
   udp: true
   username: uqywawrz
-  x-toolall-mihomo: true
 - name: D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_5db9da42
   port: 9002
   server: 193.176.84.33
@@ -2238,7 +1966,6 @@ proxies:
   tls: true
   type: http
   udp: true
-  x-toolall-mihomo: true
 - name: D🔴🇲🇽hos_dokng.com_6938d0ba
   password: KsPAxZGn
   port: 42000
@@ -2250,10 +1977,8 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 64.204.147.90
-  sub_tag: M003-260806
   type: ss
   udp: true
-  x-toolall-mihomo: true
 - alpn:
   - h3
   auth-str: dongtaiwang.com
@@ -2264,7 +1989,6 @@ proxies:
   skip-cert-verify: true
   type: hysteria
   up: '20'
-  x-toolall-mihomo: true
 - name: D🔴🇪🇨hos[🤖💬🧩📺]_dokng.com_b7f302f8
   password: ''
   port: 9443
@@ -2274,7 +1998,6 @@ proxies:
   type: http
   udp: true
   username: ''
-  x-toolall-mihomo: true
 - name: D🔴🇸🇬hos[🤖💬🔮🧩]_dokng.com_a574a80e
   port: 443
   server: 154.26.139.29
@@ -2282,7 +2005,6 @@ proxies:
   tls: true
   type: http
   udp: true
-  x-toolall-mihomo: true
 - name: D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_73e4f799
   port: 443
   server: fan.365747.xyz
@@ -2291,18 +2013,15 @@ proxies:
   type: http
   udp: true
   username: bnVsbDpudWxs
-  x-toolall-mihomo: true
 - name: D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_36d2d703
   password: ''
   port: 443
   server: 137.175.22.52
   skip-cert-verify: true
-  sub_tag: K001-260618
   tls: true
   type: http
   udp: true
   username: ''
-  x-toolall-mihomo: true
 - name: D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_5ff8f0c1
   password: 'null'
   port: 443
@@ -2312,7 +2031,6 @@ proxies:
   type: http
   udp: true
   username: 'null'
-  x-toolall-mihomo: true
 - name: D🔴🇮🇩hos_dokng.com_9eb2eb98
   password: APJ7RmY9
   port: 62000
@@ -2334,7 +2052,6 @@ proxies:
   type: http
   udp: true
   username: testuser1
-  x-toolall-mihomo: true
 - name: D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_89c03d18
   password: None
   port: 9002
@@ -2343,7 +2060,6 @@ proxies:
   tls: true
   type: http
   udp: true
-  x-toolall-mihomo: true
 - name: C🟠🇸🇬hos[🤖💬🔮🧩]_dokng.com_3f00e4b9
   port: 443
   server: 154.26.138.236
@@ -2351,7 +2067,6 @@ proxies:
   tls: true
   type: http
   udp: true
-  x-toolall-mihomo: true
 - name: C🟠🇸🇬hos[🤖💬🔮🧩]_dokng.com_5a7a558f
   port: 443
   server: 154.26.139.23
@@ -2370,7 +2085,6 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  x-toolall-mihomo: true
 - alpn:
   - h3
   auth-str: dongtaiwang.com
@@ -2382,7 +2096,6 @@ proxies:
   skip-cert-verify: true
   type: hysteria
   up: '20'
-  x-toolall-mihomo: true
 - name: C🟠🇸🇬hos[🤖💬🔮📺]_dokng.com_3897e32e
   port: 443
   server: 185.250.38.137
@@ -2390,7 +2103,6 @@ proxies:
   tls: true
   type: http
   udp: true
-  x-toolall-mihomo: true
 - cipher: aes-256-gcm
   name: A🟢🇧🇷res[🤖💬🧩🎵]_dokng.com_0d6bf244
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -2398,7 +2110,6 @@ proxies:
   server: 151.244.213.18
   type: ss
   udp: true
-  x-toolall-mihomo: true
 - cipher: aes-256-gcm
   name: A🟢🇧🇷res[🤖💬🧩🎵]_dokng.com_5ca8d037
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -2406,7 +2117,6 @@ proxies:
   server: 151.244.213.27
   type: ss
   udp: true
-  x-toolall-mihomo: true
 - alterId: 0
   cipher: auto
   name: C🟠🇩🇪hos[🤖💬🔮📺]_dokng.com_30d30c04
@@ -2423,7 +2133,6 @@ proxies:
   tls: true
   type: http
   udp: true
-  x-toolall-mihomo: true
 - name: D🔴🇸🇬hos[🤖💬🔮🧩]_dokng.com_4717dfbd
   port: 443
   server: 154.26.139.29
@@ -2438,7 +2147,6 @@ proxies:
   tls: true
   type: http
   udp: true
-  x-toolall-mihomo: true
 - name: C🟠🇸🇬hos[🤖💬🔮🧩]_dokng.com_789453ee
   port: 443
   server: 154.26.138.216
@@ -2446,7 +2154,6 @@ proxies:
   tls: true
   type: http
   udp: true
-  x-toolall-mihomo: true
 - alterId: 0
   cipher: auto
   name: C🟠🇩🇪hos[🤖💬🔮🧩]_dokng.com_4753fa7d
@@ -2458,7 +2165,6 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  x-toolall-mihomo: true
 - name: C🟠🇸🇬hos[🤖💬🔮🧩]_dokng.com_758c9a6d
   port: 443
   server: 154.26.138.248
@@ -2466,7 +2172,6 @@ proxies:
   tls: true
   type: http
   udp: true
-  x-toolall-mihomo: true
 - alpn:
   - h3
   auth-str: dongtaiwang.com
@@ -2477,7 +2182,6 @@ proxies:
   skip-cert-verify: true
   type: hysteria
   up: '11'
-  x-toolall-mihomo: true
 - alterId: 0
   cipher: auto
   name: C🟠🇩🇪hos[🤖💬🔮🧩]_dokng.com_834a4664
@@ -2490,7 +2194,6 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  x-toolall-mihomo: true
 - name: C🟠🇸🇬hos[🤖💬🔮🧩]_dokng.com_54e2ddb1
   port: 443
   server: 154.26.139.23
@@ -2498,7 +2201,6 @@ proxies:
   tls: true
   type: http
   udp: true
-  x-toolall-mihomo: true
 - name: D🔴🇬🇧hos[🤖💬🎵🎮]_dokng.com_54a9ee97
   password: e4b72b531a2d10900519
   port: 443
@@ -2520,7 +2222,6 @@ proxies:
   tls: true
   type: vless
   uuid: bf6f8771-654f-4072-a1c9-dadb3b36da56
-  x-toolall-mihomo: true
 - name: D🔴🇸🇬hos[🤖💬🔮🧩]_dokng.com_955fdc9a
   port: 443
   server: 154.26.139.27
@@ -2528,7 +2229,6 @@ proxies:
   tls: true
   type: http
   udp: true
-  x-toolall-mihomo: true
 - alterId: 0
   cipher: auto
   name: A🟢🇧🇷res[🤖💬🧩🎵]_dokng.com_6508357d
@@ -2554,7 +2254,6 @@ proxies:
   tls: true
   type: http
   udp: true
-  x-toolall-mihomo: true
 - alterId: 0
   cipher: auto
   name: A🟢🇧🇷res[🤖💬🧩🎵]_dokng.com_874842ad
@@ -2567,7 +2266,6 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  x-toolall-mihomo: true
 - name: C🟠🇸🇬hos[🤖💬🔮🧩]_dokng.com_5a01c17c
   port: 443
   server: 154.26.138.229
@@ -2575,7 +2273,6 @@ proxies:
   tls: true
   type: http
   udp: true
-  x-toolall-mihomo: true
 - alterId: 0
   cipher: auto
   name: C🟠🇩🇪hos[🤖💬🔮🧩]_dokng.com_64c7c18e
@@ -2604,7 +2301,6 @@ proxies:
   tls: true
   type: vless
   uuid: 4b0f681b-16c7-449e-a9f3-e2fda6690633
-  x-toolall-mihomo: true
 - name: A🟢🇬🇧res[🤖💬🔮🧩]_dokng.com_2f19804f
   port: 825
   server: 187.55.33.19
@@ -2621,7 +2317,6 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  x-toolall-mihomo: true
 - name: C🟠🇸🇬hos[🤖💬🔮🧩]_dokng.com_9aaa6a43
   port: 443
   server: 154.26.139.14
@@ -2629,7 +2324,6 @@ proxies:
   tls: true
   type: http
   udp: true
-  x-toolall-mihomo: true
 - alterId: 0
   cipher: auto
   name: C🟠🇩🇪hos[🤖💬🔮🧩]_dokng.com_d1ef9aa5
@@ -2641,7 +2335,6 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  x-toolall-mihomo: true
 - alterId: 0
   cipher: auto
   name: A🟢🇧🇷res[🤖💬🧩🎵]_dokng.com_17080b4a
@@ -2653,7 +2346,6 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  x-toolall-mihomo: true
 - client-fingerprint: random
   flow: xtls-rprx-vision
   name: A🟢🇧🇷res[🤖💬🧩🎵]_dokng.com_56b5e4bc
@@ -2667,7 +2359,6 @@ proxies:
   type: vless
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  x-toolall-mihomo: true
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: C🟠🇪🇪hos[🤖💬🔮🧩]_dokng.com_3cf318e9
@@ -2681,7 +2372,6 @@ proxies:
   tls: true
   type: vless
   uuid: da2eb7cb-3d82-597a-80de-ddde254f8b0e
-  x-toolall-mihomo: true
 - alterId: 0
   cipher: auto
   name: A🟢🇧🇷res[🤖💬🧩🎵]_dokng.com_6998f853
@@ -2694,7 +2384,6 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  x-toolall-mihomo: true
 - client-fingerprint: random
   flow: xtls-rprx-vision
   name: A🟢🇧🇷res[🤖💬🧩🎵]_dokng.com_75edb635
@@ -2710,7 +2399,6 @@ proxies:
   type: vless
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  x-toolall-mihomo: true
 - name: D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_568f056a
   port: 443
   server: 149.34.248.65
@@ -2729,7 +2417,6 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  x-toolall-mihomo: true
 - name: D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_c52f2f9b
   password: 'null'
   port: 9002
@@ -2746,7 +2433,6 @@ proxies:
   tls: true
   type: http
   udp: true
-  x-toolall-mihomo: true
 - name: D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_c6eb9190
   port: 443
   server: 38.28.193.39
@@ -2758,11 +2444,9 @@ proxies:
   port: 443
   server: 68.235.56.59
   skip-cert-verify: true
-  sub_tag: R002-260618
   tls: true
   type: http
   udp: true
-  x-toolall-mihomo: true
 - client-fingerprint: random
   flow: xtls-rprx-vision
   name: A🟢🇧🇷res[🤖💬🧩🎵]_dokng.com_41824d11
@@ -2776,7 +2460,6 @@ proxies:
   tls: true
   type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  x-toolall-mihomo: true
 - alpn:
   - h3
   auth-str: dongtaiwang.com
@@ -2788,7 +2471,6 @@ proxies:
   skip-cert-verify: true
   type: hysteria
   up: '20'
-  x-toolall-mihomo: true
 - name: D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_c562dcb3
   port: 9002
   server: 193.176.84.27
@@ -2814,7 +2496,6 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  x-toolall-mihomo: true
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: C🟠🇩🇪hos[🤖💬🔮🎵]_dokng.com_355d8526
@@ -2828,11 +2509,9 @@ proxies:
   tls: true
   type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  x-toolall-mihomo: true
 - client-fingerprint: firefox
   name: D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_9398e7d1
   network: ws
-  packet-encoding: xudp
   port: 443
   server: 151.101.1.242
   servername: anecdotal-part.video-streams.org
@@ -2843,12 +2522,10 @@ proxies:
     headers:
       Host: anecdotal-part.video-streams.org
     path: /ws
-  x-toolall-mihomo: true
 - client-fingerprint: random
   flow: xtls-rprx-vision
   name: A🟢🇧🇷res[🤖💬🧩🎵]_dokng.com_3bb67d21
   network: tcp
-  packet-encoding: xudp
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
@@ -2858,7 +2535,6 @@ proxies:
   tls: true
   type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  x-toolall-mihomo: true
 - alterId: 0
   cipher: auto
   name: C🟠🇩🇪hos[🤖💬🔮🧩]_dokng.com_7f5f1d21
@@ -2881,12 +2557,8 @@ proxies:
   tls: true
   type: http
   udp: true
-  x-toolall-mihomo: true
 - alterId: 0
   cipher: auto
-  country: 🇺🇸US
-  h2-opts: {}
-  http-opts: {}
   name: C🟠🇩🇪hos[🤖💬🔮🧩]_dokng.com_5cb9e71f
   network: tcp
   port: 1270
@@ -2895,16 +2567,13 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  x-toolall-mihomo: true
 - name: D🔴🇨🇦hos[🤖💬🔮🧩]_dokng.com_52259ba5
   port: 443
   server: 142.44.210.129
   skip-cert-verify: true
-  sub_tag: Z001-260618
   tls: true
   type: http
   udp: true
-  x-toolall-mihomo: true
 - alterId: 0
   cipher: auto
   name: D🔴🇩🇪hos[🤖💬🔮🧩]_dokng.com_9cde755d
@@ -2915,7 +2584,6 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  x-toolall-mihomo: true
 - cipher: aes-256-gcm
   name: A🟢🇧🇷res[🤖💬🧩🎵]_dokng.com_46463f7e
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -2923,7 +2591,6 @@ proxies:
   server: 151.244.213.45
   type: ss
   udp: true
-  x-toolall-mihomo: true
 - alterId: 0
   cipher: auto
   name: A🟢🇧🇷res[🤖💬🧩🎵]_dokng.com_3f961c25
@@ -2959,7 +2626,6 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  x-toolall-mihomo: true
 - alterId: 0
   cipher: auto
   name: A🟢🇧🇷res[🤖💬🧩🎵]_dokng.com_64b7a9ff
@@ -2972,7 +2638,6 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  x-toolall-mihomo: true
 - alterId: 0
   cipher: auto
   name: A🟢🇧🇷res[🤖💬🧩🎵]_dokng.com_71a4b644
@@ -2996,7 +2661,6 @@ proxies:
   tls: true
   type: vless
   uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  x-toolall-mihomo: true
 - name: D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_5f4c9186
   port: 9002
   server: 193.176.84.31
@@ -3004,15 +2668,12 @@ proxies:
   tls: true
   type: http
   udp: true
-  x-toolall-mihomo: true
 - client-fingerprint: firefox
   name: D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_306dfdb4
   network: ws
-  packet-encoding: xudp
   port: 443
   server: 151.101.129.242
   servername: joyfuller-altruists.quick-cdn.net
-  sub_tag: M003-260806
   tls: true
   type: vless
   udp: true
@@ -3022,8 +2683,6 @@ proxies:
       Host: joyfuller-altruists.quick-cdn.net
       User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/56.0.2924.87 Safari/537.36
     path: /ws
-  x-toolall-mihomo: true
-  xudp: true
 - name: A🟢🇬🇧res[🤖💬🔮🧩]_dokng.com_3984acf0
   port: 837
   server: 89.207.179.114
@@ -3036,7 +2695,6 @@ proxies:
   server: 151.244.213.9
   type: ss
   udp: true
-  x-toolall-mihomo: true
 - client-fingerprint: random
   flow: xtls-rprx-vision
   name: A🟢🇧🇷res[🤖💬🧩🎵]_dokng.com_5e346736
@@ -3052,7 +2710,6 @@ proxies:
   type: vless
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  x-toolall-mihomo: true
 - alpn:
   - http/1.1
   client-fingerprint: chrome
@@ -3068,7 +2725,6 @@ proxies:
     headers:
       Host: hub.victoriamet.net
     path: /gateway/v1/ws/0b9a45f442be0384dc7d896585f0f588
-  x-toolall-mihomo: true
 - alpn:
   - h3
   auth-str: dongtaiwang.com
@@ -3080,7 +2736,6 @@ proxies:
   skip-cert-verify: true
   type: hysteria
   up: '11'
-  x-toolall-mihomo: true
 - name: C🟠🇸🇬hos[🤖💬🔮🧩]_dokng.com_865f703b
   port: 443
   server: 194.233.73.140
@@ -3088,7 +2743,6 @@ proxies:
   tls: true
   type: http
   udp: true
-  x-toolall-mihomo: true
 - alterId: 0
   cipher: auto
   name: A🟢🇧🇷res[🤖💬🧩🎵]_dokng.com_31d4c44d
@@ -3102,7 +2756,6 @@ proxies:
   flow: xtls-rprx-vision
   name: A🟢🇪🇸res[💬🔮🧩🎞️]_dokng.com_3dc3fc39
   network: tcp
-  packet-encoding: xudp
   port: 443
   reality-opts:
     public-key: WgZwocWa7C-smuu-d1SreoeSHICZ-MTilrIA5XQ0lmY
@@ -3112,7 +2765,6 @@ proxies:
   tls: true
   type: vless
   uuid: 45e66283-51ea-4184-8104-bef27b73b989
-  x-toolall-mihomo: true
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
   name: C🟠🇯🇵hos[🤖💬🔮🧩]_dokng.com_640f49e0
@@ -3125,7 +2777,6 @@ proxies:
   tls: true
   type: vless
   uuid: 90f63942-02d5-478c-bc7f-039f8ba6fdd9
-  x-toolall-mihomo: true
 - name: C🟠🇸🇬hos[🤖💬🔮📺]_dokng.com_c6c00e35
   port: 443
   server: 154.26.138.244
@@ -3133,7 +2784,6 @@ proxies:
   tls: true
   type: http
   udp: true
-  x-toolall-mihomo: true
 - alterId: 0
   cipher: auto
   name: A🟢🇧🇷res[🤖💬🧩🎵]_dokng.com_9aa1b863
@@ -3164,7 +2814,6 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  x-toolall-mihomo: true
 - name: D🔴🇲🇽hos_dokng.com_a749b37b
   password: DJy1T0dt
   port: 42000
@@ -3178,7 +2827,6 @@ proxies:
   tls: true
   type: http
   udp: true
-  x-toolall-mihomo: true
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: A🟢🇭🇰res[🔮🧩🎵🎞️]_dokng.com_7c3a69de
@@ -3192,7 +2840,6 @@ proxies:
   tls: true
   type: vless
   uuid: a43d2226-c682-4bd5-a23b-45af981ee9d4
-  x-toolall-mihomo: true
 - alterId: 0
   cipher: auto
   name: A🟢🇧🇷res[🤖💬🧩🎵]_dokng.com_9f47fcfb
@@ -3204,7 +2851,6 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  x-toolall-mihomo: true
 - name: D🔴🇸🇬hos[🤖💬🔮🧩]_dokng.com_77149144
   port: 443
   server: 154.26.138.78
@@ -3212,7 +2858,6 @@ proxies:
   tls: true
   type: http
   udp: true
-  x-toolall-mihomo: true
 - alterId: 0
   cipher: auto
   name: U⚪🏳️ukn[🤖💬🔮🧩]_dokng.com_9061488d
@@ -3232,7 +2877,6 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  x-toolall-mihomo: true
 - name: C🟠🇸🇬hos[🤖💬🔮🧩]_dokng.com_ba075fd3
   port: 443
   server: 185.250.38.135
@@ -3240,7 +2884,6 @@ proxies:
   tls: true
   type: http
   udp: true
-  x-toolall-mihomo: true
 - client-fingerprint: random
   flow: xtls-rprx-vision
   name: A🟢🇧🇷res[🤖💬🧩🎵]_dokng.com_4d17e8c8
@@ -3254,7 +2897,6 @@ proxies:
   tls: true
   type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  x-toolall-mihomo: true
 - client-fingerprint: random
   flow: xtls-rprx-vision
   name: D🔴🇨🇭hos[🤖💬🔮🧩]_dokng.com_2316f7cd
@@ -3268,7 +2910,6 @@ proxies:
   tls: true
   type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  x-toolall-mihomo: true
 - name: D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_96a245b3
   port: 443
   server: fan.226278.xyz
@@ -3287,7 +2928,6 @@ proxies:
   sni: bing.com
   type: hysteria
   up: 11 Mbps
-  x-toolall-mihomo: true
 - name: D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_684bb6f6
   port: 9002
   server: 193.176.84.29
@@ -3295,7 +2935,6 @@ proxies:
   tls: true
   type: http
   udp: true
-  x-toolall-mihomo: true
 - alterId: 0
   cipher: auto
   name: A🟢🇧🇷res[🤖💬🧩🎵]_dokng.com_4eeebcda
@@ -3307,7 +2946,6 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  x-toolall-mihomo: true
 - alterId: 0
   cipher: auto
   name: A🟢🇧🇷res[🤖💬🧩🎵]_dokng.com_786aef4d
@@ -3329,7 +2967,6 @@ proxies:
   tls: true
   type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  x-toolall-mihomo: true
 - name: D🔴🇸🇬hos[🤖💬🔮🎵]_dokng.com_d514399a
   port: 443
   server: 154.26.139.24
@@ -3337,7 +2974,6 @@ proxies:
   tls: true
   type: http
   udp: true
-  x-toolall-mihomo: true
 - alterId: 0
   cipher: auto
   name: A🟢🇧🇷res[🤖💬🧩🎵]_dokng.com_7ed898eb
@@ -3349,12 +2985,8 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  x-toolall-mihomo: true
 - alterId: 0
   cipher: auto
-  country: 🇺🇸US
-  h2-opts: {}
-  http-opts: {}
   name: C🟠🇩🇪hos[🤖💬🔮🧩]_dokng.com_53aa99b0
   network: tcp
   port: 1270
@@ -3363,7 +2995,6 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  x-toolall-mihomo: true
 - name: C🟠🇸🇬hos[🤖💬🔮🧩]_dokng.com_b453c6fe
   port: 443
   server: 154.26.138.166
@@ -3371,12 +3002,8 @@ proxies:
   tls: true
   type: http
   udp: true
-  x-toolall-mihomo: true
 - alterId: 0
   cipher: auto
-  country: 🇺🇸US
-  h2-opts: {}
-  http-opts: {}
   name: C🟠🇩🇪hos[🤖💬🔮🧩]_dokng.com_8f5a8b47
   network: tcp
   port: 1270
@@ -3385,7 +3012,6 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  x-toolall-mihomo: true
 - alpn:
   - http/1.1
   client-fingerprint: chrome
@@ -3401,7 +3027,6 @@ proxies:
     headers:
       Host: cdn.playremote.stream
     path: /session-ws
-  x-toolall-mihomo: true
 - name: D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_53386770
   password: None
   port: 9002
@@ -3410,7 +3035,6 @@ proxies:
   tls: true
   type: http
   udp: true
-  x-toolall-mihomo: true
 - alpn:
   - h3
   auth-str: github.com/Alvin9999-newpac/fanqiang
@@ -3421,7 +3045,6 @@ proxies:
   skip-cert-verify: true
   type: hysteria
   up: '11'
-  x-toolall-mihomo: true
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: A+🟢🇵🇱mob[🤖💬🔮🧩]_dokng.com_2e53a08e
@@ -3435,7 +3058,6 @@ proxies:
   tls: true
   type: vless
   uuid: 62042f4d-edda-48f7-9988-6e4e99c2ee2b
-  x-toolall-mihomo: true
 - name: D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_79b84c45
   port: 9002
   server: 193.176.84.32
@@ -3443,17 +3065,14 @@ proxies:
   tls: true
   type: http
   udp: true
-  x-toolall-mihomo: true
 - name: D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_7cf8e909
   port: 443
   server: 23.133.176.14
   skip-cert-verify: true
   sni: 23.133.176.14
-  sub_tag: R002-260618
   tls: true
   type: http
   udp: true
-  x-toolall-mihomo: true
 - name: D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_c5d95c60
   password: None
   port: 9002
@@ -3462,7 +3081,6 @@ proxies:
   tls: true
   type: http
   udp: true
-  x-toolall-mihomo: true
 - name: C🟠🇬🇷hos[🤖💬🧩🎵]_dokng.com_4cc1e630
   password: ''
   port: 443
@@ -3472,7 +3090,6 @@ proxies:
   type: http
   udp: true
   username: ''
-  x-toolall-mihomo: true
 - name: D🔴🇹🇭hos_dokng.com_8223a0ff
   password: Ks4Iab43
   port: 42000
@@ -3503,6 +3120,12 @@ proxies:
   server: 144.225.47.8
   type: socks5
   username: Tek2x6av
+- name: D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_d3d06864
+  port: 443
+  server: fan.365747.xyz
+  skip-cert-verify: true
+  tls: true
+  type: http
 - name: C🟠🇹🇭hos[🤖💬🔮📺]_dokng.com_862cc2c2
   port: 9443
   server: 103.58.150.11
@@ -3537,7 +3160,6 @@ proxies:
   type: http
   udp: true
   username: ''
-  x-toolall-mihomo: true
 - name: D🔴🇹🇭hos_dokng.com_976fc8cd
   password: ao3W5ZML
   port: 42000
@@ -3586,7 +3208,6 @@ proxies:
   type: http
   udp: true
   username: 'null'
-  x-toolall-mihomo: true
 - name: A🟢🇹🇭res_dokng.com_b1a55893
   password: VAwyJQX0iKMJiyCw5UVK9wGH
   port: 42000
@@ -3612,7 +3233,6 @@ proxies:
   tls: true
   type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  x-toolall-mihomo: true
 - alpn:
   - h2
   - http/1.1
@@ -3625,7 +3245,6 @@ proxies:
   tls: true
   type: vless
   uuid: 51d16b84-aa13-4150-9763-b2f517b4d776
-  x-toolall-mihomo: true
 - name: D🔴🇹🇭hos_dokng.com_5acf8d13
   password: KT5hiU8o
   port: 42000
@@ -3645,7 +3264,6 @@ proxies:
   tls: true
   type: vless
   uuid: 01031a63-071e-4f08-be37-1cfd2ff60f4c
-  x-toolall-mihomo: true
 - name: D🔴🇮🇩hos_dokng.com_438f0e04
   password: KzL82W3E
   port: 62000
@@ -3668,7 +3286,6 @@ proxies:
   type: http
   udp: true
   username: testuser1
-  x-toolall-mihomo: true
 - client-fingerprint: random
   flow: xtls-rprx-vision
   name: C🟠🇩🇪hos[🤖💬🔮🧩]_dokng.com_52e6eea6
@@ -3682,7 +3299,6 @@ proxies:
   tls: true
   type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  x-toolall-mihomo: true
 - name: D🔴🇺🇸mob[🤖💬🔮🎵]_dokng.com_8675e764
   port: 8443
   server: 162.191.87.112
@@ -3709,7 +3325,6 @@ proxies:
   tls: true
   type: vless
   uuid: 0fcaa241-ef61-41a2-89b8-55e8e668ead8
-  x-toolall-mihomo: true
 - name: D🔴🇯🇵hos_dokng.com_736d60c9
   password: EGJDy5Kg
   port: 42000
@@ -3721,7 +3336,6 @@ proxies:
   client-fingerprint: chrome
   name: C🟠🇺🇸hos[🎮🔍]_dokng.com_a695a259
   network: ws
-  packet-encoding: xudp
   port: 443
   server: 104.18.46.158
   servername: xx.jimobenpao.com
@@ -3732,7 +3346,6 @@ proxies:
     headers:
       Host: xx.jimobenpao.com
     path: /
-  x-toolall-mihomo: true
 - name: A🟢🇻🇳res_dokng.com_527aaa07
   password: jHsK2gqs
   port: 62000
@@ -3752,7 +3365,6 @@ proxies:
   tls: true
   type: vless
   uuid: f1e2d3c4-b5a6-7987-6e5d-4c3b2a1f0e9d
-  x-toolall-mihomo: true
 - client-fingerprint: firefox
   name: C🟠🇸🇪hos[📚]_dokng.com_52e6be4a
   network: tcp
@@ -3765,7 +3377,6 @@ proxies:
   tls: true
   type: vless
   uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
-  x-toolall-mihomo: true
 - alterId: 0
   cipher: auto
   name: C🟠🇩🇪hos[🤖💬🔮🧩]_dokng.com_78f42e5f
@@ -3777,7 +3388,6 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  x-toolall-mihomo: true
 - client-fingerprint: firefox
   name: C🟠🇸🇪hos[🤖💬🔮🎮]_dokng.com_0d581d70
   network: tcp
@@ -3790,7 +3400,6 @@ proxies:
   tls: true
   type: vless
   uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
-  x-toolall-mihomo: true
 - client-fingerprint: firefox
   name: C🟠🇸🇪hos[🤖💬🔮🎮]_dokng.com_36ca7b82
   port: 443
@@ -3802,14 +3411,12 @@ proxies:
   tls: true
   type: vless
   uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
-  x-toolall-mihomo: true
 - name: C🟠🇸🇬hos[🤖💬🎵🎮]_dokng.com_134e7aa6
   password: dca14e9f-0501-4b65-b740-b801c09fd80c
   port: 16435
   server: 168.138.161.153
   sni: zaobasg.890718.xyz
   type: hysteria2
-  x-toolall-mihomo: true
 - name: C🟠🇭🇰hos_dokng.com_5800c22b
   password: '6666'
   port: 6666
@@ -3840,7 +3447,6 @@ proxy-groups:
   - D🔴🇩🇪mob[🤖💬🔮🧩]_dokng.com_36a8a1a0
   - D🔴🇩🇪mob[🤖💬🔮🧩]_dokng.com_9d661433
   - D🔴🇩🇪mob[🤖💬🔮🧩]_dokng.com_36025cc0
-  - D🔴🇨🇳hos[🐙]_dokng.com_50b76078
   - D🔴🇺🇸hos[🤖💬🎵🎞️]_dokng.com_9a741d92
   - C🟠🇳🇱hos[🤖💬🧩📺]_dokng.com_cb171489
   - D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_d16eb79e
@@ -3851,12 +3457,10 @@ proxy-groups:
   - D🔴🇩🇪mob[🤖💬🔮🧩]_dokng.com_4760637c
   - D🔴🇺🇸hos[🤖🔮🧩🎵]_dokng.com_381417ea
   - D🔴🇩🇪hos[🤖💬🔮🧩]_dokng.com_778456a6
-  - U⚪🏳️ukn_dokng.com_b6d779ca
   - D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_a0228fd5
   - D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_488acb25
   - A🟢🇺🇸res[🤖💬🔮🧩]_dokng.com_6f1156a1
   - A🟢🇺🇸res[🤖💬🔮🧩]_dokng.com_0e08af6f
-  - D🔴🇨🇳hos[🐙]_dokng.com_949194d9
   - A🟢🇺🇸res[🤖💬🔮🧩]_dokng.com_1fc323c1
   - C🟠🇯🇵hos[🤖💬🧩🎵]_dokng.com_351d19b4
   - D🔴🇨🇦hos[🤖💬🔮🧩]_dokng.com_81a6b847
@@ -3884,7 +3488,6 @@ proxy-groups:
   - D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_6f796898
   - D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_5d053ea7
   - A🟢🇺🇸res[🤖💬🔮🧩]_dokng.com_8ff10ffc
-  - D🔴🇨🇳hos[🐙]_dokng.com_48496f55
   - D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_b89269ab
   - D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_422a39ff
   - D🔴🇺🇸hos[🤖💬🧩📺]_dokng.com_48cfe241
@@ -3942,6 +3545,7 @@ proxy-groups:
   - D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_d0eef705
   - D🔴🇩🇪mob[🤖💬🔮🧩]_dokng.com_78826688
   - D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_7cb56d5d
+  - D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_808c9c02
   - D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_86400615
   - D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_c8b57947
   - D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_847f2db1
@@ -4170,6 +3774,7 @@ proxy-groups:
   - D🔴🇹🇭hos_dokng.com_3740a210
   - D🔴🇹🇭hos_dokng.com_4bf27ab1
   - D🔴🇲🇽hos_dokng.com_445b01af
+  - D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_d3d06864
   - C🟠🇹🇭hos[🤖💬🔮📺]_dokng.com_862cc2c2
   - A🟢🇹🇭res_dokng.com_62c7d007
   - C🟠🇹🇭hos_dokng.com_b691b0e7
@@ -4273,6 +3878,7 @@ proxy-groups:
   - D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_9c80833a
   - D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_795b2e43
   - D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_d0eef705
+  - D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_808c9c02
   - D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_86400615
   - D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_847f2db1
   - D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_935a8963
@@ -4288,7 +3894,6 @@ proxy-groups:
   - D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_c35ee482
   - D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_4f44ec71
   - D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_ebfd5d9a
-  - D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_b7c7656f
   - 🌐 Global
   - DIRECT
 - name: ⚡ 自动优选
@@ -4297,62 +3902,62 @@ proxy-groups:
   - A🟢🇹🇼res[🤖💬🧩📺]_dokng.com_842d1751
   - D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_1db8b948
   - D🔴🇩🇪mob[🤖💬🔮🧩]_dokng.com_9d661433
-  - D🔴🇺🇸hos[🤖💬🔮🎮]_dokng.com_82f6677a
-  - D🔴🇩🇪hos[🤖💬🔮🧩]_dokng.com_778456a6
-  - D🔴🇨🇳hos[🐙]_dokng.com_949194d9
-  - D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_7a5830bb
-  - D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_6520b963
-  - D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_6572aef9
-  - D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_9bb41e55
-  - D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_422a39ff
-  - D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_41453a1e
-  - D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_c850f553
-  - D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_7b64c972
-  - C🟠🇫🇷hos[🤖💬🔮🧩]_dokng.com_a19214b2
-  - D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_5b359064
-  - D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_6d7dfea7
-  - D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_cc9cfe69
-  - D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_9b101db6
-  - D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_d0eef705
-  - C🟠🇫🇷hos[🤖💬🔮🧩]_dokng.com_99929907
-  - D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_379e27e9
-  - D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_c83f4fbe
-  - A🟢🇲🇽res[🤖💬🧩🎵]_dokng.com_810cdf21
-  - C🟠🇫🇷hos[🤖💬🔮🧩]_dokng.com_7a980292
-  - D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_93e551ec
-  - D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_c4a93193
-  - D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_53793297
-  - D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_aa103132
-  - D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_6418a5b7
-  - D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_a18937fd
-  - D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_bcab7070
-  - D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_5a16ef58
-  - U⚪🏳️ukn[🤖💬🧩🎵]_dokng.com_24c1e472
-  - D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_a64e2ecd
-  - A🟢🇯🇵res[🤖💬🔮🧩]_dokng.com_b7bea00f
-  - D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_7a493283
-  - C🟠🇩🇪hos[🤖💬🔮🧩]_dokng.com_9be42e9d
-  - D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_5ff8f0c1
-  - C🟠🇸🇬hos[🤖💬🔮🧩]_dokng.com_5a7a558f
-  - C🟠🇩🇪hos[🤖💬🔮📺]_dokng.com_30d30c04
-  - C🟠🇸🇬hos[🤖💬🔮🧩]_dokng.com_758c9a6d
-  - D🔴🇸🇬hos[🤖💬🔮🧩]_dokng.com_955fdc9a
-  - C🟠🇸🇬hos[🤖💬🔮🧩]_dokng.com_5a01c17c
-  - C🟠🇸🇬hos[🤖💬🔮🧩]_dokng.com_9aaa6a43
-  - A🟢🇧🇷res[🤖💬🧩🎵]_dokng.com_75edb635
-  - D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_5d58ec38
-  - C🟠🇩🇪hos[🤖💬🔮🎵]_dokng.com_355d8526
-  - C🟠🇩🇪hos[🤖💬🔮🧩]_dokng.com_5cb9e71f
-  - C🟠🇩🇪hos[🤖💬🔮🧩]_dokng.com_60e548e7
-  - D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_306dfdb4
-  - C🟠🇸🇬hos[🤖💬🔮🧩]_dokng.com_865f703b
-  - D🔴🇳🇱hos[🤖💬🧩🎵]_dokng.com_6a032fa5
-  - D🔴🇸🇬hos[🤖💬🔮🧩]_dokng.com_77149144
-  - D🔴🇨🇭hos[🤖💬🔮🧩]_dokng.com_2316f7cd
-  - A🟢🇪🇸res[🤖💬🧩🎵]_dokng.com_731debbf
-  - U⚪🏳️ukn[🎮🔍]_dokng.com_dee47700
-  - D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_c5d95c60
-  - D🔴🇲🇽hos_dokng.com_445b01af
+  - D🔴🇩🇪mob[🤖💬🔮🧩]_dokng.com_836f3c93
+  - D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_a0228fd5
+  - D🔴🇨🇦hos[🤖💬🔮🧩]_dokng.com_81a6b847
+  - D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_7e2a1103
+  - A🟢🇺🇸res[🤖💬🔮🧩]_dokng.com_ff2ab602
+  - D🔴🇺🇸hos[🤖💬🧩📺]_dokng.com_4c7fa0b5
+  - D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_5d053ea7
+  - D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_d2ba0ed9
+  - D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_8ef0180a
+  - D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_9e8e2f2a
+  - A🟢🇩🇪res[🤖💬🧩📺]_dokng.com_8feb9ad6
+  - D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_9aeda9fd
+  - D🔴🇩🇪hos[🤖💬🧩🎵]_dokng.com_64330430
+  - D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_fe8f515a
+  - D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_65beaca9
+  - C🟠🇫🇷hos[🤖💬🔮🧩]_dokng.com_8dacafe3
+  - D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_808c9c02
+  - D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_701a18bd
+  - D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_88de93f5
+  - D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_7a217f0f
+  - D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_c35ee482
+  - D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_b7c7656f
+  - D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_e6ed9bec
+  - A🟢🇩🇪res[🤖💬🔮🧩]_dokng.com_1e2b47e6
+  - D🔴🇺🇸hos[🤖💬🔮📺]_dokng.com_7b949e55
+  - A🟢🇺🇸res[🤖💬🔮🎵]_dokng.com_c6a5604f
+  - D🔴🇬🇷hos[🤖💬🧩🎵]_dokng.com_8d8bfa9f
+  - A🟢🇺🇸res[🤖💬🧩📺]_dokng.com_004a77a2
+  - D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_b56341df
+  - D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_62c927ce
+  - D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_700e2444
+  - D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_f8ed7ce5
+  - D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_f6092dd9
+  - C🟠🇩🇪hos[🤖💬🔮🧩]_dokng.com_646e4be9
+  - D🔴🇪🇨hos[🤖💬🧩📺]_dokng.com_b7f302f8
+  - A🟢🇧🇷res[🤖💬🧩🎵]_dokng.com_27770ac8
+  - D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_33376466
+  - D🔴🇸🇬hos[🤖💬🔮🧩]_dokng.com_4717dfbd
+  - D🔴🇺🇸hos[🤖💬🔮🎵]_dokng.com_130517fb
+  - A🟢🇧🇷res[🤖💬🧩🎵]_dokng.com_6508357d
+  - D🔴🇸🇬hos_dokng.com_c8c444fd
+  - A🟢🇧🇷res[🤖💬🧩🎵]_dokng.com_17080b4a
+  - A🟢🇧🇷res[🤖💬🧩🎵]_dokng.com_315502ad
+  - D🔴🇺🇸hos[🤖💬🧩🎞️]_dokng.com_a1e269ef
+  - A🟢🇧🇷res[🤖💬🧩🎵]_dokng.com_3bb67d21
+  - D🔴🇩🇪hos[🤖💬🔮🧩]_dokng.com_9cde755d
+  - A🟢🇧🇷res[🤖💬🧩🎵]_dokng.com_2d32800d
+  - A🟢🇬🇧res[🤖💬🔮🧩]_dokng.com_3984acf0
+  - A🟢🇧🇷res[🤖💬🧩🎵]_dokng.com_31d4c44d
+  - A🟢🇧🇷res[🤖💬🧩🎵]_dokng.com_496eab2d
+  - U⚪🏳️ukn[🤖💬🔮🧩]_dokng.com_9061488d
+  - D🔴🇫🇷hos[🤖💬🔮🧩]_dokng.com_a5983cf6
+  - A🟢🇧🇷res[🤖💬🧩🎵]_dokng.com_7ed898eb
+  - D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_8bff8738
+  - C🟠🇬🇷hos[🤖💬🧩🎵]_dokng.com_4cc1e630
+  - D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_d3d06864
   - D🔴🇹🇭hos_dokng.com_976fc8cd
   - D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_9786e1ec
   - A🟢🇯🇵res[🤖💬🔮🎵]_dokng.com_f6c4dadf
