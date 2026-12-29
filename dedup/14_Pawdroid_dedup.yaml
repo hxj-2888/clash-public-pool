@@ -5,110 +5,22 @@ log-level: info
 ipv6: false
 unified-delay: true
 proxies:
-- name: 西班牙+V2CROSS.COM
-  type: ss
-  server: 149.7.16.241
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 奥地利+V2CROSS.COM
+- name: 美国+加利福尼亚
   type: vless
-  server: 78.40.209.238
-  port: 443
-  uuid: a1e766a0-bc27-4d08-a462-98ac9e26db31
+  server: 64.188.91.137
+  port: 36443
+  uuid: f9f26b6f-f237-46f6-9eab-fc348c913f4f
   udp: true
+  network: grpc
+  grpc-opts:
+    grpc-service-name: pl11grpc1212aa410b
   tls: true
-  servername: sempre.moscow
+  servername: plpl4354.skiki.pro
   reality-opts:
-    public-key: pCeD1QRrKZk3GFSJ1HPYi7nsDiOaViF5LeJUosmgQx0
-    short-id: 6789f9d3
-  client-fingerprint: firefox
-- name: 瑞典+V2CROSS.COM
-  type: vless
-  server: imaginary-warren.video-streams.org
-  port: 443
-  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
-  udp: true
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: imaginary-warren.video-streams.org
-  tls: true
-  servername: imaginary-warren.video-streams.org
-- name: 德国+阿里云
-  type: ss
-  server: 47.254.141.39
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
-- name: 塞舌尔+V2CROSS.COM
-  type: vless
-  server: api.ferrin.uk
-  port: 443
-  uuid: a7eb55b9-4309-4c82-a50b-913ea60afa58
-  udp: true
-  tls: true
-  servername: a7eb55b9.ferrin.uk
-- name: 美国+Fastly全球Anycast节点
-  type: vless
-  server: 151.101.65.242
-  port: 443
-  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
-  udp: true
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: barbered-mattocks.video-streams.org
-  tls: true
-  servername: barbered-mattocks.video-streams.org
-- name: 美国+Akamai科技公司CDN网络节点
-  type: hysteria2
-  server: 172.233.38.94
-  port: 47751
-  password: kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU
-  obfs: salamander
-  obfs-password: wyoOcudctAvHXATWFq6_2dNYgOD3htWY
-  sni: api.push.apple.com
-  skip-cert-verify: true
-- name: 美国+V2CROSS.COM
-  type: vless
-  server: 45.43.206.43
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: cloudflare.com
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
+    public-key: gtsVR-K3WxOSWCM6LtydGQjrEZUVWy1A6vDyIqbogCE
+    short-id: e0209def94ae5fa0
   client-fingerprint: chrome
-- name: '瑞典+V2CROSS.COM #2'
-  type: vless
-  server: sparkling-gadabout.quick-cdn.net
-  port: 443
-  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
-  udp: true
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: sparkling-gadabout.quick-cdn.net
-  tls: true
-  servername: sparkling-gadabout.quick-cdn.net
-- name: '美国+V2CROSS.COM #2'
-  type: vless
-  server: 132.243.65.220
-  port: 8443
-  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
-  udp: true
-  tls: true
-  servername: ee3.relayhub.icu
-- name: '美国+V2CROSS.COM #3'
+- name: 美国+V2CROSS.COM
   type: vless
   server: 143.203.216.2
   port: 8443
@@ -121,6 +33,46 @@ proxies:
     public-key: EVrXNyxaF7gfm8gWVr8UtMOAluOn3nmZfKxPQn-5Fj0
     short-id: ddb96e4b4dc953d5
   client-fingerprint: qq
+- name: 南非+V2CROSS.COM
+  type: vless
+  server: 45.194.66.117
+  port: 10443
+  uuid: 16390237-db45-4698-989e-51c12d9327ad
+  udp: true
+  tls: true
+  servername: sirnichki.online
+  reality-opts:
+    public-key: t5LMUYAWTDKeQeWdxgmxJ5HxxxsYCLdo5SrnUay-OTo
+    short-id: 4de271fe8843f745
+  client-fingerprint: firefox
+- name: '美国+V2CROSS.COM #2'
+  type: vless
+  server: 132.243.65.220
+  port: 8443
+  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
+  udp: true
+  tls: true
+  servername: ee3.relayhub.icu
+- name: 巴西+V2CROSS.COM
+  type: vless
+  server: 179.253.95.160
+  port: 2053
+  uuid: fbbdf872-2537-4cb3-bcf8-0b754789a7c2
+  udp: true
+  tls: true
+  servername: streamlive.portal-guard.com
+- name: 美国+Xerox
+  type: vless
+  server: 13.141.36.33
+  port: 443
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  udp: true
+  tls: true
+  servername: 80cb66x.nl13.h1clayd.click
+  reality-opts:
+    public-key: jhVdP7NFUaEXGfrmOqJlMCHTvqn3fymbzPfPT6NO4i0
+    short-id: f72d4a2c7cbbacb1
+  client-fingerprint: chrome
 - name: 以色列+V2CROSS.COM
   type: vless
   server: 79.182.39.16
@@ -136,19 +88,23 @@ proxies:
     public-key: zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE
     short-id: 50a749f0eccb628c
   client-fingerprint: firefox
-- name: '瑞典+V2CROSS.COM #3'
+- name: 加拿大+魁北克省博阿努瓦OVH
+  type: hysteria2
+  server: 66.70.179.198
+  port: 8444
+  password: capadm0121188a:7GwCxrA3X6hhmf5ivbcHqNUl
+  obfs: salamander
+  obfs-password: KCxd7iT2uwrrWvLM
+  sni: vpn.local
+  skip-cert-verify: true
+- name: 塞舌尔+V2CROSS.COM
   type: vless
-  server: guessable-turnpikes.cdn-content.com
+  server: 196.240.5.36
   port: 443
-  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
+  uuid: 3617be38-4e8f-4f46-bbc1-4e262c562653
   udp: true
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: guessable-turnpikes.cdn-content.com
   tls: true
-  servername: guessable-turnpikes.cdn-content.com
+  servername: 3617be38.ferrin.uk
 proxy-groups:
 - name: 🚀 节点选择
   type: select
@@ -160,46 +116,37 @@ proxy-groups:
 - name: 🌐 Global
   type: select
   proxies:
-  - 西班牙+V2CROSS.COM
-  - 奥地利+V2CROSS.COM
-  - 瑞典+V2CROSS.COM
-  - 德国+阿里云
-  - 塞舌尔+V2CROSS.COM
-  - 美国+Fastly全球Anycast节点
-  - 美国+Akamai科技公司CDN网络节点
+  - 美国+加利福尼亚
   - 美国+V2CROSS.COM
-  - '瑞典+V2CROSS.COM #2'
+  - 南非+V2CROSS.COM
   - '美国+V2CROSS.COM #2'
-  - '美国+V2CROSS.COM #3'
+  - 巴西+V2CROSS.COM
+  - 美国+Xerox
   - 以色列+V2CROSS.COM
-  - '瑞典+V2CROSS.COM #3'
+  - 加拿大+魁北克省博阿努瓦OVH
+  - 塞舌尔+V2CROSS.COM
   - DIRECT
 - name: 🤖 AI 专用
   type: select
   proxies:
-  - 美国+Fastly全球Anycast节点
-  - 美国+Akamai科技公司CDN网络节点
+  - 美国+加利福尼亚
   - 美国+V2CROSS.COM
   - '美国+V2CROSS.COM #2'
-  - '美国+V2CROSS.COM #3'
+  - 美国+Xerox
   - 🌐 Global
   - DIRECT
 - name: ⚡ 自动优选
   type: url-test
   proxies:
-  - 西班牙+V2CROSS.COM
-  - 奥地利+V2CROSS.COM
-  - 瑞典+V2CROSS.COM
-  - 德国+阿里云
-  - 塞舌尔+V2CROSS.COM
-  - 美国+Fastly全球Anycast节点
-  - 美国+Akamai科技公司CDN网络节点
+  - 美国+加利福尼亚
   - 美国+V2CROSS.COM
-  - '瑞典+V2CROSS.COM #2'
+  - 南非+V2CROSS.COM
   - '美国+V2CROSS.COM #2'
-  - '美国+V2CROSS.COM #3'
+  - 巴西+V2CROSS.COM
+  - 美国+Xerox
   - 以色列+V2CROSS.COM
-  - '瑞典+V2CROSS.COM #3'
+  - 加拿大+魁北克省博阿努瓦OVH
+  - 塞舌尔+V2CROSS.COM
   url: https://www.gstatic.com/generate_204
   interval: 3600
   timeout: 5000
