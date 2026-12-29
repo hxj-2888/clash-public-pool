@@ -57,7 +57,6 @@ proxies:
   alterId: 0
   cipher: auto
   network: ws
-  ws-opts: null
 - name: CA - zhuhai.uk
   type: http
   server: 142.44.210.129
