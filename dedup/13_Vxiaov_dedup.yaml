@@ -20,8 +20,6 @@ proxies:
   cipher: auto
   network: ws
   servername: node4.rtxconfigz.com
-  http-opts: {}
-  h2-opts: {}
   skip-cert-verify: true
   ws-opts:
     path: /@Malinda6104
@@ -35,8 +33,6 @@ proxies:
   alterId: 0
   cipher: auto
   network: ws
-  http-opts: {}
-  h2-opts: {}
   tls: true
   skip-cert-verify: true
   ws-opts:
@@ -63,8 +59,6 @@ proxies:
   alterId: 0
   cipher: auto
   network: ws
-  http-opts: {}
-  h2-opts: {}
   skip-cert-verify: true
   ws-opts:
     path: /IOebhLMhl1CTbFHbL95myfRX2
@@ -82,8 +76,6 @@ proxies:
   alterId: 0
   cipher: auto
   network: ws
-  http-opts: {}
-  h2-opts: {}
   skip-cert-verify: true
   ws-opts:
     path: /test
@@ -102,21 +94,11 @@ proxies:
   cipher: auto
   network: ws
   servername: wrmelmwxlf.gktevlrqznwqqozy.fabpfs66gizmnojhcvqxwl.kytrcfzqla87gvgvs6c7kjnrubuh.cc
-  http-opts: {}
-  h2-opts: {}
   skip-cert-verify: true
   ws-opts:
     path: /IOebhLMhl1CTbFHbL95myfRX2
     headers:
       HOST: wrmelmwxlf.gktevlrqznwqqozy.fabpfs66gizmnojhcvqxwl.kytrcfzqla87gvgvs6c7kjnrubuh.cc
-- name: SSR-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-107.151.182.253:8080
-  type: ssr
-  server: 107.151.182.253
-  port: 8080
-  password: 14fFPrbezE3HDZzsMOr6
-  cipher: rc4-md5
-  protocol: origin
-  obfs: plain
 - name: SS-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-92.118.112.101:9483
   type: ss
   server: 92.118.112.101
@@ -149,8 +131,6 @@ proxies:
   alterId: 0
   cipher: auto
   network: ws
-  http-opts: {}
-  h2-opts: {}
   skip-cert-verify: true
   ws-opts:
     path: /vmessws
@@ -170,19 +150,9 @@ proxies:
   alterId: 0
   cipher: auto
   network: ws
-  http-opts: {}
-  h2-opts: {}
   skip-cert-verify: true
   ws-opts:
     path: /
-- name: SSR-英国-NF解锁加拿大地区非自制剧-ChatGPT-TikTok-YouTube-79.127.233.170:989
-  type: ssr
-  server: 79.127.233.170
-  port: 989
-  password: f8f7aCzcPKbsF8p3
-  cipher: aes-256-cfb
-  protocol: origin
-  obfs: plain
 - name: VMESS-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-cg1c07.waimaojd.com:443
   type: vmess
   server: cg1c07.waimaojd.com
@@ -192,8 +162,6 @@ proxies:
   cipher: auto
   network: ws
   servername: cg1c07.waimaojd.com
-  http-opts: {}
-  h2-opts: {}
   tls: true
   ws-opts:
     path: /api/v1/graphql
@@ -208,8 +176,6 @@ proxies:
   cipher: auto
   network: ws
   servername: node4.rtxconfigz.com
-  http-opts: {}
-  h2-opts: {}
   skip-cert-verify: true
   ws-opts:
     path: /@Malinda6104
@@ -223,8 +189,6 @@ proxies:
   alterId: 0
   cipher: auto
   network: ws
-  http-opts: {}
-  h2-opts: {}
   skip-cert-verify: true
   ws-opts:
     path: /vmessws
@@ -238,8 +202,6 @@ proxies:
   alterId: 0
   cipher: auto
   network: ws
-  http-opts: {}
-  h2-opts: {}
   tls: true
   skip-cert-verify: true
   ws-opts:
@@ -255,8 +217,6 @@ proxies:
   cipher: auto
   network: ws
   servername: hgtrojan.zabc.net
-  http-opts: {}
-  h2-opts: {}
   tls: true
   skip-cert-verify: true
   ws-opts:
@@ -278,8 +238,6 @@ proxies:
   cipher: auto
   network: ws
   servername: cg1c01.waimaojd.com
-  http-opts: {}
-  h2-opts: {}
   tls: true
   ws-opts:
     path: /api/v1/graphql
@@ -294,8 +252,6 @@ proxies:
   cipher: auto
   network: ws
   servername: cg1c04.waimaojd.com
-  http-opts: {}
-  h2-opts: {}
   tls: true
   skip-cert-verify: true
   ws-opts:
@@ -311,8 +267,6 @@ proxies:
   cipher: auto
   network: ws
   servername: cg1c14.waimaojd.com
-  http-opts: {}
-  h2-opts: {}
   tls: true
   skip-cert-verify: true
   ws-opts:
@@ -340,7 +294,6 @@ proxy-groups:
   - VMESS-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-38.92.10.226:45979
   - SS-美国-NF解锁加拿大地区非自制剧-ChatGPT-TikTok-YouTube-23.95.76.59:990
   - VMESS-加拿大-NF解锁加拿大地区非自制剧-ChatGPT-TikTok-YouTube-51.79.102.253:80
-  - SSR-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-107.151.182.253:8080
   - SS-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-92.118.112.101:9483
   - SS-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-15.204.247.49:12000
   - SS-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-pupas-shirting-unsung.freesocks.work:443
@@ -348,7 +301,6 @@ proxy-groups:
   - VMESS-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-v2ray.codefyinc.com:443
   - SS-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-23.95.75.146:443
   - VMESS-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-198.23.174.168:20086
-  - SSR-英国-NF解锁加拿大地区非自制剧-ChatGPT-TikTok-YouTube-79.127.233.170:989
   - VMESS-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-cg1c07.waimaojd.com:443
   - VMESS-美国>德国-NF解锁印度地区非自制剧-ChatGPT-TikTok-YouTube-support.zoom.us:8080
   - VMESS-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-209.126.84.189:443
@@ -366,7 +318,6 @@ proxy-groups:
   - SS-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-71.19.148.143:443
   - VMESS-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-38.92.10.226:45979
   - SS-美国-NF解锁加拿大地区非自制剧-ChatGPT-TikTok-YouTube-23.95.76.59:990
-  - SSR-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-107.151.182.253:8080
   - SS-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-92.118.112.101:9483
   - SS-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-15.204.247.49:12000
   - SS-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-pupas-shirting-unsung.freesocks.work:443
@@ -396,7 +347,6 @@ proxy-groups:
   - VMESS-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-38.92.10.226:45979
   - SS-美国-NF解锁加拿大地区非自制剧-ChatGPT-TikTok-YouTube-23.95.76.59:990
   - VMESS-加拿大-NF解锁加拿大地区非自制剧-ChatGPT-TikTok-YouTube-51.79.102.253:80
-  - SSR-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-107.151.182.253:8080
   - SS-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-92.118.112.101:9483
   - SS-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-15.204.247.49:12000
   - SS-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-pupas-shirting-unsung.freesocks.work:443
@@ -404,7 +354,6 @@ proxy-groups:
   - VMESS-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-v2ray.codefyinc.com:443
   - SS-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-23.95.75.146:443
   - VMESS-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-198.23.174.168:20086
-  - SSR-英国-NF解锁加拿大地区非自制剧-ChatGPT-TikTok-YouTube-79.127.233.170:989
   - VMESS-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-cg1c07.waimaojd.com:443
   - VMESS-美国>德国-NF解锁印度地区非自制剧-ChatGPT-TikTok-YouTube-support.zoom.us:8080
   - VMESS-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-209.126.84.189:443
