@@ -5,17 +5,28 @@ log-level: info
 ipv6: false
 unified-delay: true
 proxies:
-- name: 塞舌尔+V2CROSS.COM
+- name: 西班牙+V2CROSS.COM
+  type: ss
+  server: 149.7.16.241
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 奥地利+V2CROSS.COM
   type: vless
-  server: 196.240.5.36
+  server: 78.40.209.238
   port: 443
-  uuid: 3617be38-4e8f-4f46-bbc1-4e262c562653
+  uuid: a1e766a0-bc27-4d08-a462-98ac9e26db31
   udp: true
   tls: true
-  servername: 3617be38.ferrin.uk
+  servername: sempre.moscow
+  reality-opts:
+    public-key: pCeD1QRrKZk3GFSJ1HPYi7nsDiOaViF5LeJUosmgQx0
+    short-id: 6789f9d3
+  client-fingerprint: firefox
 - name: 瑞典+V2CROSS.COM
   type: vless
-  server: joyfuller-altruists.quick-cdn.net
+  server: imaginary-warren.video-streams.org
   port: 443
   uuid: d2285863-72f2-4ba5-8046-21f5066877ab
   udp: true
@@ -23,22 +34,46 @@ proxies:
   ws-opts:
     path: /ws
     headers:
-      Host: joyfuller-altruists.quick-cdn.net
+      Host: imaginary-warren.video-streams.org
   tls: true
-  servername: joyfuller-altruists.quick-cdn.net
-- name: 英国+V2CROSS.COM
-  type: vless
-  server: de2.lalibobi.online
+  servername: imaginary-warren.video-streams.org
+- name: 德国+阿里云
+  type: ss
+  server: 47.254.141.39
   port: 443
-  uuid: 7e0bf8a1-f160-419a-bdb9-a6d3fd6431fa
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   udp: true
-  flow: xtls-rprx-vision
+- name: 塞舌尔+V2CROSS.COM
+  type: vless
+  server: api.ferrin.uk
+  port: 443
+  uuid: a7eb55b9-4309-4c82-a50b-913ea60afa58
+  udp: true
   tls: true
-  servername: rheinmode.rtxownerez.com
-  reality-opts:
-    public-key: TTD2h-hUhD39pZfEOQtAjsTTR1LpN9034M2QjDSi8yE
-    short-id: 569eb4ca6edbd45f
-  client-fingerprint: firefox
+  servername: a7eb55b9.ferrin.uk
+- name: 美国+Fastly全球Anycast节点
+  type: vless
+  server: 151.101.65.242
+  port: 443
+  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
+  udp: true
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: barbered-mattocks.video-streams.org
+  tls: true
+  servername: barbered-mattocks.video-streams.org
+- name: 美国+Akamai科技公司CDN网络节点
+  type: hysteria2
+  server: 172.233.38.94
+  port: 47751
+  password: kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU
+  obfs: salamander
+  obfs-password: wyoOcudctAvHXATWFq6_2dNYgOD3htWY
+  sni: api.push.apple.com
+  skip-cert-verify: true
 - name: 美国+V2CROSS.COM
   type: vless
   server: 45.43.206.43
@@ -65,95 +100,45 @@ proxies:
       Host: sparkling-gadabout.quick-cdn.net
   tls: true
   servername: sparkling-gadabout.quick-cdn.net
-- name: 加拿大+魁北克省博阿努瓦OVH
-  type: hysteria2
-  server: 66.70.179.198
-  port: 8444
-  password: capadm0121188a:7GwCxrA3X6hhmf5ivbcHqNUl
-  obfs: salamander
-  obfs-password: KCxd7iT2uwrrWvLM
-  sni: vpn.local
-  skip-cert-verify: true
-- name: 南非+V2CROSS.COM
+- name: '美国+V2CROSS.COM #2'
   type: vless
-  server: 45.194.66.117
-  port: 9443
-  uuid: 16390237-db45-4698-989e-51c12d9327ad
+  server: 132.243.65.220
+  port: 8443
+  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
+  udp: true
+  tls: true
+  servername: ee3.relayhub.icu
+- name: '美国+V2CROSS.COM #3'
+  type: vless
+  server: 143.203.216.2
+  port: 8443
+  uuid: ec25f1e3-9a28-4222-ab0e-1f2d8ac8d426
   udp: true
   flow: xtls-rprx-vision
   tls: true
-  servername: sirnichki.online
+  servername: max.ru
   reality-opts:
-    public-key: t5LMUYAWTDKeQeWdxgmxJ5HxxxsYCLdo5SrnUay-OTo
-    short-id: 4de271fe8843f745
-  client-fingerprint: firefox
-- name: 美国+华盛顿Cogent通信公司
-  type: ss
-  server: 38.109.228.149
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 美国+Fastly全球Anycast节点
+    public-key: EVrXNyxaF7gfm8gWVr8UtMOAluOn3nmZfKxPQn-5Fj0
+    short-id: ddb96e4b4dc953d5
+  client-fingerprint: qq
+- name: 以色列+V2CROSS.COM
   type: vless
-  server: 151.101.65.242
-  port: 443
-  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
-  udp: true
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: barbered-mattocks.video-streams.org
-  tls: true
-  servername: barbered-mattocks.video-streams.org
-- name: 法国+巴黎Amazon数据中心
-  type: ss
-  server: 35.180.134.33
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
-  udp: true
-- name: 美国+Xerox
-  type: vless
-  server: 13.141.36.33
+  server: 79.182.39.16
   port: 443
   uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
   udp: true
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 5b79e8a94241
   tls: true
-  servername: 80cb66x.nl13.h1clayd.click
+  servername: 15b171g.nl7.h1clayd.click
   reality-opts:
-    public-key: jhVdP7NFUaEXGfrmOqJlMCHTvqn3fymbzPfPT6NO4i0
-    short-id: f72d4a2c7cbbacb1
-  client-fingerprint: chrome
-- name: 美国+CloudFlare节点
-  type: vless
-  server: tool.toolfable.com
-  port: 443
-  uuid: 9015df98-bede-40a9-a3ea-bd7b9973b48d
-  udp: true
-  network: ws
-  ws-opts:
-    path: /70079ed6b1a3
-    headers:
-      Host: tool.toolfable.com
-  tls: true
-  servername: tool.toolfable.com
-- name: 奥地利+V2CROSS.COM
-  type: vless
-  server: 78.40.209.238
-  port: 443
-  uuid: a1e766a0-bc27-4d08-a462-98ac9e26db31
-  udp: true
-  tls: true
-  servername: sempre.moscow
-  reality-opts:
-    public-key: pCeD1QRrKZk3GFSJ1HPYi7nsDiOaViF5LeJUosmgQx0
-    short-id: 6789f9d3
+    public-key: zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE
+    short-id: 50a749f0eccb628c
   client-fingerprint: firefox
-- name: '美国+Fastly全球Anycast节点 #2'
+- name: '瑞典+V2CROSS.COM #3'
   type: vless
-  server: 151.101.1.242
+  server: guessable-turnpikes.cdn-content.com
   port: 443
   uuid: d2285863-72f2-4ba5-8046-21f5066877ab
   udp: true
@@ -161,9 +146,9 @@ proxies:
   ws-opts:
     path: /ws
     headers:
-      Host: anecdotal-part.video-streams.org
+      Host: guessable-turnpikes.cdn-content.com
   tls: true
-  servername: anecdotal-part.video-streams.org
+  servername: guessable-turnpikes.cdn-content.com
 proxy-groups:
 - name: 🚀 节点选择
   type: select
@@ -175,49 +160,46 @@ proxy-groups:
 - name: 🌐 Global
   type: select
   proxies:
-  - 塞舌尔+V2CROSS.COM
+  - 西班牙+V2CROSS.COM
+  - 奥地利+V2CROSS.COM
   - 瑞典+V2CROSS.COM
-  - 英国+V2CROSS.COM
+  - 德国+阿里云
+  - 塞舌尔+V2CROSS.COM
+  - 美国+Fastly全球Anycast节点
+  - 美国+Akamai科技公司CDN网络节点
   - 美国+V2CROSS.COM
   - '瑞典+V2CROSS.COM #2'
-  - 加拿大+魁北克省博阿努瓦OVH
-  - 南非+V2CROSS.COM
-  - 美国+华盛顿Cogent通信公司
-  - 美国+Fastly全球Anycast节点
-  - 法国+巴黎Amazon数据中心
-  - 美国+Xerox
-  - 美国+CloudFlare节点
-  - 奥地利+V2CROSS.COM
-  - '美国+Fastly全球Anycast节点 #2'
+  - '美国+V2CROSS.COM #2'
+  - '美国+V2CROSS.COM #3'
+  - 以色列+V2CROSS.COM
+  - '瑞典+V2CROSS.COM #3'
   - DIRECT
 - name: 🤖 AI 专用
   type: select
   proxies:
-  - 美国+V2CROSS.COM
-  - 美国+华盛顿Cogent通信公司
   - 美国+Fastly全球Anycast节点
-  - 美国+Xerox
-  - 美国+CloudFlare节点
-  - '美国+Fastly全球Anycast节点 #2'
+  - 美国+Akamai科技公司CDN网络节点
+  - 美国+V2CROSS.COM
+  - '美国+V2CROSS.COM #2'
+  - '美国+V2CROSS.COM #3'
   - 🌐 Global
   - DIRECT
 - name: ⚡ 自动优选
   type: url-test
   proxies:
-  - 塞舌尔+V2CROSS.COM
+  - 西班牙+V2CROSS.COM
+  - 奥地利+V2CROSS.COM
   - 瑞典+V2CROSS.COM
-  - 英国+V2CROSS.COM
+  - 德国+阿里云
+  - 塞舌尔+V2CROSS.COM
+  - 美国+Fastly全球Anycast节点
+  - 美国+Akamai科技公司CDN网络节点
   - 美国+V2CROSS.COM
   - '瑞典+V2CROSS.COM #2'
-  - 加拿大+魁北克省博阿努瓦OVH
-  - 南非+V2CROSS.COM
-  - 美国+华盛顿Cogent通信公司
-  - 美国+Fastly全球Anycast节点
-  - 法国+巴黎Amazon数据中心
-  - 美国+Xerox
-  - 美国+CloudFlare节点
-  - 奥地利+V2CROSS.COM
-  - '美国+Fastly全球Anycast节点 #2'
+  - '美国+V2CROSS.COM #2'
+  - '美国+V2CROSS.COM #3'
+  - 以色列+V2CROSS.COM
+  - '瑞典+V2CROSS.COM #3'
   url: https://www.gstatic.com/generate_204
   interval: 3600
   timeout: 5000
