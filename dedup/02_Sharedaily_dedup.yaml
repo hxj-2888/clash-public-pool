@@ -453,6 +453,14 @@ proxies:
   tls: true
   sni: 138.199.35.220
   skip-cert-verify: true
+- name: US-HTTP-37
+  type: http
+  server: 138.199.35.216
+  port: 9002
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  password: None
 - name: UN-HTTP-01
   type: http
   server: 185.183.105.130
@@ -560,7 +568,6 @@ proxies:
   tls: false
   servername: 129.150.32.12
   client-fingerprint: chrome
-  host: 129.150.32.12
 - name: US-HTTP-48
   type: http
   server: 138.199.35.208
@@ -850,7 +857,6 @@ proxies:
   tls: false
   servername: 138.2.102.168
   client-fingerprint: chrome
-  host: 138.2.102.168
 - name: DE-HTTP-18
   type: http
   server: 149.36.50.1
@@ -1073,6 +1079,14 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
+- name: US-HTTP-88
+  type: http
+  server: 138.199.35.211
+  port: 9002
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  password: None
 - name: RO-HTTP-14
   type: http
   server: 193.176.84.26
@@ -1205,6 +1219,14 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
+- name: US-HTTP-98
+  type: http
+  server: 138.199.35.206
+  port: 9002
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  password: None
 - name: RO-HTTP-32
   type: http
   server: 193.176.84.22
@@ -3090,7 +3112,6 @@ proxies:
   tls: false
   servername: 132.145.119.56
   client-fingerprint: chrome
-  host: 132.145.119.56
 - name: ZA-HTTP-02
   type: http
   server: 108.181.120.26
@@ -3234,6 +3255,7 @@ proxy-groups:
   - US-HTTP-33
   - US-HTTP-34
   - US-HTTP-36
+  - US-HTTP-37
   - UN-HTTP-01
   - IE-HTTP-01
   - UN-HTTP-02
@@ -3312,6 +3334,7 @@ proxy-groups:
   - RO-HTTP-12
   - RO-HTTP-13
   - FR-HTTP-07
+  - US-HTTP-88
   - RO-HTTP-14
   - RO-HTTP-16
   - RO-HTTP-17
@@ -3329,6 +3352,7 @@ proxy-groups:
   - ES-HTTP-01
   - RO-HTTP-29
   - RO-HTTP-30
+  - US-HTTP-98
   - RO-HTTP-32
   - US-HTTP-100
   - RO-HTTP-33
@@ -3618,6 +3642,7 @@ proxy-groups:
   - US-HTTP-33
   - US-HTTP-34
   - US-HTTP-36
+  - US-HTTP-37
   - US-HTTP-38
   - US-HTTP-40
   - US-HTTP-41
@@ -3654,10 +3679,12 @@ proxy-groups:
   - US-HTTP-81
   - US-HTTP-83
   - US-HTTP-86
+  - US-HTTP-88
   - US-HTTP-90
   - US-HTTP-91
   - US-HTTP-92
   - US-HTTP-95
+  - US-HTTP-98
   - US-HTTP-100
   - US-HTTP-103
   - US-HTTP-104
@@ -3671,9 +3698,6 @@ proxy-groups:
   - US-HTTP-118
   - US-HTTP-119
   - US-HTTP-121
-  - US-HTTP-123
-  - US-HTTP-125
-  - US-HTTP-127
   - 🌐 Global
   - DIRECT
 - name: ⚡ 自动优选
@@ -3681,67 +3705,67 @@ proxy-groups:
   proxies:
   - 免费提供
   - DE-HTTP-02
-  - NL-HTTP-02
+  - NL-HTTP-03
   - DE-HTTP-08
-  - DE-HTTP-10
+  - US-HTTP-02
   - DE-HTTP-12
-  - US-HTTP-10
+  - US-HTTP-11
   - NL-HTTP-19
-  - US-HTTP-24
-  - UN-HTTP-01
+  - US-HTTP-27
+  - US-HTTP-37
   - US-HTTP-43
-  - US-HTTP-48
+  - SG-VLESS-01
   - RO-HTTP-01
-  - DE-HTTP-14
+  - US-HTTP-60
   - US-HTTP-67
-  - GB-HTTP-01
+  - NL-HTTP-52
   - US-HTTP-74
   - FR-HTTP-05
   - NL-HTTP-69
   - RO-HTTP-06
   - RO-HTTP-10
   - FR-HTTP-07
-  - NL-HTTP-89
-  - RO-HTTP-26
-  - RO-HTTP-33
-  - DE-HTTP-23
-  - RO-HTTP-45
-  - RO-HTTP-50
-  - US-HTTP-109
-  - RO-HTTP-57
-  - NL-HTTP-120
-  - US-HTTP-125
-  - ES-HTTP-02
-  - RO-HTTP-94
-  - RO-HTTP-98
-  - US-HTTP-129
-  - US-HTTP-131
-  - HK-HTTP-04
-  - RS-HTTP-02
-  - SG-HTTP-01
-  - RO-HTTP-155
-  - BE-HTTP-03
-  - CA-HTTP-05
-  - RO-HTTP-171
-  - US-HTTP-145
-  - CA-HTTP-17
-  - CA-HTTP-18
-  - US-HTTP-152
-  - RO-HTTP-206
+  - US-HTTP-90
+  - RO-HTTP-25
+  - RO-HTTP-32
+  - RO-HTTP-37
+  - HK-HTTP-03
+  - RO-HTTP-49
+  - RO-HTTP-53
+  - US-HTTP-114
+  - US-HTTP-118
+  - US-HTTP-123
+  - RO-HTTP-75
+  - GR-HTTP-02
+  - RO-HTTP-97
+  - RO-HTTP-112
+  - ES-HTTP-03
+  - MX-HTTP-01
+  - CA-HTTP-01
+  - MX-HTTP-02
+  - RO-HTTP-154
+  - RO-HTTP-158
+  - RO-HTTP-165
+  - CA-HTTP-09
+  - CA-HTTP-11
+  - CA-HTTP-16
+  - RO-HTTP-189
+  - NL-HTTP-191
+  - RO-HTTP-204
   - CH-HTTP-04
-  - US-HTTP-154
+  - SG-HTTP-09
   - US-HTTP-155
-  - SG-HTTP-12
+  - SE-HTTP-06
   - SG-HTTP-17
-  - RO-HTTP-220
+  - UN-HTTP-11
   - RO-HTTP-227
-  - AU-HTTP-01
+  - SG-HTTP-30
   - AU-HTTP-03
-  - JP-HTTP-06
+  - RO-HTTP-233
   - AU-HTTP-05
-  - UN-HTTP-16
+  - DE-HTTP-34
   - AU-HTTP-11
-  - ZA-HTTP-01
+  - AU-HTTP-12
   - NL-HTTP-196
   url: https://www.gstatic.com/generate_204
   interval: 3600
