@@ -63,22 +63,6 @@ proxies:
   tls: true
   servername: sw3.abyssguard.online
   client-fingerprint: qq
-- name: 🇪🇪 爱沙尼亚 | VLESS | 001
-  server: 132.243.65.220
-  port: 8443
-  type: vless
-  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
-  tls: true
-  alpn:
-  - h2
-  - http/1.1
-  servername: ee3.relayhub.icu
-  client-fingerprint: chrome
-  network: xhttp
-  xhttp-opts:
-    path: /connect
-    mode: packet-up
-  udp: true
 - name: 🇩🇪 德国 | VMESS | 004
   server: 151.242.31.177
   port: 11371
@@ -140,7 +124,6 @@ proxies:
   server: 38.174.184.195
   port: 25674
   type: hysteria
-  auth_str: dongtaiwang.com
   auth-str: dongtaiwang.com
   up: 20
   down: 20
@@ -169,23 +152,6 @@ proxies:
   skip-cert-verify: true
   obfs: salamander
   obfs-password: KCxd7iT2uwrrWvLM
-- name: 🇳🇱 荷兰 | VLESS | 001
-  server: 164.37.224.249
-  port: 443
-  type: vless
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  tls: true
-  reality-opts:
-    public-key: jhVdP7NFUaEXGfrmOqJlMCHTvqn3fymbzPfPT6NO4i0
-    short-id: f72d4a2c7cbbacb1
-  servername: 80cb66x.nl13.h1clayd.click
-  client-fingerprint: qq
-  network: xhttp
-  xhttp-opts:
-    path: /d610f026b146
-    host: 80cb66x.nl13.h1clayd.click
-    mode: auto
-  udp: true
 - name: 🇺🇸 美国 | VLESS | 001
   type: vless
   server: anecdotal-part.video-streams.org
@@ -360,7 +326,6 @@ proxies:
   server: 137.175.82.43
   port: 25672
   type: hysteria
-  auth_str: dongtaiwang.com
   auth-str: dongtaiwang.com
   up: 11
   down: 55
@@ -373,7 +338,6 @@ proxies:
   server: 137.175.82.44
   port: 25673
   type: hysteria
-  auth_str: dongtaiwang.com
   auth-str: dongtaiwang.com
   up: 11
   down: 55
@@ -398,27 +362,10 @@ proxies:
     path: /ws
     headers:
       Host: sparkling-gadabout.quick-cdn.net
-- name: 🇫🇮 芬兰 | VLESS | 001
-  server: 196.240.6.128
-  port: 443
-  type: vless
-  uuid: bc28780a-98a3-409f-9343-70bf2260f31e
-  tls: true
-  alpn:
-  - h2
-  servername: bc28780a.ferrin.uk
-  client-fingerprint: firefox
-  network: xhttp
-  xhttp-opts:
-    path: /fi
-    host: bc28780a.ferrin.uk
-    mode: stream-one
-  udp: true
 - name: 🇺🇸 美国 | HYSTERIA | 004
   server: 137.175.82.41
   port: 45678
   type: hysteria
-  auth_str: dongtaiwang.com
   auth-str: dongtaiwang.com
   up: 11
   down: 55
@@ -459,7 +406,6 @@ proxies:
   server: 137.175.82.43
   port: 20022
   type: hysteria
-  auth_str: dongtaiwang.com
   auth-str: dongtaiwang.com
   up: 20
   down: 20
@@ -472,7 +418,6 @@ proxies:
   server: 38.174.184.194
   port: 20022
   type: hysteria
-  auth_str: dongtaiwang.com
   auth-str: dongtaiwang.com
   up: 20
   down: 20
@@ -485,7 +430,6 @@ proxies:
   server: 137.175.82.41
   port: 25672
   type: hysteria
-  auth_str: dongtaiwang.com
   auth-str: dongtaiwang.com
   up: 11
   down: 55
@@ -507,26 +451,10 @@ proxies:
   reality-opts:
     public-key: TTD2h-hUhD39pZfEOQtAjsTTR1LpN9034M2QjDSi8yE
     short-id: 569eb4ca6edbd45f
-- name: 🇵🇱 波兰 | VLESS | 001
-  server: 177.3.254.154
-  port: 443
-  type: vless
-  uuid: 4aa54b4c-55b0-42c7-8b30-d3847a9b0dde
-  tls: true
-  servername: vector.yoopiyo.ru
-  client-fingerprint: chrome
-  network: xhttp
-  xhttp-opts:
-    path: /api/cart/sync/
-    host: vector.yoopiyo.ru
-    mode: packet-up
-    sc-max-each-post-bytes: 262144
-  udp: true
 - name: 🇺🇸 美国 | HYSTERIA | 008
   server: 137.175.82.41
   port: 25674
   type: hysteria
-  auth_str: dongtaiwang.com
   auth-str: dongtaiwang.com
   up: 20
   down: 20
@@ -553,7 +481,6 @@ proxies:
   server: 137.175.82.41
   port: 25671
   type: hysteria
-  auth_str: dongtaiwang.com
   auth-str: dongtaiwang.com
   up: 11
   down: 55
@@ -649,20 +576,6 @@ proxies:
     path: /ws
     headers:
       Host: piracy-android.video-streams.org
-- name: 🇵🇱 波兰 | VLESS | 002
-  server: 179.253.95.160
-  port: 2053
-  type: vless
-  uuid: fbbdf872-2537-4cb3-bcf8-0b754789a7c2
-  tls: true
-  servername: streamlive.portal-guard.com
-  client-fingerprint: firefox
-  network: xhttp
-  xhttp-opts:
-    path: /assets/stream-7e92c4/
-    host: streamlive.portal-guard.com
-    mode: auto
-  udp: true
 - name: 🇺🇸 美国 | VLESS | 022
   type: vless
   server: 140.248.149.242
@@ -683,7 +596,6 @@ proxies:
   server: 137.175.82.44
   port: 20022
   type: hysteria
-  auth_str: dongtaiwang.com
   auth-str: dongtaiwang.com
   up: 11
   down: 55
@@ -724,7 +636,6 @@ proxies:
   server: 137.175.82.41
   port: 25673
   type: hysteria
-  auth_str: dongtaiwang.com
   auth-str: dongtaiwang.com
   up: 10
   down: 50
@@ -795,7 +706,6 @@ proxies:
   server: 204.202.24.20
   port: 35678
   type: hysteria
-  auth_str: dongtaiwang.com
   auth-str: dongtaiwang.com
   up: 100
   down: 100
@@ -808,7 +718,6 @@ proxies:
   server: 204.202.24.22
   port: 35678
   type: hysteria
-  auth_str: dongtaiwang.com
   auth-str: dongtaiwang.com
   up: 20
   down: 20
@@ -821,7 +730,6 @@ proxies:
   server: 204.202.24.21
   port: 35678
   type: hysteria
-  auth_str: dongtaiwang.com
   auth-str: dongtaiwang.com
   up: 20
   down: 20
@@ -830,22 +738,6 @@ proxies:
   alpn:
   - h3
   udp: true
-- name: 🇳🇱 荷兰 | VLESS | 002
-  type: vless
-  server: 13.141.36.136
-  port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  udp: true
-  tls: true
-  servername: fc82dfx.nl8.h1clayd.click
-  client-fingerprint: ios
-  reality-opts:
-    public-key: dtO7khFLUkpFDQOtNzo4Th4hJKLoPSY2VtD_9k4Hgiw
-    short-id: 7b2b1a14a6e0630d
-  network: xhttp
-  xhttp-opts:
-    path: /0616f2d729aa
-    mode: auto
 - name: 🇺🇸 美国 | VLESS | 033
   type: vless
   server: 151.101.129.242
@@ -887,38 +779,6 @@ proxies:
     path: /ws
     headers:
       Host: imaginary-warren.video-streams.org
-- name: 🇫🇮 芬兰 | VLESS | 002
-  server: 196.240.5.36
-  port: 443
-  type: vless
-  uuid: 3617be38-4e8f-4f46-bbc1-4e262c562653
-  tls: true
-  alpn:
-  - h2
-  servername: 3617be38.ferrin.uk
-  client-fingerprint: firefox
-  network: xhttp
-  xhttp-opts:
-    path: /fi
-    mode: stream-one
-  udp: true
-- name: 🇳🇱 荷兰 | VLESS | 003
-  server: 13.141.36.33
-  port: 443
-  type: vless
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  tls: true
-  reality-opts:
-    public-key: jhVdP7NFUaEXGfrmOqJlMCHTvqn3fymbzPfPT6NO4i0
-    short-id: f72d4a2c7cbbacb1
-  servername: 80cb66x.nl13.h1clayd.click
-  client-fingerprint: chrome
-  network: xhttp
-  xhttp-opts:
-    path: /d610f026b146
-    host: 80cb66x.nl13.h1clayd.click
-    mode: auto
-  udp: true
 - name: 🇺🇸 美国 | VLESS | 037
   type: vless
   server: 140.248.149.242
@@ -948,20 +808,6 @@ proxies:
   reality-opts:
     public-key: oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY
     short-id: 35743ad235e9b7aa
-- name: 🇺🇳 未知地区 | VLESS | 002
-  server: 193.111.204.137
-  port: 8443
-  type: vless
-  uuid: 4aa54b4c-55b0-42c7-8b30-d3847a9b0dde
-  tls: true
-  servername: atlas.yoopiyo.ru
-  client-fingerprint: chrome
-  network: xhttp
-  xhttp-opts:
-    path: /api/cart/sync/
-    host: atlas.yoopiyo.ru
-    mode: packet-up
-  udp: true
 - name: 🇺🇸 美国 | VLESS | 038
   type: vless
   server: 146.75.37.242
@@ -1009,7 +855,6 @@ proxies:
   server: 163.172.117.163
   port: 36699
   type: hysteria
-  auth_str: dongtaiwang.com
   auth-str: dongtaiwang.com
   up: 11
   down: 55
@@ -1021,7 +866,6 @@ proxies:
   server: 62.210.70.191
   port: 24667
   type: hysteria
-  auth_str: dongtaiwang.com
   auth-str: dongtaiwang.com
   up: 11
   down: 55
@@ -1071,7 +915,6 @@ proxy-groups:
   - 🇩🇪 德国 | VMESS | 001
   - 🇩🇪 德国 | HYSTERIA2 | 001
   - 🇸🇪 瑞典 | VLESS | 001
-  - 🇪🇪 爱沙尼亚 | VLESS | 001
   - 🇩🇪 德国 | VMESS | 004
   - 🇩🇪 德国 | VMESS | 005
   - 🇩🇪 德国 | VMESS | 006
@@ -1080,7 +923,6 @@ proxy-groups:
   - 🇺🇸 美国 | HYSTERIA | 001
   - 🇩🇪 德国 | VMESS | 010
   - 🇨🇦 加拿大 | HYSTERIA2 | 001
-  - 🇳🇱 荷兰 | VLESS | 001
   - 🇺🇸 美国 | VLESS | 001
   - 🇺🇸 美国 | VLESS | 002
   - 🇺🇸 美国 | VLESS | 003
@@ -1096,7 +938,6 @@ proxy-groups:
   - 🇺🇸 美国 | HYSTERIA | 002
   - 🇺🇸 美国 | HYSTERIA | 003
   - 🇺🇸 美国 | VLESS | 009
-  - 🇫🇮 芬兰 | VLESS | 001
   - 🇺🇸 美国 | HYSTERIA | 004
   - 🇺🇸 美国 | VLESS | 010
   - 🇺🇸 美国 | VLESS | 011
@@ -1104,7 +945,6 @@ proxy-groups:
   - 🇺🇸 美国 | HYSTERIA | 006
   - 🇺🇸 美国 | HYSTERIA | 007
   - 🇩🇪 德国 | VLESS | 002
-  - 🇵🇱 波兰 | VLESS | 001
   - 🇺🇸 美国 | HYSTERIA | 008
   - 🇺🇸 美国 | VLESS | 013
   - 🇺🇸 美国 | HYSTERIA | 009
@@ -1114,7 +954,6 @@ proxy-groups:
   - 🇺🇸 美国 | VLESS | 018
   - 🇰🇿 哈萨克斯坦 | VLESS | 001
   - 🇺🇸 美国 | VLESS | 021
-  - 🇵🇱 波兰 | VLESS | 002
   - 🇺🇸 美国 | VLESS | 022
   - 🇺🇸 美国 | HYSTERIA | 010
   - 🇺🇸 美国 | VLESS | 025
@@ -1127,15 +966,11 @@ proxy-groups:
   - 🇺🇸 美国 | HYSTERIA | 012
   - 🇺🇸 美国 | HYSTERIA | 013
   - 🇺🇸 美国 | HYSTERIA | 014
-  - 🇳🇱 荷兰 | VLESS | 002
   - 🇺🇸 美国 | VLESS | 033
   - 🇺🇸 美国 | VLESS | 034
   - 🇺🇸 美国 | VLESS | 035
-  - 🇫🇮 芬兰 | VLESS | 002
-  - 🇳🇱 荷兰 | VLESS | 003
   - 🇺🇸 美国 | VLESS | 037
   - 🇹🇷 土耳其 | VLESS | 001
-  - 🇺🇳 未知地区 | VLESS | 002
   - 🇺🇸 美国 | VLESS | 038
   - 🇺🇸 美国 | VLESS | 039
   - 🇹🇷 土耳其 | VLESS | 002
@@ -1206,56 +1041,56 @@ proxy-groups:
   - 🇩🇪 德国 | VMESS | 006
   - 🇩🇪 德国 | VMESS | 008
   - 🇳🇱 荷兰 | HYSTERIA2 | 001
+  - 🇺🇸 美国 | HYSTERIA | 001
   - 🇩🇪 德国 | VMESS | 010
   - 🇨🇦 加拿大 | HYSTERIA2 | 001
-  - 🇳🇱 荷兰 | VLESS | 001
   - 🇺🇸 美国 | VLESS | 001
   - 🇺🇸 美国 | VLESS | 002
-  - 🇩🇪 德国 | VLESS | 001
+  - 🇺🇸 美国 | VLESS | 003
   - 🇺🇸 美国 | VLESS | 004
   - 🇩🇪 德国 | VMESS | 015
   - 🇺🇸 美国 | VLESS | 005
   - 🇨🇭 瑞士 | VMESS | 001
+  - 🇺🇸 美国 | VLESS | 007
   - 🇺🇸 美国 | VLESS | 008
   - 🇨🇿 捷克 | VLESS | 001
   - 🇲🇩 摩尔多瓦 | VLESS | 001
   - 🇺🇸 美国 | HYSTERIA | 002
   - 🇺🇸 美国 | HYSTERIA | 003
-  - 🇫🇮 芬兰 | VLESS | 001
+  - 🇺🇸 美国 | VLESS | 009
   - 🇺🇸 美国 | HYSTERIA | 004
   - 🇺🇸 美国 | VLESS | 010
   - 🇺🇸 美国 | VLESS | 011
   - 🇺🇸 美国 | HYSTERIA | 005
-  - 🇺🇸 美国 | HYSTERIA | 007
+  - 🇺🇸 美国 | HYSTERIA | 006
   - 🇩🇪 德国 | VLESS | 002
-  - 🇵🇱 波兰 | VLESS | 001
   - 🇺🇸 美国 | HYSTERIA | 008
   - 🇺🇸 美国 | VLESS | 013
+  - 🇺🇸 美国 | HYSTERIA | 009
   - 🇺🇸 美国 | VLESS | 014
   - 🇺🇸 美国 | VLESS | 016
   - 🇺🇸 美国 | VLESS | 017
   - 🇺🇸 美国 | VLESS | 018
   - 🇰🇿 哈萨克斯坦 | VLESS | 001
-  - 🇵🇱 波兰 | VLESS | 002
+  - 🇺🇸 美国 | VLESS | 021
   - 🇺🇸 美国 | VLESS | 022
   - 🇺🇸 美国 | HYSTERIA | 010
   - 🇺🇸 美国 | VLESS | 025
   - 🇺🇸 美国 | VLESS | 026
+  - 🇺🇸 美国 | HYSTERIA | 011
   - 🇺🇸 美国 | VLESS | 027
-  - 🇺🇸 美国 | VLESS | 028
   - 🇺🇸 美国 | VLESS | 030
   - 🇺🇸 美国 | VLESS | 031
   - 🇺🇸 美国 | HYSTERIA | 012
+  - 🇺🇸 美国 | HYSTERIA | 013
   - 🇺🇸 美国 | HYSTERIA | 014
-  - 🇳🇱 荷兰 | VLESS | 002
   - 🇺🇸 美国 | VLESS | 033
   - 🇺🇸 美国 | VLESS | 034
   - 🇺🇸 美国 | VLESS | 035
-  - 🇳🇱 荷兰 | VLESS | 003
   - 🇺🇸 美国 | VLESS | 037
   - 🇹🇷 土耳其 | VLESS | 001
-  - 🇺🇳 未知地区 | VLESS | 002
   - 🇺🇸 美国 | VLESS | 038
+  - 🇺🇸 美国 | VLESS | 039
   - 🇹🇷 土耳其 | VLESS | 002
   - 🇫🇷 法国 | HYSTERIA | 001
   - 🇫🇷 法国 | HYSTERIA | 002
