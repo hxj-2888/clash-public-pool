@@ -5,54 +5,48 @@ log-level: info
 ipv6: false
 unified-delay: true
 proxies:
-- name: 巴西+V2CROSS.COM
+- name: 英国+桑德兰大学
   type: vless
-  server: 177.202.71.199
-  port: 2053
-  uuid: 6cc640c4-6c30-47a0-92bb-e9b8251d188e
-  udp: true
-  network: grpc
-  grpc-opts:
-    grpc-service-name: grpc
-  tls: true
-  servername: www.asus.com
-  reality-opts:
-    public-key: tPQRefXOJunsTsqgywAqflGivA-7fjxLEXHCY37UgSI
-    short-id: a1b2c3d4e5f6a7b8
-  client-fingerprint: chrome
-- name: 塞舌尔+V2CROSS.COM
-  type: vless
-  server: 196.240.4.36
+  server: es1.efv.me
   port: 443
-  uuid: 267ace9f-1195-4d04-b8b1-3e6912d273ad
+  uuid: a44e64bc-72fb-41e6-97ac-54ab1b97d7b9
   udp: true
   tls: true
-  servername: 267ace9f.ferrin.uk
+  servername: es1.efv.me
 - name: 南非+V2CROSS.COM
   type: vless
-  server: 45.198.0.90
-  port: 10443
+  server: 45.194.66.124
+  port: 9443
   uuid: a5073f2f-980e-4692-9228-2a9b9612641a
   udp: true
+  flow: xtls-rprx-vision
   tls: true
   servername: sirnichki.online
   reality-opts:
     public-key: WQhZMnljsxHuDLtQARxRT3PfjeUWeyGagb3iNpaEF0g
     short-id: 5df35bd583ca9bb0
   client-fingerprint: firefox
-- name: 美国+V2CROSS.COM
+- name: 伊朗+V2CROSS.COM
   type: vless
-  server: 172.99.190.111
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  server: 176.12.79.55
+  port: 443
+  uuid: 991a2857-4944-42d7-b5da-cd62e102efee
   udp: true
   flow: xtls-rprx-vision
   tls: true
-  servername: cloudflare.com
+  servername: kz2.s812331.shop
   reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: random
+    public-key: cCE65Z0VkOJlarZKjp-CnBB7p9G0KOGxV9u6dFex8As
+    short-id: a42edba9fd083572
+  client-fingerprint: firefox
+- name: 美国+V2CROSS.COM
+  type: vless
+  server: 132.243.65.220
+  port: 8443
+  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
+  udp: true
+  tls: true
+  servername: ee3.relayhub.icu
 - name: '美国+V2CROSS.COM #2'
   type: vless
   server: 143.203.216.2
@@ -66,18 +60,28 @@ proxies:
     public-key: EVrXNyxaF7gfm8gWVr8UtMOAluOn3nmZfKxPQn-5Fj0
     short-id: ddb96e4b4dc953d5
   client-fingerprint: qq
-- name: 美国+Xerox
+- name: 以色列+V2CROSS.COM
   type: vless
-  server: 13.141.36.33
+  server: 79.182.39.16
   port: 443
   uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
   udp: true
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 5b79e8a94241
   tls: true
-  servername: 80cb66x.nl13.h1clayd.click
+  servername: 15b171g.nl7.h1clayd.click
   reality-opts:
-    public-key: jhVdP7NFUaEXGfrmOqJlMCHTvqn3fymbzPfPT6NO4i0
-    short-id: f72d4a2c7cbbacb1
-  client-fingerprint: chrome
+    public-key: zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE
+    short-id: 50a749f0eccb628c
+  client-fingerprint: firefox
+- name: 美国+华盛顿Cogent通信公司
+  type: ss
+  server: 38.109.228.99
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 proxy-groups:
 - name: 🚀 节点选择
   type: select
@@ -89,30 +93,32 @@ proxy-groups:
 - name: 🌐 Global
   type: select
   proxies:
-  - 巴西+V2CROSS.COM
-  - 塞舌尔+V2CROSS.COM
+  - 英国+桑德兰大学
   - 南非+V2CROSS.COM
+  - 伊朗+V2CROSS.COM
   - 美国+V2CROSS.COM
   - '美国+V2CROSS.COM #2'
-  - 美国+Xerox
+  - 以色列+V2CROSS.COM
+  - 美国+华盛顿Cogent通信公司
   - DIRECT
 - name: 🤖 AI 专用
   type: select
   proxies:
   - 美国+V2CROSS.COM
   - '美国+V2CROSS.COM #2'
-  - 美国+Xerox
+  - 美国+华盛顿Cogent通信公司
   - 🌐 Global
   - DIRECT
 - name: ⚡ 自动优选
   type: url-test
   proxies:
-  - 巴西+V2CROSS.COM
-  - 塞舌尔+V2CROSS.COM
+  - 英国+桑德兰大学
   - 南非+V2CROSS.COM
+  - 伊朗+V2CROSS.COM
   - 美国+V2CROSS.COM
   - '美国+V2CROSS.COM #2'
-  - 美国+Xerox
+  - 以色列+V2CROSS.COM
+  - 美国+华盛顿Cogent通信公司
   url: https://www.gstatic.com/generate_204
   interval: 3600
   timeout: 5000
