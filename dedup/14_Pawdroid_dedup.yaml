@@ -5,24 +5,37 @@ log-level: info
 ipv6: false
 unified-delay: true
 proxies:
-- name: 美国+加利福尼亚
-  type: vless
-  server: 64.188.91.137
-  port: 36443
-  uuid: f9f26b6f-f237-46f6-9eab-fc348c913f4f
+- name: 香港+阿里云
+  type: ss
+  server: 47.87.178.216
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
   udp: true
-  network: grpc
-  grpc-opts:
-    grpc-service-name: pl11grpc1212aa410b
+- name: 英国+桑德兰大学
+  type: vless
+  server: es1.efv.me
+  port: 443
+  uuid: a44e64bc-72fb-41e6-97ac-54ab1b97d7b9
+  udp: true
   tls: true
-  servername: plpl4354.skiki.pro
+  servername: es1.efv.me
+- name: 德国+V2CROSS.COM
+  type: vless
+  server: 195.63.139.79
+  port: 8443
+  uuid: 9acefc01-f649-42f8-a09e-9d62414f140b
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: books.blog-forme.ru
   reality-opts:
-    public-key: gtsVR-K3WxOSWCM6LtydGQjrEZUVWy1A6vDyIqbogCE
-    short-id: e0209def94ae5fa0
+    public-key: nalACuCZjV1sZx7QOH6yAIDio8mFI0FgVKYQvQHBKS4
+    short-id: fb3a5f2d4ca346ed
   client-fingerprint: chrome
 - name: 南非+V2CROSS.COM
   type: vless
-  server: 45.194.66.124
+  server: 45.198.0.90
   port: 10443
   uuid: a5073f2f-980e-4692-9228-2a9b9612641a
   udp: true
@@ -32,42 +45,43 @@ proxies:
     public-key: WQhZMnljsxHuDLtQARxRT3PfjeUWeyGagb3iNpaEF0g
     short-id: 5df35bd583ca9bb0
   client-fingerprint: firefox
-- name: '南非+V2CROSS.COM #2'
-  type: vless
-  server: 45.194.66.117
-  port: 9443
-  uuid: 16390237-db45-4698-989e-51c12d9327ad
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: sirnichki.online
-  reality-opts:
-    public-key: t5LMUYAWTDKeQeWdxgmxJ5HxxxsYCLdo5SrnUay-OTo
-    short-id: 4de271fe8843f745
-  client-fingerprint: firefox
-- name: 塞舌尔+V2CROSS.COM
-  type: vless
-  server: 196.240.6.128
+- name: 爱尔兰都柏林+亚马逊云
+  type: ss
+  server: 3.252.250.91
   port: 443
-  uuid: bc28780a-98a3-409f-9343-70bf2260f31e
+  cipher: 2022-blake3-chacha20-poly1305
+  password: baBXuW0Z8T38K2Hk7a8LV5kVNX2Shpgqo5mUFJ3bFa4=
   udp: true
-  tls: true
-  servername: bc28780a.ferrin.uk
-- name: 以色列+V2CROSS.COM
+- name: 美国+CloudFlare节点
   type: vless
-  server: 79.182.39.16
+  server: 104.17.74.134
   port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  uuid: d812bb31-0b21-4fb8-8c61-4034f6f42a74
   udp: true
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 5b79e8a94241
+  network: ws
+  ws-opts:
+    path: /?ed=2048fp=chrome
+    headers:
+      Host: s2.subs.ccwu.cc
   tls: true
-  servername: 15b171g.nl7.h1clayd.click
-  reality-opts:
-    public-key: zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE
-    short-id: 50a749f0eccb628c
-  client-fingerprint: firefox
+  servername: s2.subs.ccwu.cc
+- name: 新西兰 V2CROSS.COM
+  type: vmess
+  server: 202.50.253.87
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: '香港+阿里云 #2'
+  type: ss
+  server: 47.87.184.48
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
+  udp: true
 proxy-groups:
 - name: 🚀 节点选择
   type: select
@@ -79,26 +93,32 @@ proxy-groups:
 - name: 🌐 Global
   type: select
   proxies:
-  - 美国+加利福尼亚
+  - 香港+阿里云
+  - 英国+桑德兰大学
+  - 德国+V2CROSS.COM
   - 南非+V2CROSS.COM
-  - '南非+V2CROSS.COM #2'
-  - 塞舌尔+V2CROSS.COM
-  - 以色列+V2CROSS.COM
+  - 爱尔兰都柏林+亚马逊云
+  - 美国+CloudFlare节点
+  - 新西兰 V2CROSS.COM
+  - '香港+阿里云 #2'
   - DIRECT
 - name: 🤖 AI 专用
   type: select
   proxies:
-  - 美国+加利福尼亚
+  - 美国+CloudFlare节点
   - 🌐 Global
   - DIRECT
 - name: ⚡ 自动优选
   type: url-test
   proxies:
-  - 美国+加利福尼亚
+  - 香港+阿里云
+  - 英国+桑德兰大学
+  - 德国+V2CROSS.COM
   - 南非+V2CROSS.COM
-  - '南非+V2CROSS.COM #2'
-  - 塞舌尔+V2CROSS.COM
-  - 以色列+V2CROSS.COM
+  - 爱尔兰都柏林+亚马逊云
+  - 美国+CloudFlare节点
+  - 新西兰 V2CROSS.COM
+  - '香港+阿里云 #2'
   url: https://www.gstatic.com/generate_204
   interval: 3600
   timeout: 5000
