@@ -5,49 +5,7 @@ log-level: info
 ipv6: false
 unified-delay: true
 proxies:
-- name: 英国+桑德兰大学
-  type: vless
-  server: es1.efv.me
-  port: 443
-  uuid: a44e64bc-72fb-41e6-97ac-54ab1b97d7b9
-  udp: true
-  tls: true
-  servername: es1.efv.me
-- name: 南非+V2CROSS.COM
-  type: vless
-  server: 45.194.66.124
-  port: 9443
-  uuid: a5073f2f-980e-4692-9228-2a9b9612641a
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: sirnichki.online
-  reality-opts:
-    public-key: WQhZMnljsxHuDLtQARxRT3PfjeUWeyGagb3iNpaEF0g
-    short-id: 5df35bd583ca9bb0
-  client-fingerprint: firefox
-- name: 伊朗+V2CROSS.COM
-  type: vless
-  server: 176.12.79.55
-  port: 443
-  uuid: 991a2857-4944-42d7-b5da-cd62e102efee
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: kz2.s812331.shop
-  reality-opts:
-    public-key: cCE65Z0VkOJlarZKjp-CnBB7p9G0KOGxV9u6dFex8As
-    short-id: a42edba9fd083572
-  client-fingerprint: firefox
 - name: 美国+V2CROSS.COM
-  type: vless
-  server: 132.243.65.220
-  port: 8443
-  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
-  udp: true
-  tls: true
-  servername: ee3.relayhub.icu
-- name: '美国+V2CROSS.COM #2'
   type: vless
   server: 143.203.216.2
   port: 8443
@@ -75,13 +33,60 @@ proxies:
     public-key: zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE
     short-id: 50a749f0eccb628c
   client-fingerprint: firefox
-- name: 美国+华盛顿Cogent通信公司
-  type: ss
-  server: 38.109.228.99
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 南非+V2CROSS.COM
+  type: vless
+  server: 45.194.66.124
+  port: 9443
+  uuid: a5073f2f-980e-4692-9228-2a9b9612641a
   udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: sirnichki.online
+  reality-opts:
+    public-key: WQhZMnljsxHuDLtQARxRT3PfjeUWeyGagb3iNpaEF0g
+    short-id: 5df35bd583ca9bb0
+  client-fingerprint: firefox
+- name: '南非+V2CROSS.COM #2'
+  type: vless
+  server: 45.194.66.124
+  port: 10443
+  uuid: a5073f2f-980e-4692-9228-2a9b9612641a
+  udp: true
+  tls: true
+  servername: sirnichki.online
+  reality-opts:
+    public-key: WQhZMnljsxHuDLtQARxRT3PfjeUWeyGagb3iNpaEF0g
+    short-id: 5df35bd583ca9bb0
+  client-fingerprint: firefox
+- name: 法国+OVH
+  type: vless
+  server: drdrqex.omegagr.online
+  port: 8443
+  uuid: 2a7a9fe2-6cb0-4b64-9700-e8bcc557a88e
+  udp: true
+  tls: true
+  servername: drdrqex.omegagr.online
+- name: 英国+桑德兰大学
+  type: vless
+  server: es1.efv.me
+  port: 443
+  uuid: a44e64bc-72fb-41e6-97ac-54ab1b97d7b9
+  udp: true
+  tls: true
+  servername: es1.efv.me
+- name: 美国+Muskingum+College
+  type: vless
+  server: 143.246.195.157
+  port: 8448
+  uuid: fd2d497a-8aa5-4786-a0ef-5ac778d249f3
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.loopia.se
+  reality-opts:
+    public-key: ipT42Jd5c_HMbbi-x0Qt12BGl2lGfJuZ5Im87DMfNGI
+    short-id: 497b9fa9b6050f45
+  client-fingerprint: chrome
 proxy-groups:
 - name: 🚀 节点选择
   type: select
@@ -93,32 +98,31 @@ proxy-groups:
 - name: 🌐 Global
   type: select
   proxies:
-  - 英国+桑德兰大学
-  - 南非+V2CROSS.COM
-  - 伊朗+V2CROSS.COM
   - 美国+V2CROSS.COM
-  - '美国+V2CROSS.COM #2'
   - 以色列+V2CROSS.COM
-  - 美国+华盛顿Cogent通信公司
+  - 南非+V2CROSS.COM
+  - '南非+V2CROSS.COM #2'
+  - 法国+OVH
+  - 英国+桑德兰大学
+  - 美国+Muskingum+College
   - DIRECT
 - name: 🤖 AI 专用
   type: select
   proxies:
   - 美国+V2CROSS.COM
-  - '美国+V2CROSS.COM #2'
-  - 美国+华盛顿Cogent通信公司
+  - 美国+Muskingum+College
   - 🌐 Global
   - DIRECT
 - name: ⚡ 自动优选
   type: url-test
   proxies:
-  - 英国+桑德兰大学
-  - 南非+V2CROSS.COM
-  - 伊朗+V2CROSS.COM
   - 美国+V2CROSS.COM
-  - '美国+V2CROSS.COM #2'
   - 以色列+V2CROSS.COM
-  - 美国+华盛顿Cogent通信公司
+  - 南非+V2CROSS.COM
+  - '南非+V2CROSS.COM #2'
+  - 法国+OVH
+  - 英国+桑德兰大学
+  - 美国+Muskingum+College
   url: https://www.gstatic.com/generate_204
   interval: 3600
   timeout: 5000
