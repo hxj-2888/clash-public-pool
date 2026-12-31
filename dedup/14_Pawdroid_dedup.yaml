@@ -5,9 +5,9 @@ log-level: info
 ipv6: false
 unified-delay: true
 proxies:
-- name: 美国+加州
+- name: 美国+华盛顿Cogent通信公司
   type: ss
-  server: 64.204.147.189
+  server: 38.68.134.65
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -27,16 +27,43 @@ proxies:
     public-key: zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE
     short-id: 50a749f0eccb628c
   client-fingerprint: firefox
-- name: 美国+华盛顿Cogent通信公司
-  type: ss
-  server: 38.91.101.118
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 美国+V2CROSS.COM
+- name: 南非+V2CROSS.COM
   type: vless
-  server: 135.126.114.57
+  server: 45.198.0.90
+  port: 9443
+  uuid: a5073f2f-980e-4692-9228-2a9b9612641a
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: sirnichki.online
+  reality-opts:
+    public-key: WQhZMnljsxHuDLtQARxRT3PfjeUWeyGagb3iNpaEF0g
+    short-id: 5df35bd583ca9bb0
+  client-fingerprint: firefox
+- name: 美国+科罗拉多州NTT(美国)通信公司
+  type: vless
+  server: 216.167.115.108
+  port: 443
+  uuid: 3fa19440-0e1f-468d-ba4b-fcc5f08d4573
+  udp: true
+  tls: true
+  servername: tt.hysenvedio.top
+- name: 英国+V2CROSS.COM
+  type: vless
+  server: 87.82.61.124
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: random
+- name: '南非+V2CROSS.COM #2'
+  type: vless
+  server: 45.198.0.90
   port: 10443
   uuid: a5073f2f-980e-4692-9228-2a9b9612641a
   udp: true
@@ -46,22 +73,6 @@ proxies:
     public-key: WQhZMnljsxHuDLtQARxRT3PfjeUWeyGagb3iNpaEF0g
     short-id: 5df35bd583ca9bb0
   client-fingerprint: firefox
-- name: 英国+桑德兰大学
-  type: vless
-  server: es1.efv.me
-  port: 443
-  uuid: a44e64bc-72fb-41e6-97ac-54ab1b97d7b9
-  udp: true
-  tls: true
-  servername: es1.efv.me
-- name: 法国+OVH
-  type: vless
-  server: drdrqex.omegagr.online
-  port: 8443
-  uuid: 2a7a9fe2-6cb0-4b64-9700-e8bcc557a88e
-  udp: true
-  tls: true
-  servername: drdrqex.omegagr.online
 proxy-groups:
 - name: 🚀 节点选择
   type: select
@@ -73,30 +84,29 @@ proxy-groups:
 - name: 🌐 Global
   type: select
   proxies:
-  - 美国+加州
-  - 以色列+V2CROSS.COM
   - 美国+华盛顿Cogent通信公司
-  - 美国+V2CROSS.COM
-  - 英国+桑德兰大学
-  - 法国+OVH
+  - 以色列+V2CROSS.COM
+  - 南非+V2CROSS.COM
+  - 美国+科罗拉多州NTT(美国)通信公司
+  - 英国+V2CROSS.COM
+  - '南非+V2CROSS.COM #2'
   - DIRECT
 - name: 🤖 AI 专用
   type: select
   proxies:
-  - 美国+加州
   - 美国+华盛顿Cogent通信公司
-  - 美国+V2CROSS.COM
+  - 美国+科罗拉多州NTT(美国)通信公司
   - 🌐 Global
   - DIRECT
 - name: ⚡ 自动优选
   type: url-test
   proxies:
-  - 美国+加州
-  - 以色列+V2CROSS.COM
   - 美国+华盛顿Cogent通信公司
-  - 美国+V2CROSS.COM
-  - 英国+桑德兰大学
-  - 法国+OVH
+  - 以色列+V2CROSS.COM
+  - 南非+V2CROSS.COM
+  - 美国+科罗拉多州NTT(美国)通信公司
+  - 英国+V2CROSS.COM
+  - '南非+V2CROSS.COM #2'
   url: https://www.gstatic.com/generate_204
   interval: 3600
   timeout: 5000

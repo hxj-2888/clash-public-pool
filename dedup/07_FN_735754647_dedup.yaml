@@ -5,24 +5,89 @@ log-level: info
 ipv6: false
 unified-delay: true
 proxies:
+- name: 🇳🇱 荷兰 | SS | 001
+  type: ss
+  server: 130.78.27.172
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: gAw6IR1oWX52SIqv3kQJPl3pOWcBI-Z20F3YpXYsADo
+  udp: true
+- name: 🇩🇪 德国 | SS | 001
+  type: ss
+  server: 64.204.147.189
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 美国 | VMESS | 001
+  type: vmess
+  server: 173.232.201.35
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: 🇪🇸 西班牙 | VMESS | 001
+  type: vmess
+  server: 151.247.78.53
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
 - type: ss
-  name: 🇳🇱 荷兰 | SS | 001
+  name: 🇳🇱 荷兰 | SS | 002
   server: a-3f5364904830.cuivert.ir
   port: 443
   password: gAw6IR1oWX52SIqv3kQJPl3pOWcBI-Z20F3YpXYsADo
   cipher: chacha20-ietf-poly1305
   tls: false
   skip-cert-verify: false
-- name: 🇩🇪 德国 | SS | 001
-  type: ss
-  server: 108.129.248.177
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 7AzUzgElI3AdOBdWqALZ8iUzJHSxGHBx3lr3MH32CFk=
+- name: 🇺🇸 美国 | HYSTERIA | 001
+  server: 38.174.184.195
+  port: 25674
+  type: hysteria
+  auth-str: dongtaiwang.com
+  up: 20
+  down: 20
+  protocol: udp
+  skip-cert-verify: true
+  alpn:
+  - h3
   udp: true
-- name: 🇳🇱 荷兰 | VLESS | 001
-  type: vless
+- name: 🇺🇸 美国 | HYSTERIA | 002
+  server: 137.175.82.41
+  port: 25673
+  type: hysteria
+  auth-str: dongtaiwang.com
+  up: 10
+  down: 50
+  protocol: udp
+  skip-cert-verify: true
+  alpn:
+  - h3
+  udp: true
+- type: vless
+  name: 🇺🇳 未知地区 | VLESS | 001
   server: 95.155.131.160
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  sni: cloudflare.com
+  skip-cert-verify: false
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇳 未知地区 | VLESS | 002
+  type: vless
+  server: 87.82.61.124
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
@@ -33,14 +98,55 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: 🇳🇱 荷兰 | SS | 002
-  type: ss
-  server: 130.78.27.172
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: gAw6IR1oWX52SIqv3kQJPl3pOWcBI-Z20F3YpXYsADo
+- name: 🇺🇸 美国 | HYSTERIA | 003
+  server: 137.175.82.43
+  port: 25672
+  type: hysteria
+  auth-str: dongtaiwang.com
+  up: 11
+  down: 55
+  protocol: udp
+  skip-cert-verify: true
+  alpn:
+  - h3
   udp: true
-- name: 🇺🇸 美国 | HYSTERIA | 001
+- name: 🇺🇸 美国 | HYSTERIA | 004
+  server: 137.175.82.41
+  port: 25674
+  type: hysteria
+  auth-str: dongtaiwang.com
+  up: 20
+  down: 20
+  protocol: udp
+  skip-cert-verify: true
+  alpn:
+  - h3
+  udp: true
+- name: 🇺🇸 美国 | HYSTERIA | 005
+  server: 137.175.82.41
+  port: 25672
+  type: hysteria
+  auth-str: dongtaiwang.com
+  up: 11
+  down: 55
+  protocol: udp
+  skip-cert-verify: true
+  alpn:
+  - h3
+  udp: true
+- name: 🇺🇸 美国 | HYSTERIA | 006
+  server: 137.175.82.41
+  port: 25671
+  type: hysteria
+  auth-str: dongtaiwang.com
+  up: 11
+  down: 55
+  protocol: udp
+  skip-cert-verify: true
+  alpn:
+  - h3
+  udp: true
+- name: 🇺🇸 美国 | HYSTERIA | 007
   server: 137.175.82.41
   port: 45678
   type: hysteria
@@ -52,9 +158,9 @@ proxies:
   alpn:
   - h3
   udp: true
-- name: 🇺🇸 美国 | HYSTERIA | 002
-  server: 38.174.184.194
-  port: 20022
+- name: 🇺🇸 美国 | HYSTERIA | 008
+  server: 204.202.24.21
+  port: 35678
   type: hysteria
   auth-str: dongtaiwang.com
   up: 20
@@ -65,36 +171,8 @@ proxies:
   - h3
   udp: true
 - type: hysteria
-  name: 🇺🇸 美国 | HYSTERIA | 003
-  server: 137.175.82.43
-  port: 25672
-  password: dongtaiwang.com
-  tls: true
-  servername: bing.com
-  sni: bing.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-  up: '11'
-  down: '55'
-  auth-str: dongtaiwang.com
-- type: hysteria
-  name: 🇺🇸 美国 | HYSTERIA | 004
-  server: 137.175.82.42
-  port: 25671
-  password: dongtaiwang.com
-  tls: true
-  servername: bing.com
-  sni: bing.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-  up: '11'
-  down: '55'
-  auth-str: dongtaiwang.com
-- type: hysteria
-  name: 🇺🇸 美国 | HYSTERIA | 005
-  server: 137.175.82.41
+  name: 🇺🇸 美国 | HYSTERIA | 009
+  server: 137.175.82.44
   port: 25673
   password: dongtaiwang.com
   tls: true
@@ -107,23 +185,9 @@ proxies:
   down: '55'
   auth-str: dongtaiwang.com
 - type: hysteria
-  name: 🇺🇸 美国 | HYSTERIA | 006
-  server: 204.202.24.22
-  port: 35678
-  password: dongtaiwang.com
-  tls: true
-  servername: www.bing.com
-  sni: www.bing.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-  up: '20'
-  down: '20'
-  auth-str: dongtaiwang.com
-- type: hysteria
-  name: 🇺🇸 美国 | HYSTERIA | 007
-  server: 38.174.184.195
-  port: 25674
+  name: 🇺🇸 美国 | HYSTERIA | 010
+  server: 38.174.184.194
+  port: 20022
   password: dongtaiwang.com
   tls: true
   servername: bing.com
@@ -134,9 +198,23 @@ proxies:
   up: '20'
   down: '20'
   auth-str: dongtaiwang.com
-- name: 🇺🇸 美国 | HYSTERIA | 008
-  server: 137.175.82.43
-  port: 25672
+- type: hysteria
+  name: 🇺🇸 美国 | HYSTERIA | 011
+  server: 137.175.82.42
+  port: 25671
+  password: dongtaiwang.com
+  tls: true
+  servername: bing.com
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: '11'
+  down: '55'
+  auth-str: dongtaiwang.com
+- name: 🇺🇸 美国 | HYSTERIA | 012
+  server: 137.175.82.44
+  port: 20022
   type: hysteria
   auth-str: dongtaiwang.com
   up: 11
@@ -147,7 +225,107 @@ proxies:
   - h3
   udp: true
 - type: hysteria
-  name: 🇺🇸 美国 | HYSTERIA | 009
+  name: 🇺🇸 美国 | HYSTERIA | 013
+  server: 137.175.82.41
+  port: 25672
+  password: dongtaiwang.com
+  tls: true
+  servername: bing.com
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: '11'
+  down: '55'
+  auth-str: dongtaiwang.com
+- type: hysteria
+  name: 🇺🇸 美国 | HYSTERIA | 014
+  server: 137.175.82.43
+  port: 25672
+  password: dongtaiwang.com
+  tls: true
+  servername: bing.com
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: '11'
+  down: '55'
+  auth-str: dongtaiwang.com
+- type: hysteria
+  name: 🇺🇸 美国 | HYSTERIA | 015
+  server: 137.175.82.41
+  port: 25673
+  password: dongtaiwang.com
+  tls: true
+  servername: bing.com
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: '11'
+  down: '55'
+  auth-str: dongtaiwang.com
+- name: 🇺🇸 美国 | HYSTERIA | 016
+  server: 38.174.184.194
+  port: 20022
+  type: hysteria
+  auth-str: dongtaiwang.com
+  up: 20
+  down: 20
+  protocol: udp
+  skip-cert-verify: true
+  alpn:
+  - h3
+  udp: true
+- type: ss
+  name: 🇺🇸 美国 | SS | 001
+  server: 38.91.101.118
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  tls: false
+  skip-cert-verify: false
+- name: 🇺🇸 美国 | VLESS | 001
+  type: vless
+  server: 38.91.100.217
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇫🇷 法国 | HYSTERIA | 001
+  server: 163.172.117.163
+  port: 36699
+  type: hysteria
+  auth-str: dongtaiwang.com
+  up: 11
+  down: 55
+  protocol: udp
+  skip-cert-verify: true
+  alpn:
+  - h3
+- type: hysteria
+  name: 🇺🇸 美国 | HYSTERIA | 017
+  server: 137.175.82.41
+  port: 20022
+  password: dongtaiwang.com
+  tls: true
+  servername: bing.com
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: '11'
+  down: '55'
+  auth-str: dongtaiwang.com
+- type: hysteria
+  name: 🇺🇸 美国 | HYSTERIA | 018
   server: 204.202.24.20
   port: 35678
   password: dongtaiwang.com
@@ -161,7 +339,7 @@ proxies:
   down: '100'
   auth-str: dongtaiwang.com
 - type: hysteria
-  name: 🇺🇸 美国 | HYSTERIA | 010
+  name: 🇺🇸 美国 | HYSTERIA | 019
   server: 137.175.82.41
   port: 45678
   password: dongtaiwang.com
@@ -174,106 +352,22 @@ proxies:
   up: '11'
   down: '55'
   auth-str: dongtaiwang.com
-- name: 🇺🇸 美国 | HYSTERIA | 011
-  server: 137.175.82.41
-  port: 25673
-  type: hysteria
-  auth-str: dongtaiwang.com
-  up: 10
-  down: 50
-  protocol: udp
-  skip-cert-verify: true
-  alpn:
-  - h3
-  udp: true
 - type: hysteria
-  name: 🇺🇸 美国 | HYSTERIA | 012
-  server: 137.175.82.44
-  port: 25673
-  password: dongtaiwang.com
-  tls: true
-  servername: bing.com
-  sni: bing.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-  up: '11'
-  down: '55'
-  auth-str: dongtaiwang.com
-- type: hysteria
-  name: 🇺🇸 美国 | HYSTERIA | 013
-  server: 137.175.82.41
-  port: 25671
-  password: dongtaiwang.com
-  tls: true
-  servername: bing.com
-  sni: bing.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-  up: '11'
-  down: '55'
-  auth-str: dongtaiwang.com
-- name: 🇺🇸 美国 | HYSTERIA | 014
+  name: 🇺🇸 美国 | HYSTERIA | 020
   server: 38.174.184.195
   port: 25674
-  type: hysteria
-  auth-str: dongtaiwang.com
-  up: 20
-  down: 20
-  protocol: udp
-  skip-cert-verify: true
-  alpn:
-  - h3
-  udp: true
-- type: vless
-  name: 🇵🇱 波兰 | VLESS | 001
-  server: 177.202.71.170
-  port: 443
-  uuid: 06285b43-b428-4512-9e49-715154406d4a
-  flow: xtls-rprx-vision
+  password: dongtaiwang.com
   tls: true
-  servername: plcdn-a1.msemse.ru
-  sni: plcdn-a1.msemse.ru
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: 0pHfu_qLUW9ZwWoc-XD86zA3eunem5_xCptVmBs3lTA
-    short-id: 58b281371fb21d07
-- name: 🇺🇸 美国 | HYSTERIA | 015
-  server: 137.175.82.41
-  port: 25672
-  type: hysteria
-  auth-str: dongtaiwang.com
-  up: 11
-  down: 55
-  protocol: udp
+  servername: bing.com
+  sni: bing.com
   skip-cert-verify: true
   alpn:
   - h3
-  udp: true
-- type: ss
-  name: 🇩🇪 德国 | SS | 002
-  server: 47.87.181.176
-  port: 443
-  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
-  cipher: 2022-blake3-chacha20-poly1305
-  udp: true
-  tls: false
-  skip-cert-verify: false
-- name: 🇺🇳 未知地区 | TROJAN | 001
-  type: trojan
-  server: 104.19.174.68
-  port: 443
-  password: d0298536-d670-4045-bbb1-ddd5ea68683e
-  udp: true
-  sni: azadnet-5vk.pages.dev
-  client-fingerprint: randomized
-  network: ws
-  ws-opts:
-    path: /azadnet-5vk.pages.dev/?ed=2560&PROT_TYPE=trojan
+  up: '20'
+  down: '20'
+  auth-str: dongtaiwang.com
 - type: hysteria
-  name: 🇺🇸 美国 | HYSTERIA | 016
+  name: 🇺🇸 美国 | HYSTERIA | 021
   server: 137.175.82.42
   port: 20022
   password: dongtaiwang.com
@@ -287,89 +381,7 @@ proxies:
   down: '20'
   auth-str: dongtaiwang.com
 - type: hysteria
-  name: 🇺🇸 美国 | HYSTERIA | 017
-  server: 137.175.82.41
-  port: 25674
-  password: dongtaiwang.com
-  tls: true
-  servername: bing.com
-  sni: bing.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-  up: '20'
-  down: '20'
-  auth-str: dongtaiwang.com
-- name: 🇺🇸 美国 | HYSTERIA | 018
-  server: 137.175.82.44
-  port: 20022
-  type: hysteria
-  auth-str: dongtaiwang.com
-  up: 11
-  down: 55
-  protocol: udp
-  skip-cert-verify: true
-  alpn:
-  - h3
-  udp: true
-- name: 🇺🇸 美国 | HYSTERIA | 019
-  server: 137.175.82.41
-  port: 25671
-  type: hysteria
-  auth-str: dongtaiwang.com
-  up: 11
-  down: 55
-  protocol: udp
-  skip-cert-verify: true
-  alpn:
-  - h3
-  udp: true
-- name: 🇫🇷 法国 | HYSTERIA | 001
-  server: 163.172.117.163
-  port: 36699
-  type: hysteria
-  auth-str: dongtaiwang.com
-  up: 11
-  down: 55
-  protocol: udp
-  skip-cert-verify: true
-  alpn:
-  - h3
-- name: 🇫🇷 法国 | HYSTERIA | 002
-  server: 62.210.70.191
-  port: 24667
-  type: hysteria
-  auth-str: dongtaiwang.com
-  up: 11
-  down: 55
-  protocol: udp
-  skip-cert-verify: true
-  alpn:
-  - h3
-  udp: true
-- name: 🇩🇪 德国 | SS | 003
-  type: ss
-  server: 34.245.193.127
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: crQ/u2yhYOftKw1W41dny4lMF2Zhsb31kBK3OgaNCd8=
-  udp: true
-- type: hysteria
-  name: 🇺🇸 美国 | HYSTERIA | 020
-  server: 137.175.82.41
-  port: 25672
-  password: dongtaiwang.com
-  tls: true
-  servername: bing.com
-  sni: bing.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-  up: '11'
-  down: '55'
-  auth-str: dongtaiwang.com
-- type: hysteria
-  name: 🇫🇷 法国 | HYSTERIA | 003
+  name: 🇫🇷 法国 | HYSTERIA | 002
   server: 62.210.70.191
   port: 33221
   password: dongtaiwang.com
@@ -381,20 +393,6 @@ proxies:
   - h3
   up: '11'
   down: '55'
-  auth-str: dongtaiwang.com
-- type: hysteria
-  name: 🇺🇸 美国 | HYSTERIA | 021
-  server: 204.202.24.21
-  port: 35678
-  password: dongtaiwang.com
-  tls: true
-  servername: www.bing.com
-  sni: www.bing.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-  up: '20'
-  down: '20'
   auth-str: dongtaiwang.com
 - name: 🇺🇸 美国 | HYSTERIA | 022
   server: 38.6.222.131
@@ -408,35 +406,44 @@ proxies:
   alpn:
   - h3
   udp: true
-- name: 🇺🇸 美国 | VMESS | 001
-  type: vmess
-  server: 173.232.201.35
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+- name: 🇷🇴 罗马尼亚 | VLESS | 001
+  type: vless
+  server: 82.148.239.211
+  port: 443
+  uuid: bbc9327b-666a-42c2-b6df-0e41f4ca2322
   udp: true
   tls: true
-  servername: xmfhlpy.com
-- name: 🇺🇸 美国 | HYSTERIA | 023
-  server: 204.202.24.21
-  port: 35678
-  type: hysteria
-  auth-str: dongtaiwang.com
-  up: 20
-  down: 20
-  protocol: udp
+  servername: de10-ru.node.aleque-cdn.net
+  client-fingerprint: firefox
+  alpn:
+  - h2
+  - http/1.1
+  network: ws
+  ws-opts:
+    path: /entry/aleque/de10
+    headers:
+      Host: de10-ru.node.aleque-cdn.net
+- type: hysteria
+  name: 🇺🇸 美国 | HYSTERIA | 023
+  server: 38.6.222.132
+  port: 11008
+  password: dongtaiwang.com
+  tls: true
+  servername: bing.com
+  sni: bing.com
   skip-cert-verify: true
   alpn:
   - h3
-  udp: true
-- name: 🇺🇸 美国 | HYSTERIA | 024
-  server: 137.175.82.41
-  port: 25674
+  up: '11'
+  down: '55'
+  auth-str: dongtaiwang.com
+- name: 🇫🇷 法国 | HYSTERIA | 003
+  server: 62.210.70.191
+  port: 24667
   type: hysteria
   auth-str: dongtaiwang.com
-  up: 20
-  down: 20
+  up: 11
+  down: 55
   protocol: udp
   skip-cert-verify: true
   alpn:
@@ -455,10 +462,13 @@ proxy-groups:
   proxies:
   - 🇳🇱 荷兰 | SS | 001
   - 🇩🇪 德国 | SS | 001
-  - 🇳🇱 荷兰 | VLESS | 001
+  - 🇺🇸 美国 | VMESS | 001
+  - 🇪🇸 西班牙 | VMESS | 001
   - 🇳🇱 荷兰 | SS | 002
   - 🇺🇸 美国 | HYSTERIA | 001
   - 🇺🇸 美国 | HYSTERIA | 002
+  - 🇺🇳 未知地区 | VLESS | 001
+  - 🇺🇳 未知地区 | VLESS | 002
   - 🇺🇸 美国 | HYSTERIA | 003
   - 🇺🇸 美国 | HYSTERIA | 004
   - 🇺🇸 美国 | HYSTERIA | 005
@@ -471,28 +481,26 @@ proxy-groups:
   - 🇺🇸 美国 | HYSTERIA | 012
   - 🇺🇸 美国 | HYSTERIA | 013
   - 🇺🇸 美国 | HYSTERIA | 014
-  - 🇵🇱 波兰 | VLESS | 001
   - 🇺🇸 美国 | HYSTERIA | 015
-  - 🇩🇪 德国 | SS | 002
-  - 🇺🇳 未知地区 | TROJAN | 001
   - 🇺🇸 美国 | HYSTERIA | 016
+  - 🇺🇸 美国 | SS | 001
+  - 🇺🇸 美国 | VLESS | 001
+  - 🇫🇷 法国 | HYSTERIA | 001
   - 🇺🇸 美国 | HYSTERIA | 017
   - 🇺🇸 美国 | HYSTERIA | 018
   - 🇺🇸 美国 | HYSTERIA | 019
-  - 🇫🇷 法国 | HYSTERIA | 001
-  - 🇫🇷 法国 | HYSTERIA | 002
-  - 🇩🇪 德国 | SS | 003
   - 🇺🇸 美国 | HYSTERIA | 020
-  - 🇫🇷 法国 | HYSTERIA | 003
   - 🇺🇸 美国 | HYSTERIA | 021
+  - 🇫🇷 法国 | HYSTERIA | 002
   - 🇺🇸 美国 | HYSTERIA | 022
-  - 🇺🇸 美国 | VMESS | 001
+  - 🇷🇴 罗马尼亚 | VLESS | 001
   - 🇺🇸 美国 | HYSTERIA | 023
-  - 🇺🇸 美国 | HYSTERIA | 024
+  - 🇫🇷 法国 | HYSTERIA | 003
   - DIRECT
 - name: 🤖 AI 专用
   type: select
   proxies:
+  - 🇺🇸 美国 | VMESS | 001
   - 🇺🇸 美国 | HYSTERIA | 001
   - 🇺🇸 美国 | HYSTERIA | 002
   - 🇺🇸 美国 | HYSTERIA | 003
@@ -509,15 +517,15 @@ proxy-groups:
   - 🇺🇸 美国 | HYSTERIA | 014
   - 🇺🇸 美国 | HYSTERIA | 015
   - 🇺🇸 美国 | HYSTERIA | 016
+  - 🇺🇸 美国 | SS | 001
+  - 🇺🇸 美国 | VLESS | 001
   - 🇺🇸 美国 | HYSTERIA | 017
   - 🇺🇸 美国 | HYSTERIA | 018
   - 🇺🇸 美国 | HYSTERIA | 019
   - 🇺🇸 美国 | HYSTERIA | 020
   - 🇺🇸 美国 | HYSTERIA | 021
   - 🇺🇸 美国 | HYSTERIA | 022
-  - 🇺🇸 美国 | VMESS | 001
   - 🇺🇸 美国 | HYSTERIA | 023
-  - 🇺🇸 美国 | HYSTERIA | 024
   - 🌐 Global
   - DIRECT
 - name: ⚡ 自动优选
@@ -525,10 +533,13 @@ proxy-groups:
   proxies:
   - 🇳🇱 荷兰 | SS | 001
   - 🇩🇪 德国 | SS | 001
-  - 🇳🇱 荷兰 | VLESS | 001
+  - 🇺🇸 美国 | VMESS | 001
+  - 🇪🇸 西班牙 | VMESS | 001
   - 🇳🇱 荷兰 | SS | 002
   - 🇺🇸 美国 | HYSTERIA | 001
   - 🇺🇸 美国 | HYSTERIA | 002
+  - 🇺🇳 未知地区 | VLESS | 001
+  - 🇺🇳 未知地区 | VLESS | 002
   - 🇺🇸 美国 | HYSTERIA | 003
   - 🇺🇸 美国 | HYSTERIA | 004
   - 🇺🇸 美国 | HYSTERIA | 005
@@ -541,24 +552,21 @@ proxy-groups:
   - 🇺🇸 美国 | HYSTERIA | 012
   - 🇺🇸 美国 | HYSTERIA | 013
   - 🇺🇸 美国 | HYSTERIA | 014
-  - 🇵🇱 波兰 | VLESS | 001
   - 🇺🇸 美国 | HYSTERIA | 015
-  - 🇩🇪 德国 | SS | 002
-  - 🇺🇳 未知地区 | TROJAN | 001
   - 🇺🇸 美国 | HYSTERIA | 016
+  - 🇺🇸 美国 | SS | 001
+  - 🇺🇸 美国 | VLESS | 001
+  - 🇫🇷 法国 | HYSTERIA | 001
   - 🇺🇸 美国 | HYSTERIA | 017
   - 🇺🇸 美国 | HYSTERIA | 018
   - 🇺🇸 美国 | HYSTERIA | 019
-  - 🇫🇷 法国 | HYSTERIA | 001
-  - 🇫🇷 法国 | HYSTERIA | 002
-  - 🇩🇪 德国 | SS | 003
   - 🇺🇸 美国 | HYSTERIA | 020
-  - 🇫🇷 法国 | HYSTERIA | 003
   - 🇺🇸 美国 | HYSTERIA | 021
+  - 🇫🇷 法国 | HYSTERIA | 002
   - 🇺🇸 美国 | HYSTERIA | 022
-  - 🇺🇸 美国 | VMESS | 001
+  - 🇷🇴 罗马尼亚 | VLESS | 001
   - 🇺🇸 美国 | HYSTERIA | 023
-  - 🇺🇸 美国 | HYSTERIA | 024
+  - 🇫🇷 法国 | HYSTERIA | 003
   url: https://www.gstatic.com/generate_204
   interval: 3600
   timeout: 5000
