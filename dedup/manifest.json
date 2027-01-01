@@ -3,7 +3,7 @@
     "code": "00",
     "name": "跨池合并去重总池",
     "file": "00_CrossPool_All_Dedup.yaml",
-    "count": 411
+    "count": 422
   },
   {
     "code": "01",
@@ -15,13 +15,13 @@
     "code": "02",
     "name": "Sharedaily",
     "file": "02_Sharedaily_dedup.yaml",
-    "count": 414
+    "count": 410
   },
   {
     "code": "03",
     "name": "ermaozi_Reachable",
     "file": "03_ermaozi_Reachable_dedup.yaml",
-    "count": 410
+    "count": 426
   },
   {
     "code": "04",
@@ -33,7 +33,7 @@
     "code": "05",
     "name": "Zhuhai",
     "file": "05_Zhuhai_dedup.yaml",
-    "count": 29
+    "count": 33
   },
   {
     "code": "06",
@@ -51,31 +51,31 @@
     "code": "08",
     "name": "Udptoos",
     "file": "08_Udptoos_dedup.yaml",
-    "count": 11
+    "count": 94
   },
   {
     "code": "09",
     "name": "ProxyPool",
     "file": "09_ProxyPool_dedup.yaml",
-    "count": 341
+    "count": 379
   },
   {
     "code": "10",
     "name": "Snake",
     "file": "10_Snake_dedup.yaml",
-    "count": 44
+    "count": 46
   },
   {
     "code": "11",
     "name": "AutoM",
     "file": "11_AutoM_dedup.yaml",
-    "count": 161
+    "count": 164
   },
   {
     "code": "12",
     "name": "Ripao",
     "file": "12_Ripao_dedup.yaml",
-    "count": 22
+    "count": 19
   },
   {
     "code": "13",
@@ -87,19 +87,19 @@
     "code": "14",
     "name": "Pawdroid",
     "file": "14_Pawdroid_dedup.yaml",
-    "count": 6
+    "count": 11
   },
   {
     "code": "15",
     "name": "NoMoreWalls",
     "file": "15_NoMoreWalls_dedup.yaml",
-    "count": 165
+    "count": 175
   },
   {
     "code": "16",
     "name": "ermaozi_All",
     "file": "16_ermaozi_All_dedup.yaml",
-    "count": 500
+    "count": 522
   },
   {
     "code": "17",
