@@ -5,57 +5,68 @@ log-level: info
 ipv6: false
 unified-delay: true
 proxies:
-- name: 美国+麻省理工学院
+- name: 美国+V2CROSS.COM
   type: vless
-  server: 18.239.83.102
-  port: 443
-  uuid: 3021ba56-3ed4-40b4-93a1-d5f4cee3d119
+  server: 68.67.199.70
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
+  flow: xtls-rprx-vision
   tls: true
-  servername: uk.marzex-special.sbs
-- name: 法国+OVH
-  type: vless
-  server: drdrqex.omegagr.online
-  port: 8443
-  uuid: 2a7a9fe2-6cb0-4b64-9700-e8bcc557a88e
-  udp: true
-  tls: true
-  servername: drdrqex.omegagr.online
-- name: 巴西+V2CROSS.COM
-  type: vless
-  server: 179.254.174.154
-  port: 9471
-  uuid: e619af60-043e-4636-878e-0add35e36791
-  udp: true
-  tls: true
-  servername: dzen.ru
+  servername: cloudflare.com
   reality-opts:
-    public-key: FQHucknbcDZArmJcsWHS8FEeVxooGL2jCRgf1yYK-ik
-    short-id: 7062de7476118c96
-  client-fingerprint: firefox
-- name: '美国+麻省理工学院 #2'
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: chrome
+- name: 法国+V2CROSS.COM
   type: vless
-  server: 18.239.83.225
-  port: 443
-  uuid: 3021ba56-3ed4-40b4-93a1-d5f4cee3d119
+  server: 185.126.66.103
+  port: 8444
+  uuid: 68e18236-7c1d-4649-b7a1-34a530e50b16
   udp: true
   tls: true
-  servername: uk.marzex-special.sbs
-- name: 美国+华盛顿Cogent通信公司
+  servername: ru-366-72e2.tunel-to-russia.site
+- name: '美国+V2CROSS.COM #2'
   type: ss
-  server: 38.109.228.106
+  server: 172.99.190.83
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: '美国+麻省理工学院 #3'
+- name: '美国+V2CROSS.COM #3'
   type: vless
-  server: 18.239.83.186
-  port: 443
-  uuid: 3021ba56-3ed4-40b4-93a1-d5f4cee3d119
+  server: 132.243.65.220
+  port: 8443
+  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
   udp: true
   tls: true
-  servername: uk.marzex-special.sbs
+  servername: ee3.relayhub.icu
+- name: '美国+V2CROSS.COM #4'
+  type: vless
+  server: 199.19.77.70
+  port: 443
+  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: da1c91t.es2.hopnode.icu
+  reality-opts:
+    public-key: DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ
+    short-id: 495b02e4ce9bacd3
+  client-fingerprint: firefox
+- name: 法国+国际航空电讯集团公司(SITA)
+  type: vless
+  server: 57.128.159.177
+  port: 443
+  uuid: 0574bf4a-8d71-4eb0-898c-e0505d2bcd06
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.cloudflare.com
+  reality-opts:
+    public-key: ZxEUAHeyhwAY6Pd_mYrDmXvLLpIWYrDreKMRoEa6A3k
+    short-id: 91caff7495c0
+  client-fingerprint: chrome
 - name: 法国+AMEN网络
   type: vless
   server: 85.10.147.85
@@ -69,43 +80,19 @@ proxies:
     public-key: 0fJjHaM598JLiE4O9esOI71L2kbend4mid_FxgVEfmA
     short-id: 7c41e6ab7c162a95
   client-fingerprint: chrome
-- name: 印度+V2CROSS.COM
+- name: '美国+V2CROSS.COM #5'
   type: vless
-  server: sg-sg-003.superfast-vpn.com
+  server: 144.31.150.26
   port: 443
-  uuid: 8673eeae-6eb2-4161-bc64-eae476d74990
+  uuid: 06285b43-b428-4512-9e49-715154406d4a
   udp: true
   flow: xtls-rprx-vision
   tls: true
-  servername: www.googletagmanager.com
+  servername: fi-outgress.cdn.msemse.ru
   reality-opts:
-    public-key: _Vh-CYHiog3kK0YFRlSAn3pqbZxzT2UMaEfdpzafhHY
-    short-id: 2a51b55c
-  client-fingerprint: chrome
-- name: '美国+麻省理工学院 #4'
-  type: vless
-  server: 18.239.83.151
-  port: 443
-  uuid: 3021ba56-3ed4-40b4-93a1-d5f4cee3d119
-  udp: true
-  tls: true
-  servername: uk.marzex-special.sbs
-- name: '美国+麻省理工学院 #5'
-  type: vless
-  server: 18.239.83.65
-  port: 443
-  uuid: 3021ba56-3ed4-40b4-93a1-d5f4cee3d119
-  udp: true
-  tls: true
-  servername: uk.marzex-special.sbs
-- name: '美国+麻省理工学院 #6'
-  type: vless
-  server: 18.239.83.198
-  port: 443
-  uuid: 3021ba56-3ed4-40b4-93a1-d5f4cee3d119
-  udp: true
-  tls: true
-  servername: uk.marzex-special.sbs
+    public-key: 9wwyOpRPvpdPCyzLiV_6HQNG8gJdpFkrw0oyS0FcCww
+    short-id: 56cf3d9448b626bf
+  client-fingerprint: firefox
 proxy-groups:
 - name: 🚀 节点选择
   type: select
@@ -117,44 +104,36 @@ proxy-groups:
 - name: 🌐 Global
   type: select
   proxies:
-  - 美国+麻省理工学院
-  - 法国+OVH
-  - 巴西+V2CROSS.COM
-  - '美国+麻省理工学院 #2'
-  - 美国+华盛顿Cogent通信公司
-  - '美国+麻省理工学院 #3'
+  - 美国+V2CROSS.COM
+  - 法国+V2CROSS.COM
+  - '美国+V2CROSS.COM #2'
+  - '美国+V2CROSS.COM #3'
+  - '美国+V2CROSS.COM #4'
+  - 法国+国际航空电讯集团公司(SITA)
   - 法国+AMEN网络
-  - 印度+V2CROSS.COM
-  - '美国+麻省理工学院 #4'
-  - '美国+麻省理工学院 #5'
-  - '美国+麻省理工学院 #6'
+  - '美国+V2CROSS.COM #5'
   - DIRECT
 - name: 🤖 AI 专用
   type: select
   proxies:
-  - 美国+麻省理工学院
-  - '美国+麻省理工学院 #2'
-  - 美国+华盛顿Cogent通信公司
-  - '美国+麻省理工学院 #3'
-  - '美国+麻省理工学院 #4'
-  - '美国+麻省理工学院 #5'
-  - '美国+麻省理工学院 #6'
+  - 美国+V2CROSS.COM
+  - '美国+V2CROSS.COM #2'
+  - '美国+V2CROSS.COM #3'
+  - '美国+V2CROSS.COM #4'
+  - '美国+V2CROSS.COM #5'
   - 🌐 Global
   - DIRECT
 - name: ⚡ 自动优选
   type: url-test
   proxies:
-  - 美国+麻省理工学院
-  - 法国+OVH
-  - 巴西+V2CROSS.COM
-  - '美国+麻省理工学院 #2'
-  - 美国+华盛顿Cogent通信公司
-  - '美国+麻省理工学院 #3'
+  - 美国+V2CROSS.COM
+  - 法国+V2CROSS.COM
+  - '美国+V2CROSS.COM #2'
+  - '美国+V2CROSS.COM #3'
+  - '美国+V2CROSS.COM #4'
+  - 法国+国际航空电讯集团公司(SITA)
   - 法国+AMEN网络
-  - 印度+V2CROSS.COM
-  - '美国+麻省理工学院 #4'
-  - '美国+麻省理工学院 #5'
-  - '美国+麻省理工学院 #6'
+  - '美国+V2CROSS.COM #5'
   url: https://www.gstatic.com/generate_204
   interval: 3600
   timeout: 5000
