@@ -7007,6 +7007,39 @@ proxies:
   reality-opts:
     public-key: 0fJjHaM598JLiE4O9esOI71L2kbend4mid_FxgVEfmA
     short-id: 7c41e6ab7c162a95
+- alpn:
+  - ''
+  alterId: '0'
+  cipher: auto
+  http-opts:
+    headers:
+      Host:
+      - down-cdn.dingtalk.com
+    path:
+    - /x
+  name: 🇺🇸US_5|3.4MB/s
+  network: http
+  port: 52080
+  server: 172.245.106.236
+  skip-cert-verify: false
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
+  xudp: true
+- alterId: '0'
+  cipher: auto
+  name: 🇵🇹PT_1|1.7MB/s
+  network: tcp
+  port: 1270
+  server: 185.222.203.17
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
 - alterId: 0
   cipher: auto
   name: '🇪🇸 西班牙 | ESP #1'
@@ -7052,66 +7085,6 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 🇺🇸 美国|@ripaojiedian
-  server: 172.235.51.71
-  port: 443
-  type: vless
-  uuid: 3c17ead6-201a-4fba-8246-6327b911a1be
-  tls: true
-  tfo: false
-  skip-cert-verify: true
-  reality-opts:
-    public-key: rzeXNEmuocvPVMnmettRsJbHQGjQGaZoH7jNw_3GUD8
-    short-id: 4bf84b30
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-    v2ray-http-upgrade: false
-  udp: true
-- name: 🇺🇸 美国2|@ripaojiedian
-  server: 172.235.50.209
-  port: 443
-  type: vless
-  uuid: 1d53bb9d-5c26-4706-b067-a09df0d22578
-  tls: true
-  tfo: false
-  skip-cert-verify: true
-  reality-opts:
-    public-key: eHN-Pl9ZQX_SHlIYSUWV-YF4BHDo2d2zKRC4FPF-HTU
-    short-id: 0c2ca327
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-    v2ray-http-upgrade: false
-  udp: true
-- name: 🇺🇸 美国3|@ripaojiedian
-  server: 172.233.137.94
-  port: 443
-  type: vless
-  uuid: 12977668-4261-42cb-b781-46cfa7f91689
-  tls: true
-  tfo: false
-  skip-cert-verify: true
-  reality-opts:
-    public-key: iAXj0LmuJ05ItYqh_TMhR8Neydo9yb1gP2LyPds1EBU
-    short-id: 9ff1b261
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-    v2ray-http-upgrade: false
-  udp: true
 - name: 🇯🇵 日本4|@ripaojiedian
   server: 139.162.91.247
   port: 443
@@ -7269,99 +7242,337 @@ proxies:
       Host: firefly-free-nodes.pages.dev
     v2ray-http-upgrade: false
   udp: true
-- name: 🇭🇰 香港|@ripaojiedian
-  server: 191.223.39.205
+- name: 🇩🇪 德国|@ripaojiedian
+  server: 94.103.90.148
+  port: 8111
+  type: vless
+  uuid: 368f7f2a-6d52-44ad-88a4-da5a8f6c29f7
+  tls: true
+  alpn:
+  - http/1.1
+  tfo: false
+  skip-cert-verify: true
+  servername: cascade-va304.axolab.org
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /pilot-ws
+    headers:
+      Host: cascade-va304.axolab.org
+    v2ray-http-upgrade: false
+  udp: true
+- name: 🇨🇦 加拿大|@ripaojiedian
+  server: anecdotal-part.video-streams.org
   port: 443
   type: vless
-  uuid: b6f850f8-9e07-49e4-82bb-4d0cc0cd6a01
+  uuid: 90e2a611-00c9-48b5-b101-7e0fc7a77438
   tls: true
   tfo: false
-  flow: xtls-rprx-vision
   skip-cert-verify: true
-  reality-opts:
-    public-key: pXPZwv2ozs6qlhDc_yQ6cQRHnSLEitYW999qyD3-qHM
-    short-id: c6b71ca78e0b8edf
-  servername: www.17173.com
+  servername: anecdotal-part.video-streams.org
   client-fingerprint: chrome
-  network: tcp
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: anecdotal-part.video-streams.org
+    v2ray-http-upgrade: false
   udp: true
-- name: 🇯🇵 日本6|@ripaojiedian
-  server: 172.81.96.16
+- name: 🇲🇾 马来西亚|@ripaojiedian
+  server: barbered-mattocks.video-streams.org
   port: 443
   type: vless
-  uuid: 6130c65b-4c30-4837-986e-bcbafed14344
+  uuid: 90e2a611-00c9-48b5-b101-7e0fc7a77438
   tls: true
   tfo: false
-  flow: xtls-rprx-vision
   skip-cert-verify: true
-  reality-opts:
-    public-key: L2PXlm7SPJfrbtRYr_AFKBurqhnI3K8HCRa9udBgcxw
-    short-id: 6fe1b8edbe2e29e7
-  servername: www.17173.com
+  servername: barbered-mattocks.video-streams.org
   client-fingerprint: chrome
-  network: tcp
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: barbered-mattocks.video-streams.org
+    v2ray-http-upgrade: false
   udp: true
-- name: 🇰🇷 韩国|@ripaojiedian
-  server: 107.149.126.51
+- alpn:
+  - h2
+  client-fingerprint: chrome
+  encryption: mlkem768x25519plus.random.0rtt.GdOIY4aWLxkAK8IFF4mpehETCloYQkfBBkEFKuetTKyo41qDNiygh7CUFNc50doXUJu4hIyK-oWG-MgjMrQZRzkJBKqmGdK_QxiDSERyYYak8_usliZfy1Bs7nYYcaUgBPB2HoE_FXxjKmOdPHMSESh4XLcj49S5-3yCDIwn7wJQTxNixPPEsIGRlRVlayyeO2ebRXwCynSXmCCCAA2QN1cTN-tb7SKlVuexDDI_bHsgmjJkyOXCRrV6uQqtkgAFdPYn88IVnOU7xXqmu7V7U1ckw9uu9Zc3p7tgIYiRr6JF4napPskDVLlNIPrL-yMzmJjDlzgphHJTJaACGhF_fEKgzky5ipgavFsik3ynPjfMFjtwmIkPYlqN6qRPZmulaKkVjrOUFMK6hzQAI2l06NUec2Q8YixRUBopc-Vc5SCkakPCzCQg9ygkSfyV2IwQI6Gc-iZLw1sk7mRZyRhHVbFu0nyZgFiM8ZWujoR1SgYVQQJX_2VCtJjGG3C77YBx8KAcr-KAN9q-fEMiHSrOfJsG6mDN-bHOwOhpESA3-jhshQQW-GKGnecMQGibh0iE-qC3z9ugpdE3KeFpzYHH4lJ2zYelDntS53Wd9JI44RtptnOlHruC8YZ9bxKfSQqBwyoF9ve1EKJsuzaCydOVhKpm88lEyXdf4uC9hpRswwxCBCc87xqVAgdcB5SqSmSfUAwcbRCmeyq8oNYF8WaV9NEqisgbijlYrBOekpxIxdADf7E-m5ZMbRu8GMBWnkiWGQdOtpMlHpUnv8c8x3qlMDkspvY5TleN9bmHphOssxYDJgYfJ1EW5RLAWmYVXokPl1WuSahRxgyENyMFewPMl3m5slBZnXaY4Sa05QZbf5mMZxiSxPtYSmEJxOJE7tFCkoF_tXFMXkc3tTuzF1Ohs9QA6qjN5Rms_3dPd3V_OiEkhqIQoFW0PgZWy-VuxHt_jVI9q5muXjIxU8lJAzgBnhZlIjILqnNSRnETY3dY2Fol1cwtLht-r5CzFqw9FWcYJBvPA1ib_7pxYNRq9-yMM8XB0eeStxdvB-GMqOxGXQuvrKWamdcmCwSbo4dYxXiBAzqV6uwTIoSp44w2kpSMkQdiVoI6AoVLsHNf2Da-n6OiePG7fkJi8IVUR6S-r7lRtuVn-wpBNSJVPHtv1iSAWsNEeEwPRLcT71yv3gsBF9MQWbx_zDtP0FNajlQEPJGt-SsZqstxoJjOgXKxitUmHyDDegK7x_sB0Lw_AgUaD8Y102Cr4nulwIuPO4mxa2gI_ze-IxJ8JegG3vd__YK11merHfaBo-tfNvpmu2Mr6WArIaWxp2lJHwq74RyWJJOs1-o9IVWhdLYUgIclUZGC9gwxjDtzUiw7hfAK-BW0F0k7qlAYIDlRa5A9WVDNQfl7LqNGiSGrMGE-i7q7EuW5Vtc7YGy2MUoTbpiqc5McuWulFBsM_RIKyyZ1zSe10mC1xhAbc6I095IePfwhHdawsgS34ceCqzHOb9y066JYqFu6VbpccSAQlTkLcvMWxFud2ouHbw35PpciJEIdisdS8foRDTeBGUGRbhOnhcqZ0J4
+  fingerprint: cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e
+  name: 🇩🇪DE_1|2.5MB/s
+  network: xhttp
   port: 443
+  server: 90.98.13.151
+  servername: Www.office.net
+  tls: true
   type: vless
-  uuid: 52d0b94b-dc57-4344-9376-4d7c74dde267
-  tls: true
-  tfo: false
-  flow: xtls-rprx-vision
-  skip-cert-verify: true
-  reality-opts:
-    public-key: e1beBiMjrdapDLRqDbOpKDFxJNMc6PsK4jCTNlfIOwU
-    short-id: bd4d01addd9e9d51
-  servername: www.17173.com
-  client-fingerprint: chrome
-  network: tcp
   udp: true
-- name: 🇹🇼 台湾|@ripaojiedian
-  server: 104.192.82.14
-  port: 443
+  uuid: 0a78f93f-2fd9-4e98-af61-1f5f4c08dc21
+  xhttp-opts:
+    host: myron.global.ssl.fastly.net
+    mode: packet-up
+  xudp: true
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  encryption: none
+  name: 🇪🇪EE_1|1.9MB/s
+  network: xhttp
+  port: 8443
+  server: 132.243.65.220
+  servername: ee3.relayhub.icu
+  tls: true
   type: vless
-  uuid: ce230b1c-49bf-4768-a504-bfef48cbf689
-  tls: true
-  tfo: false
-  flow: xtls-rprx-vision
-  skip-cert-verify: true
-  reality-opts:
-    public-key: k-AA9X2MUfS1okFJce-5Cxv8FR3Jg0WwCpM8rs8Ul1M
-    short-id: 664f6c2dcbea3b3d
-  servername: www.apple.com
-  client-fingerprint: chrome
-  network: tcp
   udp: true
-- name: RO_speednode_0070
-  port: 9002
-  server: 193.176.84.37
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: RO_speednode_0076
-  port: 9002
-  server: 193.176.84.26
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: RO_speednode_0098
-  port: 9002
-  server: 193.176.84.31
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: RO_speednode_0101
+  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
+  xhttp-opts:
+    mode: packet-up
+    path: /connect
+  xudp: true
+- name: 🇷🇴RO_8|1.5MB/s
   port: 9002
   server: 193.176.84.36
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: US_speednode_0214
+- name: US_speednode_0119
+  password: 'null'
+  port: 9002
+  server: 138.199.35.195
+  skip-cert-verify: true
+  sni: 138.199.35.195
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+  x-toolall-mihomo: true
+- name: US_speednode_0099
+  password: 'null'
+  port: 9002
+  server: 138.199.35.209
+  skip-cert-verify: true
+  sni: 138.199.35.209
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+  x-toolall-mihomo: true
+- name: US_speednode_0112
+  port: 9002
+  server: 138.199.35.195
+  skip-cert-verify: true
+  sni: 138.199.35.195
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: US_speednode_0092
+  password: 'null'
+  port: 9002
+  server: 138.199.35.214
+  skip-cert-verify: true
+  sni: 138.199.35.214
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+  x-toolall-mihomo: true
+- name: RO_speednode_0056
+  port: 9002
+  server: 193.176.84.19
+  skip-cert-verify: true
+  sni: www.bing.com
+  tls: true
+  type: http
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸US_41|1.8MB/s
+  port: 11371
+  server: 31.56.102.33
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- client-fingerprint: chrome
+  name: 🇺🇸US_45|2.0MB/s
+  network: ws
+  port: 443
+  server: minimize-evenness.cdn-content.com
+  servername: minimize-evenness.cdn-content.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: a97b4f58-0d47-416f-9ecd-dfdf20f31bf7
+  ws-opts:
+    headers:
+      Host: minimize-evenness.cdn-content.com
+      User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_13_6) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/69.0.3497.100 Safari/537.36
+    path: /ws
+  xudp: true
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  encryption: none
+  name: 🇺🇸US_46|1.8MB/s
+  network: ws
+  port: 443
+  server: piracy-android.video-streams.org
+  servername: piracy-android.video-streams.org
+  tls: true
+  type: vless
+  udp: true
+  uuid: 1d6659c2-65d4-4e8c-8632-59c6ed5d0e1d
+  ws-opts:
+    headers:
+      Host: piracy-android.video-streams.org
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0.1; SM-G532M Build/MMB29T; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/55.0.2883.91 Mobile Safari/537.36
+    path: /ws
+  xudp: true
+- alpn:
+  - http/1.1
+  client-fingerprint: ios
+  name: 🇺🇸US_47|2.3MB/s
+  network: ws
+  port: 443
+  server: piracy-android.video-streams.org
+  servername: piracy-android.video-streams.org
+  tls: true
+  type: vless
+  udp: true
+  uuid: f2a7b23e-6ec3-432b-8381-5219d80f606f
+  ws-opts:
+    headers:
+      Host: piracy-android.video-streams.org
+      User-Agent: Mozilla/5.0 (Linux; Android 7.0; SM-G570M Build/NRD90M) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/69.0.3497.100 Mobile Safari/537.36
+    path: /ws
+  xudp: true
+- alpn:
+  - http/1.1
+  client-fingerprint: ios
+  name: 🇺🇸US_48|1.2MB/s
+  network: ws
+  port: 443
+  server: 146.75.41.242
+  servername: piracy-android.video-streams.org
+  tls: true
+  type: vless
+  udp: true
+  uuid: f2a7b23e-6ec3-432b-8381-5219d80f606f
+  ws-opts:
+    headers:
+      Host: piracy-android.video-streams.org
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0.1; SM-G532M Build/MMB29T) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/69.0.3497.100 Mobile Safari/537.36
+    path: /ws
+  xudp: true
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: 🇺🇸US_49|1.8MB/s
+  network: ws
+  port: 443
+  server: 146.75.41.242
+  servername: adheres-scruple.quick-cdn.net
+  tls: true
+  type: vless
+  udp: true
+  uuid: 6e03b469-ef2b-4679-9ded-af8800c3898e
+  ws-opts:
+    headers:
+      Host: adheres-scruple.quick-cdn.net
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/46.0.2490.80 Safari/537.36
+    path: /ws
+  xudp: true
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: 🇺🇸US_50|2.6MB/s
+  network: ws
+  port: 443
+  server: 146.75.41.242
+  servername: adheres-scruple.quick-cdn.net
+  tls: true
+  type: vless
+  udp: true
+  uuid: 7443ec9d-4ded-409b-ac14-a20328502c13
+  ws-opts:
+    headers:
+      Host: adheres-scruple.quick-cdn.net
+      User-Agent: Mozilla/5.0 (Windows NT 6.2; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/46.0.2490.80 Safari/537.36
+    path: /ws
+  xudp: true
+- alpn:
+  - h2
+  client-fingerprint: firefox
+  encryption: mlkem768x25519plus.native.0rtt.rbhFdIHGKXpkijBkGcCosIyruqVKBYienxI5cGKvsBHAvmJAWgE_uBcqwyqN_iJKWUaS5AoEHNoAFggnZzggC4W5P4O5W8N-X8goeILFI1AfyChoTMaJRJQ2IIsBDFlxH1SgtXEXmKUm8GiYJRB5ZLGIqHS3w0ZNJFY4CPahxlBljQK0jOpbzuAM0Kx8wlRrUgqglBkvAXxL9ph-hjt9xQJnbmaGoOcFRYvA6beh_cSZCltcMZGLcKhukvBt_YWT0fkLiOPH5ocKmrxvWmU8pNAPm4Mm-zkZWRW6hwqapsuNH8wrOikNsaG8zPiu8aOmSJV0iRSiCIFW8FalXDOd6XO0U4sg6qHCZOdauBGPYbsXftKeznEGkZnE0Wg37EgEd3tX_qCzbxuieMpiq0fHoTBUD_Oyf6uMHxEYJQMPr8rNhQcKG4mMjIWMfVZnBSmIbtg-E7WDFgZ4sGKsvmpN9PW1Ema8nyOhy3d1mUUknYwAiWuXndmuOAerMMl3zPEsjxZm3oNWCraJMHCpCVcbgJqzt9gSo4RhN_I7rdRbTotvGkoXmaVrEtsfO1l52qDGA1RqFUZa3zK6UqNyLpJE7rpBrHwyKXSzYkweEeSe1raeSnshtgsfsJbBByJEaUmQlHg7xgap23wtFKImdcSiakA6N6cO76qntoV74huuMLvJx6oVE4ZipDqPb7qFSIqcSAGtm4B637h9MUrMkFq9nsRl7bDPM8HB18e-pcmHvVY5qsmnqVcGa_GO6FsJGfmjKnd7pFwJquMGS4PAlfuxI8ly58uQaVl2SYkEs9UhvnbLt9HHyarKIMUtnDurvsGAHzVZPBEmDiezHPCLKhcKYbHBaUXIMVNieMeY39o7bCBgElEYSuRvhUPFpRqnVwZ7lmNGifqIavl3vEsUwvycb5KBTLuJYKZ6YaSUPXqUWTNe4oyUHvJtbfsErFa257HHx5jNxUczR4KEiygXw9LPiqWiRQKjDTucjwfCsTWqEAk9YXiYwFqBp4MLfHFtX4m7LhE64MUbQrIIPJwhsoVur_PAklG-gflYRXURAEIjtNtSB2KZvdc0VKdvT7WCrLjF3vkQMlVsK0xs6-ZkLJrKgLhR4GioqyGRkVt541NJnri8BCgQrplKuoUuGrwgZmpCBhJyOXsQdfa1OAee8EejjCmFpCRi25uziPqAWmNOWrEkulXKXra1-kqFEOS_D3aLHCsVEwytRvvKRKKwpHmrM6wNqvlg4hAeNOhs4hSb25zOnPeTt-tfTjYn9sYY1fJcAClGiJuqOFW24QNsovlrZCGB4awmiXFZwjGJNiduOGDHPMME1lmaLfuYJNc5QRMmIzQDFHBQ80MdACGA9gIIb-pqi0lqHde7VfskM7SYDkMywyiq_jyLSCgOXwJkj5JsvyJ86MlT3HEf53KgO5uGadqlPOgOxKdZtBfDQLB_CzmHz6t63lodgCh4p7GEeaK10KVHp2hdsTutShmksXQ9SMDBuPbGV1N1eyZVhOeNH0cPnOQqW3JjZGoXYMdXrwg7VTRuzNUB9YTQi5TVScZr8tMyK1sn8Kt2_WXdKZbl-gA
+  name: 🇸🇪SE_1|1.4MB/s
+  network: xhttp
+  port: 443
+  server: 198.202.24.70
+  servername: api.sk33t.lol
+  tls: true
+  type: vless
+  udp: true
+  uuid: 8e45bf00-1479-42fc-93b4-2afea7940557
+  xhttp-opts:
+    host: api.sk33t.lol
+    mode: packet-up
+    no-grpc-header: true
+    path: /assets/app.38a2f1.js
+    seq-placement: path
+    session-length: 24-32
+    session-placement: path
+    session-table: hex
+    uplink-http-method: GET
+    x-padding-bytes: 36-96
+    x-padding-header: X-Correlation-Id
+    x-padding-method: tokenish
+    x-padding-obfs-mode: true
+    x-padding-placement: header
+  xudp: true
+- name: 🇷🇴RO_16|3.0MB/s
+  port: 9002
+  server: 193.176.84.30
+  skip-cert-verify: true
+  sni: www.bing.com
+  tls: true
+  type: http
+- name: 🇷🇴RO_17|3.0MB/s
+  port: 9002
+  server: 193.176.84.25
+  skip-cert-verify: true
+  sni: www.bing.com
+  tls: true
+  type: http
+- name: 🇷🇸RS_1|2.4MB/s
+  port: 443
+  server: 146.70.221.34
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: RO_speednode_0044
+  port: 9002
+  server: 193.176.84.37
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: RO_speednode_0050
+  port: 9002
+  server: 193.176.84.31
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: US_speednode_0098
   password: None
   port: 9002
   server: 138.199.35.201
@@ -7370,7 +7581,7 @@ proxies:
   type: http
   udp: true
   username: 'null'
-- name: US_speednode_0281
+- name: US_speednode_0142
   password: None
   port: 9002
   server: 138.199.35.216
@@ -7379,7 +7590,7 @@ proxies:
   type: http
   udp: true
   username: 'null'
-- name: US_speednode_0254
+- name: US_speednode_0143
   password: 'null'
   port: 9002
   server: 138.199.35.198
@@ -7388,7 +7599,7 @@ proxies:
   type: http
   udp: true
   username: 'null'
-- name: US_speednode_0263
+- name: US_speednode_0147
   password: None
   port: 9002
   server: 138.199.35.198
@@ -7396,7 +7607,7 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: US_speednode_0279
+- name: US_speednode_0148
   password: e4b72b531a2d10900519
   port: 443
   server: 162.243.146.243
@@ -8224,14 +8435,13 @@ proxy-groups:
   - '[Pawdroid#003] 美国+V2CROSS.COM'
   - '[Pawdroid#004] 法国+国际航空电讯集团公司(SITA)'
   - '[Pawdroid#005] 法国+AMEN网络'
+  - 🇺🇸US_5|3.4MB/s
+  - 🇵🇹PT_1|1.7MB/s
   - '🇪🇸 西班牙 | ESP #1'
   - '🇫🇷 法国 | FRA #1'
   - '🇫🇷 法国 | FRA #2'
   - '🇺🇸 美国 | USA #7'
   - '🇺🇸 美国 | USA #10'
-  - 🇺🇸 美国|@ripaojiedian
-  - 🇺🇸 美国2|@ripaojiedian
-  - 🇺🇸 美国3|@ripaojiedian
   - 🇯🇵 日本4|@ripaojiedian
   - 🇯🇵 日本|@ripaojiedian
   - 🇯🇵 日本1|@ripaojiedian
@@ -8240,19 +8450,35 @@ proxy-groups:
   - 🇯🇵 日本5|@ripaojiedian
   - 🇺🇸 美国1|@ripaojiedian
   - 🇰🇷 韩国2|@ripaojiedian
-  - 🇭🇰 香港|@ripaojiedian
-  - 🇯🇵 日本6|@ripaojiedian
-  - 🇰🇷 韩国|@ripaojiedian
-  - 🇹🇼 台湾|@ripaojiedian
-  - RO_speednode_0070
-  - RO_speednode_0076
-  - RO_speednode_0098
-  - RO_speednode_0101
-  - US_speednode_0214
-  - US_speednode_0281
-  - US_speednode_0254
-  - US_speednode_0263
-  - US_speednode_0279
+  - 🇩🇪 德国|@ripaojiedian
+  - 🇨🇦 加拿大|@ripaojiedian
+  - 🇲🇾 马来西亚|@ripaojiedian
+  - 🇩🇪DE_1|2.5MB/s
+  - 🇪🇪EE_1|1.9MB/s
+  - 🇷🇴RO_8|1.5MB/s
+  - US_speednode_0119
+  - US_speednode_0099
+  - US_speednode_0112
+  - US_speednode_0092
+  - RO_speednode_0056
+  - 🇺🇸US_41|1.8MB/s
+  - 🇺🇸US_45|2.0MB/s
+  - 🇺🇸US_46|1.8MB/s
+  - 🇺🇸US_47|2.3MB/s
+  - 🇺🇸US_48|1.2MB/s
+  - 🇺🇸US_49|1.8MB/s
+  - 🇺🇸US_50|2.6MB/s
+  - 🇸🇪SE_1|1.4MB/s
+  - 🇷🇴RO_16|3.0MB/s
+  - 🇷🇴RO_17|3.0MB/s
+  - 🇷🇸RS_1|2.4MB/s
+  - RO_speednode_0044
+  - RO_speednode_0050
+  - US_speednode_0098
+  - US_speednode_0142
+  - US_speednode_0143
+  - US_speednode_0147
+  - US_speednode_0148
 - name: 🌐 Global
   type: select
   proxies:
@@ -9065,14 +9291,13 @@ proxy-groups:
   - '[Pawdroid#003] 美国+V2CROSS.COM'
   - '[Pawdroid#004] 法国+国际航空电讯集团公司(SITA)'
   - '[Pawdroid#005] 法国+AMEN网络'
+  - 🇺🇸US_5|3.4MB/s
+  - 🇵🇹PT_1|1.7MB/s
   - '🇪🇸 西班牙 | ESP #1'
   - '🇫🇷 法国 | FRA #1'
   - '🇫🇷 法国 | FRA #2'
   - '🇺🇸 美国 | USA #7'
   - '🇺🇸 美国 | USA #10'
-  - 🇺🇸 美国|@ripaojiedian
-  - 🇺🇸 美国2|@ripaojiedian
-  - 🇺🇸 美国3|@ripaojiedian
   - 🇯🇵 日本4|@ripaojiedian
   - 🇯🇵 日本|@ripaojiedian
   - 🇯🇵 日本1|@ripaojiedian
@@ -9081,19 +9306,35 @@ proxy-groups:
   - 🇯🇵 日本5|@ripaojiedian
   - 🇺🇸 美国1|@ripaojiedian
   - 🇰🇷 韩国2|@ripaojiedian
-  - 🇭🇰 香港|@ripaojiedian
-  - 🇯🇵 日本6|@ripaojiedian
-  - 🇰🇷 韩国|@ripaojiedian
-  - 🇹🇼 台湾|@ripaojiedian
-  - RO_speednode_0070
-  - RO_speednode_0076
-  - RO_speednode_0098
-  - RO_speednode_0101
-  - US_speednode_0214
-  - US_speednode_0281
-  - US_speednode_0254
-  - US_speednode_0263
-  - US_speednode_0279
+  - 🇩🇪 德国|@ripaojiedian
+  - 🇨🇦 加拿大|@ripaojiedian
+  - 🇲🇾 马来西亚|@ripaojiedian
+  - 🇩🇪DE_1|2.5MB/s
+  - 🇪🇪EE_1|1.9MB/s
+  - 🇷🇴RO_8|1.5MB/s
+  - US_speednode_0119
+  - US_speednode_0099
+  - US_speednode_0112
+  - US_speednode_0092
+  - RO_speednode_0056
+  - 🇺🇸US_41|1.8MB/s
+  - 🇺🇸US_45|2.0MB/s
+  - 🇺🇸US_46|1.8MB/s
+  - 🇺🇸US_47|2.3MB/s
+  - 🇺🇸US_48|1.2MB/s
+  - 🇺🇸US_49|1.8MB/s
+  - 🇺🇸US_50|2.6MB/s
+  - 🇸🇪SE_1|1.4MB/s
+  - 🇷🇴RO_16|3.0MB/s
+  - 🇷🇴RO_17|3.0MB/s
+  - 🇷🇸RS_1|2.4MB/s
+  - RO_speednode_0044
+  - RO_speednode_0050
+  - US_speednode_0098
+  - US_speednode_0142
+  - US_speednode_0143
+  - US_speednode_0147
+  - US_speednode_0148
 - name: 🇭🇰 港台地区
   type: select
   proxies:
@@ -9317,8 +9558,6 @@ proxy-groups:
   - '[zhuhaiuk#021] HK - zhuhai.uk 02'
   - '[ermaozi#001] @monix_shop8 🇰🇿'
   - '[Eternity#152] 🇨🇳TW-136.176.200.18-5739 | 85.994MB'
-  - 🇭🇰 香港|@ripaojiedian
-  - 🇹🇼 台湾|@ripaojiedian
 - name: 🇸🇬 日韩新地区
   type: select
   proxies:
@@ -9349,8 +9588,6 @@ proxy-groups:
   - 🇯🇵 日本3|@ripaojiedian
   - 🇯🇵 日本5|@ripaojiedian
   - 🇰🇷 韩国2|@ripaojiedian
-  - 🇯🇵 日本6|@ripaojiedian
-  - 🇰🇷 韩国|@ripaojiedian
 - name: 🇺🇸 美洲地区
   type: select
   proxies:
@@ -9469,17 +9706,27 @@ proxy-groups:
   - '[Pawdroid#001] 美国+V2CROSS.COM'
   - '[Pawdroid#002] 美国+V2CROSS.COM'
   - '[Pawdroid#003] 美国+V2CROSS.COM'
+  - 🇺🇸US_5|3.4MB/s
   - '🇺🇸 美国 | USA #7'
   - '🇺🇸 美国 | USA #10'
-  - 🇺🇸 美国|@ripaojiedian
-  - 🇺🇸 美国2|@ripaojiedian
-  - 🇺🇸 美国3|@ripaojiedian
   - 🇺🇸 美国1|@ripaojiedian
-  - US_speednode_0214
-  - US_speednode_0281
-  - US_speednode_0254
-  - US_speednode_0263
-  - US_speednode_0279
+  - 🇨🇦 加拿大|@ripaojiedian
+  - US_speednode_0119
+  - US_speednode_0099
+  - US_speednode_0112
+  - US_speednode_0092
+  - 🇺🇸US_41|1.8MB/s
+  - 🇺🇸US_45|2.0MB/s
+  - 🇺🇸US_46|1.8MB/s
+  - 🇺🇸US_47|2.3MB/s
+  - 🇺🇸US_48|1.2MB/s
+  - 🇺🇸US_49|1.8MB/s
+  - 🇺🇸US_50|2.6MB/s
+  - US_speednode_0098
+  - US_speednode_0142
+  - US_speednode_0143
+  - US_speednode_0147
+  - US_speednode_0148
 - name: 🌍 欧美及其他
   type: select
   proxies:
@@ -9937,13 +10184,22 @@ proxy-groups:
   - '[Eternity#156] AE-151.247.88.45-0283 | 84.273MB'
   - '[Pawdroid#004] 法国+国际航空电讯集团公司(SITA)'
   - '[Pawdroid#005] 法国+AMEN网络'
+  - 🇵🇹PT_1|1.7MB/s
   - '🇪🇸 西班牙 | ESP #1'
   - '🇫🇷 法国 | FRA #1'
   - '🇫🇷 法国 | FRA #2'
-  - RO_speednode_0070
-  - RO_speednode_0076
-  - RO_speednode_0098
-  - RO_speednode_0101
+  - 🇩🇪 德国|@ripaojiedian
+  - 🇲🇾 马来西亚|@ripaojiedian
+  - 🇩🇪DE_1|2.5MB/s
+  - 🇪🇪EE_1|1.9MB/s
+  - 🇷🇴RO_8|1.5MB/s
+  - RO_speednode_0056
+  - 🇸🇪SE_1|1.4MB/s
+  - 🇷🇴RO_16|3.0MB/s
+  - 🇷🇴RO_17|3.0MB/s
+  - 🇷🇸RS_1|2.4MB/s
+  - RO_speednode_0044
+  - RO_speednode_0050
 rules:
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
 - IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
