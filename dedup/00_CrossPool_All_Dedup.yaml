@@ -356,9 +356,17 @@ proxies:
   port: 443
   udp: true
   tls: true
-  sni: fan.571589.xyz
   skip-cert-verify: true
+  username: 'null'
+  password: 'null'
 - name: JP-HTTP-02
+  type: http
+  server: 37.120.210.146
+  port: 443
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: JP-HTTP-03
   type: http
   server: fan.571589.xyz
   port: 443
@@ -367,232 +375,54 @@ proxies:
   sni: fan.571589.xyz
   skip-cert-verify: true
   username: bnVsbDpudWxs
-- name: JP-HTTP-03
-  type: http
-  server: fan.571589.xyz
-  port: 443
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  username: 'null'
-  password: 'null'
 - name: JP-HTTP-04
-  type: http
-  server: jpgmo102-cdn-route.couldflare-cdn.com
-  port: 443
-  udp: true
-  tls: true
-  sni: jpgmo102-cdn-route.couldflare-cdn.com
-  skip-cert-verify: true
-  username: mrwdfNTD8M79LCukCieldrqZWqs=
-  password: exaxgqkKkd0TAMrCxeonWg==
-- name: JP-HTTP-05
-  type: http
-  server: 37.120.210.146
-  port: 443
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: JP-HTTP-06
   type: http
   server: 37.120.210.66
   port: 443
   udp: true
   tls: true
   skip-cert-verify: true
-- name: NL-HTTP-01
+- name: JP-HTTP-05
   type: http
-  server: 185.246.153.42
+  server: fan.571589.xyz
   port: 443
   udp: true
   tls: true
-  sni: 482c8436a1f7c908b48a1757abb5dd79-3791fb4df2db250b.apache-iv.com
+  sni: fan.571589.xyz
   skip-cert-verify: true
 - name: DE-HTTP-01
+  type: http
+  server: 149.36.50.1
+  port: 443
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  password: None
+- name: DE-HTTP-02
   type: http
   server: 158.173.154.5
   port: 9002
   udp: true
   tls: true
   skip-cert-verify: true
-- name: NL-HTTP-02
-  type: http
-  server: 103.97.88.154
-  port: 443
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  username: 'null'
-  password: 'null'
-- name: NL-HTTP-03
-  type: http
-  server: 185.246.153.28
-  port: 443
-  udp: true
-  tls: true
-  sni: 4a8c2906c96058315dffbc2b0e7ff19b-0c66a58858a795df.apache-iv.com
-  skip-cert-verify: true
-- name: DE-HTTP-02
-  type: http
-  server: 87.249.132.97
-  port: 443
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: NL-HTTP-04
-  type: http
-  server: 84.17.47.123
-  port: 9002
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  password: None
-- name: NL-HTTP-05
-  type: http
-  server: 84.17.47.125
-  port: 9002
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: US-HTTP-01
-  type: http
-  server: 138.199.35.196
-  port: 9002
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  password: None
-- name: RS-HTTP-01
-  type: http
-  server: 146.70.221.18
-  port: 443
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: NL-HTTP-06
-  type: http
-  server: 84.17.47.146
-  port: 9002
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: NL-HTTP-07
-  type: http
-  server: 84.17.47.150
-  port: 9002
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: US-HTTP-02
-  type: http
-  server: 138.199.35.196
-  port: 9002
-  udp: true
-  tls: true
-  skip-cert-verify: true
 - name: AT-HTTP-01
   type: http
-  server: 146.70.244.18
+  server: 146.70.244.2
   port: 443
   udp: true
   tls: true
   skip-cert-verify: true
-- name: US-HTTP-03
-  type: http
-  server: 138.199.35.210
-  port: 9002
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  username: 'null'
-  password: 'null'
-- name: US-HTTP-04
-  type: http
-  server: 138.199.35.220
-  port: 9002
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  password: None
-- name: US-HTTP-05
-  type: http
-  server: 138.199.35.214
-  port: 9002
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: NL-HTTP-09
-  type: http
-  server: 84.17.47.148
-  port: 9002
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  password: None
-- name: US-HTTP-06
-  type: http
-  server: 138.199.35.216
-  port: 9002
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  username: 'null'
-  password: 'null'
 - name: DE-HTTP-03
   type: http
-  server: 213.109.163.119
+  server: 149.36.50.129
   port: 443
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: NL-HTTP-11
-  type: http
-  server: 149.36.51.129
-  port: 443
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: US-HTTP-07
-  type: http
-  server: 138.199.35.216
-  port: 9002
   udp: true
   tls: true
   skip-cert-verify: true
 - name: DE-HTTP-04
   type: http
-  server: 87.249.132.97
-  port: 9443
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: PL-HTTP-01
-  type: http
-  server: 37.120.156.34
+  server: 149.36.50.157
   port: 443
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: US-HTTP-08
-  type: http
-  server: 138.199.35.216
-  port: 9002
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  username: 'null'
-  password: None
-- name: US-HTTP-09
-  type: http
-  server: 138.199.35.203
-  port: 9002
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: US-HTTP-10
-  type: http
-  server: 138.199.35.220
-  port: 9002
   udp: true
   tls: true
   skip-cert-verify: true
@@ -603,14 +433,185 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-- name: US-HTTP-11
+- name: DE-HTTP-06
   type: http
-  server: 138.199.35.195
+  server: 149.36.50.129
+  port: 443
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  password: None
+- name: NL-HTTP-01
+  type: http
+  server: 149.36.51.129
+  port: 443
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  password: None
+- name: NL-HTTP-02
+  type: http
+  server: 84.17.47.149
+  port: 9002
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: PL-HTTP-01
+  type: http
+  server: 37.120.156.18
+  port: 443
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: NL-HTTP-03
+  type: http
+  server: 84.17.47.150
+  port: 9002
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: FR-HTTP-01
+  type: http
+  server: 103.82.101.44
+  port: 443
+  udp: true
+  tls: true
+  sni: f3a61d8406d537345747f99f8a281007-3f754ed5da1bba09.apache-iv.com
+  skip-cert-verify: true
+- name: NL-HTTP-04
+  type: http
+  server: 185.140.209.235
+  port: 443
+  udp: true
+  tls: true
+  sni: 482c8436a1f7c908b48a1757abb5dd79-ce85c45206570905.apache-iv.com
+  skip-cert-verify: true
+- name: US-HTTP-01
+  type: http
+  server: 138.199.35.200
+  port: 9002
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  username: 'null'
+  password: 'null'
+- name: US-HTTP-02
+  type: http
+  server: 138.199.35.200
+  port: 9002
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: US-HTTP-03
+  type: http
+  server: 138.199.35.216
+  port: 9002
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  username: 'null'
+  password: None
+- name: US-HTTP-04
+  type: http
+  server: 138.199.35.216
+  port: 9002
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  username: 'null'
+  password: 'null'
+- name: US-HTTP-06
+  type: http
+  server: 138.199.35.197
+  port: 9002
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: US-HTTP-07
+  type: http
+  server: 138.199.35.214
+  port: 9002
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: US-HTTP-08
+  type: http
+  server: 138.199.35.196
+  port: 9002
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: US-HTTP-09
+  type: http
+  server: 138.199.35.208
   port: 9002
   udp: true
   tls: true
   skip-cert-verify: true
   password: None
+- name: US-HTTP-10
+  type: http
+  server: 138.199.35.196
+  port: 9002
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  password: None
+- name: NL-HTTP-05
+  type: http
+  server: 84.17.47.148
+  port: 9002
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  password: None
+- name: NL-HTTP-06
+  type: http
+  server: 103.97.88.154
+  port: 443
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  username: 'null'
+  password: 'null'
+- name: US-HTTP-13
+  type: http
+  server: 138.199.35.196
+  port: 9002
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  username: 'null'
+  password: 'null'
+- name: NL-HTTP-07
+  type: http
+  server: 84.17.47.146
+  port: 9002
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: US-HTTP-16
+  type: http
+  server: 138.199.35.208
+  port: 9002
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: NL-HTTP-08
+  type: http
+  server: 84.17.47.125
+  port: 9002
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: FR-HTTP-02
+  type: http
+  server: 103.82.101.43
+  port: 443
+  udp: true
+  tls: true
+  sni: 76d1d3ecadca44efa2339867d7dfc9a1-8e928736d0f8dbdc.apache-iv.com
+  skip-cert-verify: true
 - name: 🇦🇪[www.v2nodes.com] vless-AE-1...
   network: ws
   port: 22573
@@ -661,6 +662,12 @@ proxies:
     headers:
       Host: s2.subs.ccwu.cc
     path: /?ed=2048fp=chrome
+- name: 🏳[www.v2nodes.com] vless-
+  port: 52014
+  server: 178.83.209.106
+  tls: false
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - client-fingerprint: unsafe
   name: '🇩🇪 德国 | DEU #1'
   network: ws
@@ -678,7 +685,7 @@ proxies:
 - alpn:
   - h3
   client-fingerprint: chrome
-  name: 🏳[www.v2nodes.com] vless-
+  name: '🏳[www.v2nodes.com] vless- #2'
   network: ws
   port: 443
   server: 104.21.46.87
@@ -691,7 +698,7 @@ proxies:
       Host: lunex.zonexbest.xyz
     path: /Lunex
 - client-fingerprint: chrome
-  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #1'
+  name: 🇩🇪[www.v2nodes.com] vless-DE-1...
   network: ws
   port: 443
   server: 45.135.235.1
@@ -704,7 +711,7 @@ proxies:
       Host: permskiykray.click
     path: /
 - client-fingerprint: chrome
-  name: '🏳[www.v2nodes.com] vless- #1'
+  name: '🏳[www.v2nodes.com] vless- #3'
   port: 9443
   server: s.vnexjet.ir
   servername: s.vnexjet.ir
@@ -723,21 +730,13 @@ proxies:
     headers:
       Host: ov-france1.09vpn.com
     path: /vless/
-- client-fingerprint: chrome
-  name: '🇬🇧 英国 | GBR #4'
-  network: ws
-  port: 7443
-  server: 201.24.113.15
-  servername: rockdash113.argonaft2.online
-  tls: true
+- name: '🏳[www.v2nodes.com] vless- #4'
+  port: 23576
+  server: 62.210.91.2
+  tls: false
   type: vless
-  udp: true
-  uuid: 69d4ab17-6127-4dd2-a5da-b583f29c1993
-  ws-opts:
-    headers:
-      Host: rockdash113.argonaft2.online
-    path: /api
-- name: '🇬🇧[www.v2nodes.com] vless-GB-1... #2'
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+- name: '🇬🇧[www.v2nodes.com] vless-GB-1... #1'
   port: 4443
   server: 57.129.131.200
   tls: false
@@ -746,7 +745,7 @@ proxies:
 - alpn:
   - http/1.1
   client-fingerprint: chrome
-  name: 🇭🇰HK_1|1.1MB/s
+  name: '🇭🇰[www.v2nodes.com] vless-HK-1... #1'
   network: ws
   port: 443
   server: tool.toolfable.com
@@ -785,7 +784,7 @@ proxies:
   uuid: c41d4411-a8d7-4ac4-83ed-4f0398f171ed
   ws-opts:
     path: /vless-ws
-- name: '🇳🇱[www.v2nodes.com] vless-NL-1... #1'
+- name: '🇳🇱[www.v2nodes.com] vless-NL-1... #2'
   port: 80
   server: sc-thenetherlands1.09vpn.com
   tls: false
@@ -826,12 +825,6 @@ proxies:
       Host: 138.2.102.168
     path: /
 - name: '🇸🇬[www.v2nodes.com] vless-SG-1... #3'
-  port: 443
-  server: 163.128.99.186
-  tls: false
-  type: vless
-  uuid: 08e8f802-15b1-4874-8ed5-724a869a359e
-- name: '🇸🇬[www.v2nodes.com] vless-SG-1... #4'
   network: ws
   port: 443
   server: 104.19.0.1
@@ -843,12 +836,18 @@ proxies:
     headers:
       Host: orc.a56.me
     path: /cdnws
-- name: '🇸🇬[www.v2nodes.com] vless-SG-1... #6'
+- name: 🇸🇬[www.v2nodes.com] vless-SG-7...
+  network: ws
   port: 443
-  server: 5.34.177.164
-  tls: false
+  server: www.getlucky.com
+  servername: vp60.cc.cd
+  tls: true
   type: vless
-  uuid: ca678d26-5435-4d13-b378-06c4c3b070ff
+  uuid: 7b102311-43fd-4e8f-877e-8090623c101d
+  ws-opts:
+    headers:
+      Host: vp60.cc.cd
+    path: /Telegram🇨🇳+@WangCai2fp=chrome
 - name: 🇹🇭[www.v2nodes.com] vless-TH-1...
   network: ws
   port: 80
@@ -874,7 +873,7 @@ proxies:
   server: 130.49.189.158
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: 🏳[www.v2nodes.com] ss-
+  name: 🇦🇹[www.v2nodes.com] ss-AT-1614...
   password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
   port: 8388
   server: 152.53.1.57
@@ -886,7 +885,7 @@ proxies:
   server: 158.173.18.9
   type: ss
 - cipher: aes-256-gcm
-  name: '🏳[www.v2nodes.com] ss- #1'
+  name: 🏳[www.v2nodes.com] ss-
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 158.173.18.209
@@ -916,19 +915,19 @@ proxies:
   server: 178.93.212.36
   type: ss
 - cipher: aes-256-gcm
-  name: '🇨🇦[www.v2nodes.com] ss-CA-1625... #1'
+  name: '🏳[www.v2nodes.com] ss- #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 178.93.212.27
   type: ss
 - cipher: aes-256-gcm
-  name: '🇨🇦[www.v2nodes.com] ss-CA-1625... #2'
+  name: '🇨🇦[www.v2nodes.com] ss-CA-1625... #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 178.93.212.198
   type: ss
 - cipher: aes-256-gcm
-  name: '🇨🇦[www.v2nodes.com] ss-CA-1625... #3'
+  name: '🇨🇦[www.v2nodes.com] ss-CA-1625... #2'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 178.93.212.117
@@ -941,250 +940,171 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: '[freeSub#035] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_b04d8b50'
-  password: 'null'
-  port: 9002
-  server: 138.199.35.196
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: CA - zhuhai.uk
-  type: socks5
-  server: 159.203.61.169
-  port: 1080
-- name: JP - zhuhai.uk
-  type: vmess
-  server: 129.225.236.29
-  port: 26965
-  uuid: 8a2fb1ed-0a9f-4de4-b16e-41c6014db025
-  alterId: 0
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: /8a2fb1ed-0a9f-4de4-b16e-41c6014db025-vm
-    headers:
-      Host: www.bing.com
-- name: JP - zhuhai.uk 02
-  type: vless
-  server: 13.158.86.30
-  port: 443
-  uuid: be51d424-d82f-4438-84c5-2b43cff142ae
-  tls: true
-  servername: dick-v2.pages.dev
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /?ed=2560
-    headers:
-      Host: dick-v2.pages.dev
-- name: NL - zhuhai.uk
-  type: http
-  server: 5.2.73.112
-  port: 443
-  username: 'null'
-  password: 'null'
-  tls: true
-  sni: 5.2.73.112
-  skip-cert-verify: true
-- name: JP - zhuhai.uk 03
-  type: http
-  server: 64.176.51.83
-  port: 8443
-  tls: true
-  sni: 64.176.51.83
-  skip-cert-verify: true
-- name: DE - zhuhai.uk
-  type: http
-  server: 176.94.74.21
-  port: 443
-  tls: true
-  sni: 176.94.74.21
-  skip-cert-verify: true
-- name: NL - zhuhai.uk 02
-  type: http
-  server: 5.255.118.82
-  port: 443
-  tls: true
-  skip-cert-verify: true
-- name: JP - zhuhai.uk 04
-  type: http
-  server: fan.571589.xyz
-  port: 443
-  tls: true
-  skip-cert-verify: true
-- name: FR - zhuhai.uk
-  type: http
-  server: 87.98.174.157
-  port: 6103
-  username: 'null'
-  password: 'null'
-  tls: true
-  sni: 87.98.174.157
-  skip-cert-verify: true
-- name: ES - zhuhai.uk
-  type: http
-  server: 80.24.34.107
-  port: 8090
-  tls: true
-  skip-cert-verify: true
-- name: NL - zhuhai.uk 04
-  type: http
-  server: 84.17.47.124
-  port: 9002
-  username: 'null'
-  password: 'null'
-  tls: true
-  skip-cert-verify: true
-- name: JP - zhuhai.uk 05
-  type: http
-  server: jpgmo101-cdn-route.couldflare-cdn.com
-  port: 443
-  username: mrwdfNTD8M79LCukCieldrqZWqs=
-  password: exaxgqkKkd0TAMrCxeonWg==
-  tls: true
-  skip-cert-verify: true
-- name: NL - zhuhai.uk 05
-  type: http
-  server: 5.255.118.82
-  port: 443
-  username: 'null'
-  password: 'null'
-  tls: true
-  sni: 5.255.118.82
-  skip-cert-verify: true
-- name: AL - zhuhai.uk
-  type: http
-  server: 91.92.250.33
-  port: 443
-  username: 'null'
-  password: 'null'
-  tls: true
-  sni: 91.92.250.33
-  skip-cert-verify: true
-- name: IN - zhuhai.uk
-  type: http
-  server: 110.173.188.221
-  port: 443
-  tls: true
-  sni: 110.173.188.221
-  skip-cert-verify: true
-- name: NL - zhuhai.uk 07
-  type: http
-  server: 89.150.35.94
-  port: 443
-  username: 'null'
-  password: 'null'
-  tls: true
-  skip-cert-verify: true
 - name: US - zhuhai.uk
+  type: socks5
+  server: 202.4.119.226
+  port: 9090
+- name: TH - zhuhai.uk
+  type: socks5
+  server: 87.83.236.186
+  port: 62000
+  username: ks8783236c597
+  password: -D3s0GRfhYcd9Z4vaBy04ina
+- name: TH - zhuhai.uk 02
+  type: socks5
+  server: 103.14.164.202
+  port: 42000
+  username: route164JIa2CBPxfy
+  password: VAwyJQX0iKMJiyCw5UVK9wGH
+- name: US - zhuhai.uk 02
   type: http
-  server: 138.199.35.209
+  server: 138.199.35.211
+  port: 9002
+  username: 'null'
+  password: None
+  tls: true
+  skip-cert-verify: true
+- name: US - zhuhai.uk 03
+  type: http
+  server: 138.199.35.195
   port: 9002
   username: 'null'
   password: 'null'
   tls: true
-  sni: 138.199.35.209
   skip-cert-verify: true
-- name: US - zhuhai.uk 02
+- name: HK - zhuhai.uk
+  type: socks5
+  server: 47.242.19.215
+  port: 8899
+  username: admin
+  password: admin
+- name: US - zhuhai.uk 04
   type: http
   server: 138.199.35.207
   port: 9002
   username: 'null'
   password: 'null'
   tls: true
-  sni: 138.199.35.207
   skip-cert-verify: true
-- name: NL - zhuhai.uk 08
+- name: SG - zhuhai.uk
   type: http
-  server: 84.17.47.149
+  server: 66.42.49.247
+  port: 8443
+  tls: true
+  skip-cert-verify: true
+- name: US - zhuhai.uk 06
+  type: vless
+  server: 69.5.52.206
+  port: 2053
+  uuid: 980214a9-5ba0-4d61-841c-121cd46fab66
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.microsoft.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: DAFtorn8bHNlC-bhoh_9lht6zx5jPRxDuJVXNFpQjGY
+    short-id: 758126c639af0a43
+- name: US - zhuhai.uk 07
+  type: http
+  server: 138.199.35.217
   port: 9002
-  username: 'null'
-  password: 'null'
   tls: true
   skip-cert-verify: true
-- name: NL - zhuhai.uk 09
+- name: DE - zhuhai.uk 02
   type: http
-  server: 51.159.225.196
-  port: 23856
-  username: 'null'
-  password: None
+  server: 158.173.154.2
+  port: 9002
+  tls: true
+  sni: 158.173.154.2
+  skip-cert-verify: true
+- name: DE - zhuhai.uk 03
+  type: http
+  server: 158.173.154.3
+  port: 9002
+  tls: true
+  sni: 158.173.154.3
+  skip-cert-verify: true
+- name: DE - zhuhai.uk 04
+  type: http
+  server: 176.94.74.21
+  port: 443
+  tls: true
+  sni: 176.94.74.21
+  skip-cert-verify: true
+- name: SG - zhuhai.uk 02
+  type: http
+  server: 154.26.138.78
+  port: 443
   tls: true
   skip-cert-verify: true
-- name: HK - zhuhai.uk
-  type: socks5
-  server: 47.243.225.10
-  port: 8888
-  username: '123'
-  password: '123'
 - name: HK - zhuhai.uk 02
   type: socks5
   server: 8.217.208.190
   port: 3060
   username: '123'
   password: '123'
-- name: KR - zhuhai.uk
-  type: hysteria2
-  server: 151.245.106.49
-  port: 8444
-  password: capadm82c81367:a6RtzN3JClM6BaqzRTqO7etq
-  sni: vpn.local
+- name: SG - zhuhai.uk 03
+  type: http
+  server: 185.250.38.135
+  port: 443
+  tls: true
   skip-cert-verify: true
-  obfs: salamander
-  obfs-password: Hpp7fuZbpiaWTVGR
-- name: KR - zhuhai.uk 02
-  type: ss
-  server: a.6.n.3.d.u.2.9.6.kr01-ae5.entry.v51124-3a.qpon
-  port: 20041
-  cipher: aes-256-gcm
-  password: 85eb68cb-a974-32c3-bf3d-14e43b45f41c
-- name: SG - zhuhai.uk
-  type: vless
-  server: 34.143.198.16
-  port: 443
-  uuid: ca71450e-52a9-456c-8d94-235626c34ca7
-  flow: xtls-rprx-vision
+- name: US - zhuhai.uk 08
+  type: http
+  server: 162.191.87.112
+  port: 8443
   tls: true
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: U7KeMsL4TR8AgllcH1Y21f0zIdOtiE6tk3nca9KEs1Y
-    short-id: 6ba85179e30d4fc2
-- name: SG - zhuhai.uk 02
+  sni: 162.191.87.112
+  skip-cert-verify: true
+- name: ID - zhuhai.uk
   type: socks5
-  server: 66.80.2.252
+  server: 202.155.99.180
   port: 62000
-  username: usereb7d
-  password: c0a34a
-- name: US - zhuhai.uk 05
-  type: vless
-  server: 151.101.1.242
+  username: gebHTLF6
+  password: APJ7RmY9
+- name: TH - zhuhai.uk 03
+  type: socks5
+  server: 82.47.152.113
+  port: 42000
+  username: userLjVB
+  password: Ks4Iab43
+- name: VN - zhuhai.uk
+  type: http
+  server: 14.225.71.128
   port: 443
-  uuid: 9b733a43-cf91-4ba0-bd76-6ca8b42e827a
-  udp: true
-  network: ws
   tls: true
-  servername: piracy-android.video-streams.org
-  client-fingerprint: firefox
-  ws-opts:
-    path: /ws
-    headers:
-      Host: piracy-android.video-streams.org
-- name: US - zhuhai.uk 04
-  type: vless
-  server: minimize-evenness.cdn-content.com
+  sni: 14.225.71.128
+  skip-cert-verify: true
+- name: PL - zhuhai.uk
+  type: http
+  server: 37.120.156.34
   port: 443
-  uuid: 72a258a9-281d-41ae-a9d9-2247064923e0
-  udp: true
-  network: ws
   tls: true
-  servername: minimize-evenness.cdn-content.com
-  client-fingerprint: chrome
-  ws-opts:
-    path: /ws
-    headers:
-      Host: minimize-evenness.cdn-content.com
+  skip-cert-verify: true
+- name: US - zhuhai.uk 10
+  type: http
+  server: 138.199.35.205
+  port: 9002
+  tls: true
+  sni: 138.199.35.205
+  skip-cert-verify: true
+- name: JP - zhuhai.uk
+  type: socks5
+  server: 103.248.150.238
+  port: 42000
+  username: tB4vN7qP
+  password: J5rM2xL9
+- name: KR - zhuhai.uk
+  type: socks5
+  server: 183.106.215.208
+  port: 1080
+- name: US - zhuhai.uk 11
+  type: hysteria2
+  server: hy2.266074.xyz
+  port: 443
+  password: d236e960c88dc9305151f2a76bea9820
+  sni: hy2.266074.xyz
+  skip-cert-verify: true
 - name: CL - zhuhai.uk 01
   type: vless
   server: 207.210.103.16
@@ -1211,68 +1131,40 @@ proxies:
   client-fingerprint: chrome
   ws-opts:
     path: /vless-ws
-- type: ss
-  name: 🇹🇼_台湾_youtube@资源分享师_02
-  server: 34.80.10.49
-  port: 30334
-  password: '428774759975'
-  cipher: chacha20-ietf-poly1305
-  udp: true
-  tls: false
-  skip-cert-verify: false
 - type: vless
-  name: 🇯🇵_日本_youtube@资源分享师_03
-  server: 20.194.181.43
-  port: 80
-  uuid: 6783add2-d69c-4243-bf81-73214cd11ed5
-  flow: xtls-rprx-vision
-  udp: true
-  tls: true
-  servername: www.apple.com
-  sni: www.apple.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: NRtA_Y7wlRs_T1tKrHUQe1ZYoCZpEKnVDypX8a2T3wA
-    short-id: 414eff2e
-- type: hysteria2
-  name: 🇸🇬_新加坡_youtube@资源分享师_04
-  server: tls6.139611.xyz
-  port: 54433
-  password: fa81cc1e-334d-4c09-86bd-2107ebd1428d
-  udp: true
-  servername: tls6.139611.xyz
-  sni: tls6.139611.xyz
-  skip-cert-verify: false
-  obfs: salamander
-  obfs-password: 4ba69a521e5b49953cfaa48e00d4bfb4
-- type: ss
-  name: 🇸🇬_新加坡_youtube@资源分享师_05
-  server: 103.3.61.47
-  port: 30334
-  password: '428774759975'
-  cipher: chacha20-ietf-poly1305
-  udp: true
-  tls: false
-  skip-cert-verify: false
-- type: vless
-  name: 🇸🇬_新加坡_youtube@资源分享师_06
-  server: 134.209.100.253
+  name: 🇰🇷_韩国_youtube@资源分享师_01
+  server: 141.164.52.204
   port: 443
-  uuid: defe027c-1f00-417a-9417-0b74151b7db9
+  uuid: be51d424-d82f-4438-84c5-2b43cff142ae
+  udp: true
+  tls: true
+  servername: dick-v2.pages.dev
+  sni: dick-v2.pages.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: dick-v2.pages.dev
+- type: vless
+  name: 🇸🇬_新加坡_youtube@资源分享师_02
+  server: 153.76.249.188
+  port: 443
+  uuid: 5dd77050-4f65-47be-90f8-2d64e69bc47f
   flow: xtls-rprx-vision
   udp: true
   tls: true
-  servername: www.cloudflare.com
-  sni: www.cloudflare.com
+  servername: www.ubuntu.com
+  sni: www.ubuntu.com
   skip-cert-verify: false
   client-fingerprint: chrome
   reality-opts:
-    public-key: gy-cyFwu_qIvPE6KI4FM466KD2TOZgr9pTSmxT5JlXY
-    short-id: 1a3ecc610f3960ad
+    public-key: rK0XMkfOhY0bmtRPMqlYFIdHNp_ykgTGKJak5yh3NCk
+    short-id: 9ac65dd266d4055d
 - type: vless
-  name: 🇮🇳_印度_youtube@资源分享师_07
-  server: 155.117.141.7
+  name: 🇳🇱_荷兰_youtube@资源分享师_03
+  server: 95.155.131.115
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   flow: xtls-rprx-vision
@@ -1286,22 +1178,82 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
 - type: vless
-  name: 🇰🇷_韩国_youtube@资源分享师_08
-  server: 72.155.88.50
+  name: 🇷🇺_俄罗斯_youtube@资源分享师_04
+  server: cdn-84.antiviruses.cc
   port: 443
-  uuid: 679ac476-f488-4491-983e-c916c0972bbc
+  uuid: 9079c417-1540-4e4f-b405-e63aa4df7842
   flow: xtls-rprx-vision
   udp: true
   tls: true
-  servername: gateway.icloud.com
-  sni: gateway.icloud.com
+  servername: cdn-84.antiviruses.cc
+  sni: cdn-84.antiviruses.cc
   skip-cert-verify: false
   client-fingerprint: chrome
   reality-opts:
-    public-key: s0MV-5CfLpqjx0-lGaYOuLZYoUDIX1RPsOfu2ieHuk4
-    short-id: b78b992ea8516674
+    public-key: gTA-nG-APnxj6Eby-ynDRnJCppV0Ga6twDxUqbXg1yg
+    short-id: 59ed248434b1c168
 - type: vless
-  name: 🇯🇵_日本_youtube@资源分享师_09
+  name: 🇯🇵_日本_youtube@资源分享师_05
+  server: 109.111.57.205
+  port: 443
+  uuid: 59b79fd5-430e-4f35-a6d7-18eb43713a86
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: www.apple.com
+  sni: www.apple.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: tzCb3bLlmn6z0N05YpGsNRRdpQHW72xYkG2QcBQgKx8
+    short-id: 1769502b937083d1
+- type: vless
+  name: 🇺🇸_美国_youtube@资源分享师_06
+  server: 104.168.13.51
+  port: 443
+  uuid: 91dba296-5033-4204-885f-74ca707924f5
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: www.apple.com
+  sni: www.apple.com
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 1oRlWXtd4iw5SQAY2ql8AL3Yr-qnlNQXUXUDTTyZpVw
+    short-id: bb4e051376b08276
+- type: vless
+  name: 🇺🇸_美国_youtube@资源分享师_07
+  server: barbered-mattocks.video-streams.org
+  port: 443
+  uuid: 90e2a611-00c9-48b5-b101-7e0fc7a77438
+  udp: true
+  tls: true
+  servername: barbered-mattocks.video-streams.org
+  sni: barbered-mattocks.video-streams.org
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: barbered-mattocks.video-streams.org
+- type: vless
+  name: 🇳🇱_荷兰_youtube@资源分享师_09
+  server: sos.v4.rnpteam.com
+  port: 443
+  uuid: 55952c88-c044-4775-a20b-b50ef86b13f2
+  udp: true
+  tls: true
+  servername: force-xn.lorqina.ir
+  sni: force-xn.lorqina.ir
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: force-xn.lorqina.ir
+- type: vless
+  name: 🇯🇵_日本_youtube@资源分享师_10
   server: 52.195.211.96
   port: 443
   uuid: f3dbaf82-6151-ea0c-5fca-9baaff1ffbcb
@@ -1316,140 +1268,339 @@ proxies:
     headers:
       Host: k50bk.duhi.ncq.nk.edusa.ccwu.cc
 - type: vless
-  name: 🇭🇰_香港_youtube@资源分享师_10
-  server: 191.223.39.67
+  name: 🇺🇸_美国_youtube@资源分享师_11
+  server: 35.212.240.239
   port: 443
-  uuid: 8b95066a-16f1-47d1-a9ff-98222621747a
+  uuid: 1cba0563-ff8f-407c-899b-71520ee5e833
   flow: xtls-rprx-vision
   udp: true
   tls: true
-  servername: www.17173.com
-  sni: www.17173.com
+  servername: aws.amazon.com
+  sni: aws.amazon.com
   skip-cert-verify: false
   client-fingerprint: chrome
   reality-opts:
-    public-key: pXPZwv2ozs6qlhDc_yQ6cQRHnSLEitYW999qyD3-qHM
-    short-id: c6b71ca78e0b8edf
+    public-key: uzZttcWeqhFKzGZtUTIknDLLmD7gEQk1X6zj20kE3TA
+    short-id: 8e6a79c9
 - type: vless
-  name: 🇯🇵_日本_youtube@资源分享师_12
-  server: 155.248.181.193
+  name: youtube@资源分享师_12
+  server: 172.67.192.1
+  port: 8443
+  uuid: 9ac95bcb-6ba5-4d10-8a59-17f840fb9c1e
+  udp: true
+  tls: true
+  servername: vps.798797.xyz
+  sni: vps.798797.xyz
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: vps.798797.xyz
+- type: vless
+  name: 🇰🇷_韩国_youtube@资源分享师_14
+  server: 72.155.88.50
   port: 443
-  uuid: a7b71863-6364-4d38-af9c-a63b14c7b6c5
+  uuid: 679ac476-f488-4491-983e-c916c0972bbc
   flow: xtls-rprx-vision
   udp: true
   tls: true
-  servername: www.yahoo.co.jp
-  sni: www.yahoo.co.jp
+  servername: gateway.icloud.com
+  sni: gateway.icloud.com
   skip-cert-verify: false
   client-fingerprint: chrome
   reality-opts:
-    public-key: EONlSpfPQuUoSc7mwUUWhzvQ1rE8wsvBdjdlGacjqlg
-    short-id: a55b7e33
+    public-key: s0MV-5CfLpqjx0-lGaYOuLZYoUDIX1RPsOfu2ieHuk4
+    short-id: b78b992ea8516674
+- type: vless
+  name: youtube@资源分享师_15
+  server: 104.21.32.1
+  port: 2053
+  uuid: 9ac95bcb-6ba5-4d10-8a59-17f840fb9c1e
+  udp: true
+  tls: true
+  servername: vps.798797.xyz
+  sni: vps.798797.xyz
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /ws2
+    headers:
+      Host: vps.798797.xyz
+- type: vmess
+  name: youtube@资源分享师_18
+  server: stretch-nevertheless-still-negotiations.trycloudflare.com
+  port: 443
+  uuid: 2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: stretch-nevertheless-still-negotiations.trycloudflare.com
+  sni: stretch-nevertheless-still-negotiations.trycloudflare.com
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm
+    headers:
+      Host: stretch-nevertheless-still-negotiations.trycloudflare.com
 - type: ss
-  name: 🇺🇸_美国_youtube@资源分享师_13
-  server: 45.33.107.113
-  port: 30334
-  password: '428774759975'
-  cipher: chacha20-ietf-poly1305
+  name: 🇩🇪_德国_youtube@资源分享师_19
+  server: 47.245.170.82
+  port: 443
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  cipher: 2022-blake3-chacha20-poly1305
   udp: true
   tls: false
   skip-cert-verify: false
 - type: vless
-  name: 🇺🇸_美国_youtube@资源分享师_14
-  server: 192.6.161.218
-  port: 18443
-  uuid: fa81cc1e-334d-4c09-86bd-2107ebd1428d
+  name: 🇳🇱_荷兰_youtube@资源分享师_20
+  server: nl-globalcdn.msemse.ru
+  port: 443
+  uuid: 06285b43-b428-4512-9e49-715154406d4a
   flow: xtls-rprx-vision
   udp: true
   tls: true
-  servername: www.bing.com
-  sni: www.bing.com
+  servername: nl-globalcdn.msemse.ru
+  sni: nl-globalcdn.msemse.ru
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: uFBRHtAheJie6q5FT2yUwIPslSOBwoZb9uZzsolSKTE
+    short-id: c68cb2aa8432aeb8
+- type: vless
+  name: 🇫🇮_芬兰_youtube@资源分享师_21
+  server: 144.31.150.26
+  port: 443
+  uuid: 06285b43-b428-4512-9e49-715154406d4a
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: fi-outgress.cdn.msemse.ru
+  sni: fi-outgress.cdn.msemse.ru
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 9wwyOpRPvpdPCyzLiV_6HQNG8gJdpFkrw0oyS0FcCww
+    short-id: 56cf3d9448b626bf
+- type: ss
+  name: 🇩🇪_德国_youtube@资源分享师_23
+  server: 47.245.173.25
+  port: 443
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  cipher: 2022-blake3-chacha20-poly1305
+  udp: true
+  tls: false
+  skip-cert-verify: false
+- type: vless
+  name: 🇮🇪_爱尔兰_youtube@资源分享师_29
+  server: aws2-pan.kingmna.com
+  port: 443
+  uuid: a3ad3c98-cb1c-4eda-bf74-455ed7723dc3
+  udp: true
+  tls: true
+  servername: aws.amazon.com
+  sni: aws.amazon.com
   skip-cert-verify: false
   client-fingerprint: chrome
   reality-opts:
-    public-key: Ptqwn9SCTOoOgZZKVwzX_sP7PyAVzs7vBc0kT71IFWM
-    short-id: 48394aa0
+    public-key: 7bYUXf_BxTl2tokOjrHmVKS9QxJi65s_kdsLrUfGqWQ
+    short-id: b6195160d1118229
 - type: vless
-  name: 🇺🇸_美国_youtube@资源分享师_15
-  server: 45.136.177.52
+  name: 🇸🇬_新加坡_youtube@资源分享师_30
+  server: 134.209.100.253
   port: 443
-  uuid: 9485041b-5803-4e3b-b3ce-d543f0fba931
+  uuid: defe027c-1f00-417a-9417-0b74151b7db9
   flow: xtls-rprx-vision
   udp: true
   tls: true
   servername: www.cloudflare.com
   sni: www.cloudflare.com
   skip-cert-verify: false
-  client-fingerprint: chrome
+  client-fingerprint: firefox
   reality-opts:
-    public-key: dTIoGbf2qFeOKXKRlZoM5DEAi5jvX4_qmJBerLUziSE
-    short-id: 6704ce38
-- type: vless
-  name: 🇺🇸_美国_youtube@资源分享师_16
-  server: tls2.139611.xyz
-  port: 18080
-  uuid: fa81cc1e-334d-4c09-86bd-2107ebd1428d
-  udp: true
-  tls: true
-  servername: tls2.139611.xyz
-  sni: tls2.139611.xyz
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /vl-ws
-    headers:
-      Host: tls2.139611.xyz
+    public-key: gy-cyFwu_qIvPE6KI4FM466KD2TOZgr9pTSmxT5JlXY
+    short-id: 1a3ecc610f3960ad
 - type: ss
-  name: 🇺🇸_美国_youtube@资源分享师_18
-  server: 172.233.134.68
-  port: 30334
-  password: '428774759975'
-  cipher: chacha20-ietf-poly1305
+  name: 🇮🇪_爱尔兰_youtube@资源分享师_33
+  server: 52.208.96.86
+  port: 443
+  password: CGPh9oZ1Cbzi0BsH17ceChUSu6gwQwcEn3+j5uK2aBY=
+  cipher: 2022-blake3-chacha20-poly1305
   udp: true
   tls: false
   skip-cert-verify: false
 - type: vless
-  name: 🇯🇵_日本_youtube@资源分享师_19
-  server: cst2423asjhdwgajas.0816bet.top
-  port: 443
-  uuid: 0656dfce-6bdc-4dec-8c0b-c4a1291678e6
-  flow: xtls-rprx-vision
+  name: 🇷🇺_俄罗斯_youtube@资源分享师_38
+  server: vkru.juk.su
+  port: 80
+  uuid: 8ebd4fc0-ec85-4785-94cc-ce000378f94a
   udp: true
   tls: true
-  servername: e-business.co.jp
-  sni: e-business.co.jp
+  servername: cdn.juk.su
+  sni: cdn.juk.su
   skip-cert-verify: false
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: PSZE2TrEOaMG-k4h-Q7k3891yIn0FY8BOedBnscnPC8
-    short-id: 0a8659461d
+  alpn:
+  - h2
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: grpc
 - type: vless
-  name: 🇯🇵_日本_youtube@资源分享师_20
-  server: 168.138.194.15
-  port: 443
-  uuid: 25ccf835-ec63-4032-9426-4a97ad7904c6
+  name: 🇪🇪_爱沙尼亚_youtube@资源分享师_39
+  server: 45.83.182.105
+  port: 32802
+  uuid: 398bb28b-0fe9-44aa-b19e-376aac7ff236
   flow: xtls-rprx-vision
   udp: true
   tls: true
   servername: www.microsoft.com
   sni: www.microsoft.com
   skip-cert-verify: false
-  client-fingerprint: chrome
+  client-fingerprint: firefox
   reality-opts:
-    public-key: XNpXOMmP2PwEY_Mw8ATpMg8MoLtMMzXUa33epDX_hVs
-    short-id: 58e39922
+    public-key: 2S6bHrGoR6drV1BZyOTNnMzpX4-9wOSiWfCJPgL7t2U
+    short-id: c65ddc4ff48c82a5
 - type: ss
-  name: 🇺🇸_美国_youtube@资源分享师_21
-  server: 104.168.221.137
+  name: 🇫🇷_法国_youtube@资源分享师_40
+  server: 169.58.46.72
   port: 8388
-  password: FShx373XaAR9J1CaROhpLA==
-  cipher: 2022-blake3-aes-128-gcm
+  password: rkNqU6U3TSbqsET81+XXz2omLJrPEStpZrO4+waMn2c=
+  cipher: aes-256-gcm
   udp: true
   tls: false
   skip-cert-verify: false
 - type: vless
-  name: 🇩🇪_德国_youtube@资源分享师_22
+  name: 🇫🇷_法国_youtube@资源分享师_41
+  server: 178.251.204.22
+  port: 8443
+  uuid: d685033d-1bc9-443a-ba10-e4b1ce9c3bd0
+  udp: true
+  tls: true
+  servername: i.s-microsoft.com
+  sni: i.s-microsoft.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: qTD5n8GkCYcA1bk4iUfstQvpIQKmfkGQB5o5Aq5RDD4
+    short-id: a301b593
+- type: vless
+  name: 🇺🇸_美国_youtube@资源分享师_42
+  server: 87.120.252.61
+  port: 443
+  uuid: 7bfb8a6f-f605-4f84-b4eb-aec6c130ba5b
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: lockheart.info
+  sni: lockheart.info
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4
+- type: vless
+  name: 🇳🇱_荷兰_youtube@资源分享师_43
+  server: 147.45.50.28
+  port: 443
+  uuid: 2bfcc0a7-aea6-4cae-8de7-bc76921d2326
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: nl02.oasisv.su
+  sni: nl02.oasisv.su
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: mv_C6anmb0xLo3au9iO2ScAXg6VUM2e-44mRk76yhhs
+    short-id: e632bdae512b4ccc
+- type: vless
+  name: 🇸🇨_塞舌尔_youtube@资源分享师_44
+  server: 45.205.30.74
+  port: 443
+  uuid: 3522607c-c017-4f88-b840-af915c915ccd
+  udp: true
+  tls: true
+  servername: www.microsoft.com
+  sni: www.microsoft.com
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: q9X7MHZh6dO_J07RjmsY78LlwTaOBpU5mov0zGy04QI
+    short-id: a01fef9dd91af3ab
+- type: vmess
+  name: 🇺🇸_美国_youtube@资源分享师_45
+  server: 31.56.102.33
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  sni: xmfhlpy.com
+  skip-cert-verify: false
+- type: vless
+  name: 🇷🇺_俄罗斯_youtube@资源分享师_46
+  server: 147.45.221.69
+  port: 443
+  uuid: 313d5e18-7c14-4c53-a87a-a20b64899b74
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: nl01.oasisv.su
+  sni: nl01.oasisv.su
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: mv_C6anmb0xLo3au9iO2ScAXg6VUM2e-44mRk76yhhs
+    short-id: e632bdae512b4ccc
+- type: vless
+  name: 🇯🇵_日本_youtube@资源分享师_47
+  server: 141.11.138.36
+  port: 443
+  uuid: a06acf13-33f2-4c78-bb0d-78d054e8e223
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: gateway.icloud.com
+  sni: gateway.icloud.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: ZRDHK8b7p9OY-9M3PsTeWQR4zdDVib0S7rMIpH4IPyU
+    short-id: b7f66c21
+- type: vless
+  name: 🇺🇸_美国_youtube@资源分享师_48
+  server: 68.67.199.70
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: cloudflare.com
+  sni: cloudflare.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- type: vless
+  name: 🇵🇱_波兰_youtube@资源分享师_50
+  server: 151.115.96.88
+  port: 6999
+  uuid: 859b7d71-a9fc-4234-8e03-42eb876a170a
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: voluptatemqa.info
+  sni: voluptatemqa.info
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: jGmjU0vrRXCnIwn0rVatYKf5ihWZhMvqidp2ceY1QAM
+    short-id: 8c01e365
+- type: vless
+  name: 🇩🇪_德国_youtube@资源分享师_51
   server: 5.199.135.199
   port: 443
   uuid: 7f3672e2-8bdf-4003-bc51-09c41e035f43
@@ -1463,216 +1614,20 @@ proxies:
   reality-opts:
     public-key: SXgFABtTeNSsr06QZ6Z4M1MlzrEEfUXTnJIoiU4KGwE
     short-id: 3ed32377
-- type: ss
-  name: 🇺🇸_美国_youtube@资源分享师_23
-  server: 38.150.35.70
-  port: 8444
-  password: GzDq2RhPrmHZZfKXYXntzw==
-  cipher: 2022-blake3-aes-128-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
 - type: vless
-  name: 🇩🇪_德国_youtube@资源分享师_24
-  server: static1.berluno.ir
-  port: 1155
-  uuid: 03db478b-737a-46e2-9da4-914c474fd6a6
-  udp: true
-  tls: true
-  servername: tgju.org
-  sni: tgju.org
-  skip-cert-verify: false
-  client-fingerprint: edge
-  reality-opts:
-    public-key: Tqaj1t2O6IgtkpPSv864aEteMBYI8soPDCYsaJ93BRE
-    short-id: 6ab3373ea7da156f
-- type: vless
-  name: 🇺🇸_美国_youtube@资源分享师_25
-  server: tls7.139611.xyz
-  port: 48443
-  uuid: fa81cc1e-334d-4c09-86bd-2107ebd1428d
+  name: 🇺🇸_美国_youtube@资源分享师_52
+  server: mouths-allaying.freevideochats.org
+  port: 443
+  uuid: eb930563-bc66-4018-bd7d-fa0b5cb864ce
   flow: xtls-rprx-vision
   udp: true
   tls: true
-  servername: www.amazon.com
-  sni: www.amazon.com
+  servername: smyk.com
+  sni: smyk.com
   skip-cert-verify: false
   client-fingerprint: chrome
   reality-opts:
-    public-key: UaChbXf8K71BXlWVxTYs0gc7jNEA3qc57gM07yCDK1Q
-    short-id: 3864f7c5
-- type: ss
-  name: 🇺🇸_美国_youtube@资源分享师_26
-  server: 192.204.39.211
-  port: 8388
-  password: WmNmbwg6TD78kxlq
-  cipher: chacha20-ietf-poly1305
-  udp: true
-  tls: false
-  skip-cert-verify: false
-- type: vless
-  name: 🇸🇬_新加坡_youtube@资源分享师_27
-  server: 107.149.188.43
-  port: 443
-  uuid: 7f6f6892-f895-4067-a77d-4b1caa63c581
-  flow: xtls-rprx-vision
-  udp: true
-  tls: true
-  servername: www.17173.com
-  sni: www.17173.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: 8-mXzYkKz20Ky5o_BWYYvFDBiFn6jPgG37dJ9A8c51g
-    short-id: d775f62d2182fd20
-- type: vless
-  name: 🇺🇸_美国_youtube@资源分享师_28
-  server: tls7.139611.xyz
-  port: 48080
-  uuid: fa81cc1e-334d-4c09-86bd-2107ebd1428d
-  udp: true
-  tls: true
-  servername: tls7.139611.xyz
-  sni: tls7.139611.xyz
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /vl-ws
-    headers:
-      Host: tls7.139611.xyz
-- type: vless
-  name: 🇭🇰_香港_youtube@资源分享师_29
-  server: 107.149.215.50
-  port: 8443
-  uuid: d4d1d103-66a8-46d5-9001-65c070295082
-  flow: xtls-rprx-vision
-  udp: true
-  tls: true
-  servername: www.apple.com
-  sni: www.apple.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: RyeZq0lKtILeoWDKa3TOl4mtt7WW4HnFMI_rn5h7kHQ
-    short-id: 0cdf829958ae25c8
-- type: vless
-  name: 🇺🇸_美国_youtube@资源分享师_30
-  server: 34.105.86.163
-  port: 443
-  uuid: eabe421c-2ee9-452c-81d3-9e39b4bc5e59
-  flow: xtls-rprx-vision
-  udp: true
-  tls: true
-  servername: www.microsoft.com
-  sni: www.microsoft.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: zCou-d69UfUGsxTpoMc6mIJwLJP_R2vgPoFPE2Il3B4
-    short-id: 91989edd
-- type: vless
-  name: 🇺🇸_美国_youtube@资源分享师_31
-  server: 137.175.6.38
-  port: 443
-  uuid: 9bb36b9e-5873-4a52-89be-e0d1f40f0b76
-  flow: xtls-rprx-vision
-  udp: true
-  tls: true
-  servername: www.apple.com
-  sni: www.apple.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: -qa2Za31RKcgj6UhFXJAycyZlgZv1MTk813TKCajSnU
-    short-id: 757dc37bbfc27a79
-- type: vless
-  name: 🇨🇭_瑞士_youtube@资源分享师_33
-  server: 83.228.244.116
-  port: 443
-  uuid: f47b9c3c-7b4a-42da-8696-33d426b68562
-  flow: xtls-rprx-vision
-  udp: true
-  tls: true
-  servername: www.cloudflare.com
-  sni: www.cloudflare.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: GPIOKDE4zcYWIiKnsH_2MGI673VWY8t5nFuMC5htYRw
-    short-id: e94651569c57
-- type: hysteria2
-  name: 🇯🇵_日本_youtube@资源分享师_35
-  server: tokyo.ai133.dpdns.org
-  port: 443
-  password: tokyo01.ccdcc33ab58b229e
-  udp: true
-  servername: tokyo.ai133.dpdns.org
-  sni: tokyo.ai133.dpdns.org
-  skip-cert-verify: false
-  obfs: salamander
-  obfs-password: fc5299ee7a2b811645e50475662be312
-- type: vless
-  name: 🇺🇸_美国_youtube@资源分享师_36
-  server: fleetest-surfboard.video-streams.org
-  port: 443
-  uuid: 7bfb8a6f-f605-4f84-b4eb-aec6c130ba5b
-  udp: true
-  tls: true
-  servername: fleetest-surfboard.video-streams.org
-  sni: fleetest-surfboard.video-streams.org
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: fleetest-surfboard.video-streams.org
-- type: vless
-  name: 🇺🇸_美国_youtube@资源分享师_37
-  server: bounded-crammed.video-streams.org
-  port: 443
-  uuid: 91c35e01-00bf-41f5-94e4-71539222d255
-  udp: true
-  tls: true
-  servername: bounded-crammed.video-streams.org
-  sni: bounded-crammed.video-streams.org
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: bounded-crammed.video-streams.org
-- type: vless
-  name: 🇺🇸_美国_youtube@资源分享师_38
-  server: bounded-crammed.video-streams.org
-  port: 443
-  uuid: 6f46fe49-9692-4e74-bfd0-5515fc677963
-  udp: true
-  tls: true
-  servername: bounded-crammed.video-streams.org
-  sni: bounded-crammed.video-streams.org
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: bounded-crammed.video-streams.org
-- type: vless
-  name: 🇺🇸_美国_youtube@资源分享师_39
-  server: 192.204.39.35
-  port: 443
-  uuid: cff8a6c7-0a3f-44b1-a933-6cdf7c33e344
-  flow: xtls-rprx-vision
-  udp: true
-  tls: true
-  servername: www.amazon.com
-  sni: www.amazon.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: 2qI9UnDWuu_nPLZ-00Amu-Kj4eWK5wvL19p96HWMUT4
-    short-id: 24aec0f90c10846c
+    public-key: 6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4
 - name: 🇺🇸 美国 | TROJAN | 001
   type: trojan
   server: 216.167.38.175
@@ -1936,16 +1891,6 @@ proxies:
     path: /ws
     headers:
       Host: ghosts-spasm.quick-cdn.net
-- name: 🇺🇸 美国 | VMESS | 001
-  type: vmess
-  server: 31.56.102.33
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
 - name: 🇺🇸 美国 | VLESS | 014
   type: vless
   server: adheres-scruple.quick-cdn.net
@@ -2160,33 +2105,221 @@ proxies:
     path: /ws
     headers:
       Host: ghosts-spasm.quick-cdn.net
-- name: 🇫🇷FR - udptoos.com
-  password: 0720c874-35e8-11ef-aa88-f23c913c8d2b
-  port: 443
-  server: 12587198-tcxds0-tdq4vj-1l0qa.fr.oshuawei.com
-  skip-cert-verify: false
-  tls: true
-  type: http
-  username: 0720c874-35e8-11ef-aa88-f23c913c8d2b
-- name: 🇹🇭TH - udptoos.com
-  password: VAwyJQX0iKMJiyCw5UVK9wGH
-  port: 42000
-  server: 103.14.164.30
-  skip-cert-verify: false
-  type: socks5
-  username: route164JIa2CBPxfy
-- name: 🇺🇸US - udptoos.com
-  password: 1b609740-eec2-11ef-8543-f23c93136cb3
-  port: 5443
-  server: 9420e530-te8ao0-tfnl0i-au6.fmtdc1.sghuawei.com
-  skip-cert-verify: false
-  tls: true
-  type: http
-  username: 1b609740-eec2-11ef-8543-f23c93136cb3
 - alpn:
   - h3
   down: '20'
+  name: 🇺🇸US - udptoos.com
+  obfs: ''
+  port: 20022
+  protocol: udp
+  server: 137.175.82.42
+  skip-cert-verify: true
+  sni: ''
+  type: hysteria
+  up: '20'
+- name: 🇲🇽MX - udptoos.com
+  password: VvUAFi2E
+  port: 62000
+  server: 72.57.228.87
+  skip-cert-verify: true
+  type: socks5
+  username: UBXich0K
+- alpn:
+  - h3
+  down: '55'
   name: '🇺🇸US - udptoos.com #2'
+  obfs: ''
+  port: 25673
+  protocol: ''
+  server: 137.175.82.41
+  skip-cert-verify: true
+  sni: ''
+  type: hysteria
+  up: '11'
+- alpn:
+  - h3
+  down: '55'
+  name: '🇺🇸US - udptoos.com #3'
+  obfs: ''
+  port: 25671
+  protocol: ''
+  server: 137.175.82.41
+  skip-cert-verify: true
+  sni: bing.com
+  type: hysteria
+  up: '11'
+- alpn:
+  - h3
+  down: '20'
+  name: '🇺🇸US - udptoos.com #5'
+  obfs: ''
+  port: 25674
+  protocol: ''
+  server: 137.175.82.41
+  skip-cert-verify: true
+  sni: bing.com
+  type: hysteria
+  up: '20'
+- name: '🇲🇽MX - udptoos.com #2'
+  password: VvUAFi2E
+  port: 62000
+  server: 72.57.228.30
+  skip-cert-verify: true
+  type: socks5
+  username: UBXich0K
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: '🇺🇸US - udptoos.com #7'
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 38.91.106.78
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- alpn:
+  - h3
+  down: '55'
+  name: '🇺🇸US - udptoos.com #8'
+  obfs: ''
+  port: 25672
+  protocol: ''
+  server: 137.175.82.43
+  skip-cert-verify: true
+  sni: bing.com
+  type: hysteria
+  up: '11'
+- alpn:
+  - h3
+  down: '20'
+  name: '🇺🇸US - udptoos.com #9'
+  obfs: ''
+  port: 25674
+  protocol: ''
+  server: 38.174.184.195
+  skip-cert-verify: true
+  sni: ''
+  type: hysteria
+  up: '20'
+- alpn:
+  - h3
+  down: '55'
+  name: '🇺🇸US - udptoos.com #10'
+  obfs: ''
+  port: 45678
+  protocol: ''
+  server: 137.175.82.41
+  skip-cert-verify: true
+  sni: ''
+  type: hysteria
+  up: '11'
+- alpn:
+  - h3
+  down: '55'
+  name: '🇺🇸US - udptoos.com #11'
+  obfs: ''
+  port: 25671
+  protocol: udp
+  server: 137.175.82.41
+  skip-cert-verify: true
+  sni: ''
+  type: hysteria
+  up: '11'
+- cipher: chacha20-ietf-poly1305
+  name: 🇳🇱NL - udptoos.com
+  password: bAXUAxdMDugtgSGpm2JAzD
+  port: 21853
+  server: 213.109.147.121
+  type: ss
+  udp: true
+- alpn:
+  - h3
+  down: '55'
+  name: '🇺🇸US - udptoos.com #12'
+  obfs: ''
+  port: 45678
+  protocol: ''
+  server: 137.175.82.41
+  skip-cert-verify: true
+  sni: bing.com
+  type: hysteria
+  up: '11'
+- alpn:
+  - h3
+  down: '55'
+  name: '🇺🇸US - udptoos.com #13'
+  obfs: ''
+  port: 25671
+  protocol: ''
+  server: 137.175.82.42
+  skip-cert-verify: true
+  sni: ''
+  type: hysteria
+  up: '11'
+- alpn:
+  - h3
+  down: '100'
+  name: '🇺🇸US - udptoos.com #14'
+  obfs: ''
+  port: 35678
+  protocol: ''
+  server: 204.202.24.20
+  skip-cert-verify: true
+  sni: www.bing.com
+  type: hysteria
+  up: '100'
+- alpn:
+  - h3
+  down: '55'
+  name: '🇺🇸US - udptoos.com #15'
+  obfs: ''
+  port: 25673
+  protocol: ''
+  server: 137.175.82.44
+  skip-cert-verify: true
+  sni: bing.com
+  type: hysteria
+  up: '11'
+- name: '🇺🇸US - udptoos.com #16'
+  password: 75bPoRcB
+  port: 62000
+  server: 216.132.114.27
+  skip-cert-verify: true
+  type: socks5
+  username: JzufiJ62
+- alpn:
+  - h3
+  down: '55'
+  name: '🇺🇸US - udptoos.com #17'
+  obfs: ''
+  port: 25673
+  protocol: ''
+  server: 137.175.82.41
+  skip-cert-verify: true
+  sni: bing.com
+  type: hysteria
+  up: '11'
+- alpn:
+  - h3
+  down: '20'
+  name: '🇺🇸US - udptoos.com #18'
+  obfs: ''
+  port: 35678
+  protocol: ''
+  server: 204.202.24.21
+  skip-cert-verify: true
+  sni: www.bing.com
+  type: hysteria
+  up: '20'
+- alpn:
+  - h3
+  down: '20'
+  name: '🇺🇸US - udptoos.com #19'
   obfs: ''
   port: 35678
   protocol: ''
@@ -2195,43 +2328,57 @@ proxies:
   sni: ''
   type: hysteria
   up: '20'
+- cipher: aes-256-gcm
+  name: '🇺🇸US - udptoos.com #20'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 169.197.141.149
+  type: ss
+  udp: true
 - alpn:
   - h3
-  down: '20'
-  name: '🇺🇸US - udptoos.com #3'
+  down: '55'
+  name: '🇺🇸US - udptoos.com #21'
   obfs: ''
-  port: 35678
+  port: 25672
   protocol: ''
-  server: 204.202.24.22
+  server: 137.175.82.41
   skip-cert-verify: true
-  sni: www.bing.com
+  sni: bing.com
   type: hysteria
-  up: '20'
+  up: '11'
+- name: 🇯🇵JP - udptoos.com
+  password: EGJDy5Kg
+  port: 42000
+  server: 103.248.150.50
+  skip-cert-verify: true
+  type: socks5
+  username: paZFN3JA
 - name: 🇦🇺 AU_01
-  server: 163.8.44.18
-  type: ss
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-- name: 🇦🇺 AU_02
   server: 163.8.44.9
   type: ss
   port: 19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   cipher: aes-256-gcm
+- name: 🇦🇺 AU_02
+  server: 163.8.44.18
+  type: ss
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
 - name: 🇦🇺AU_03
-  server: 43.160.197.160
-  type: trojan
-  port: 443
-  password: 38f169d6-d202-4b1b-8db8-e6eb1648f5cf
-  skip-cert-verify: true
-  udp: true
-- name: 🇦🇺AU_04
   server: 202.61.195.167
   type: trojan
   port: 443
   password: '1234567890'
   sni: kfm-bn0.pages.dev
+  skip-cert-verify: true
+  udp: true
+- name: 🇦🇺AU_04
+  server: 43.160.197.160
+  type: trojan
+  port: 443
+  password: 38f169d6-d202-4b1b-8db8-e6eb1648f5cf
   skip-cert-verify: true
   udp: true
 - name: 🇧🇪BE_05
@@ -2256,16 +2403,16 @@ proxies:
   skip-cert-verify: true
   udp: true
 - name: 🇨🇦CA_08
-  server: 108.181.121.170
-  type: ss
-  port: 443
-  password: qItG8SueYQcP
-  cipher: chacha20-ietf-poly1305
-- name: 🇨🇦CA_09
   server: 108.181.124.226
   type: ss
   port: 443
   password: 6daLqV3AjUb3
+  cipher: chacha20-ietf-poly1305
+- name: 🇨🇦CA_09
+  server: 108.181.121.170
+  type: ss
+  port: 443
+  password: qItG8SueYQcP
   cipher: chacha20-ietf-poly1305
 - name: 🇨🇳CN_10
   server: a12.taipeicitygovernment.org.ua
@@ -2283,43 +2430,43 @@ proxies:
   skip-cert-verify: true
   udp: true
 - name: 🇩🇰DK_12
-  server: 158.173.4.209
-  type: ss
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-- name: 🇩🇰DK_13
   server: 158.173.4.9
   type: ss
   port: 19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   cipher: aes-256-gcm
-- name: 🇩🇰DK_14
-  server: 158.173.142.209
-  type: ss
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-- name: 🇩🇰DK_15
+- name: 🇩🇰DK_13
   server: 158.173.142.9
   type: ss
   port: 19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   cipher: aes-256-gcm
-- name: 🇩🇰DK_17
-  server: 158.173.6.9
+- name: 🇩🇰DK_14
+  server: 158.173.4.209
   type: ss
   port: 19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   cipher: aes-256-gcm
-- name: 🇩🇰DK_18
+- name: 🇩🇰DK_16
   server: 158.173.6.209
   type: ss
   port: 19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   cipher: aes-256-gcm
-- name: 🇩🇰DK_19
+- name: 🇩🇰DK_17
+  server: 158.173.142.209
+  type: ss
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+- name: 🇩🇰DK_18
   server: 158.173.134.9
+  type: ss
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+- name: 🇩🇰DK_19
+  server: 158.173.16.9
   type: ss
   port: 19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -2331,7 +2478,7 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   cipher: aes-256-gcm
 - name: 🇩🇰DK_21
-  server: 158.173.16.9
+  server: 158.173.6.9
   type: ss
   port: 19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -2343,67 +2490,67 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   cipher: aes-256-gcm
 - name: 🇪🇸ES_23
-  server: 93.177.115.72
-  type: ss
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-- name: 🇪🇸ES_24
-  server: 93.177.115.90
-  type: ss
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-- name: 🇪🇸ES_25
-  server: 93.177.115.36
-  type: ss
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-- name: 🇪🇸ES_26
-  server: 93.177.115.27
-  type: ss
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-- name: 🇪🇸ES_27
-  server: 93.177.115.63
-  type: ss
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-- name: 🇪🇸ES_28
-  server: 217.217.207.18
-  type: ss
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-- name: 🇪🇸ES_29
   server: 93.177.115.54
   type: ss
   port: 19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   cipher: aes-256-gcm
-- name: 🇪🇸ES_30
-  server: 93.177.115.18
+- name: 🇪🇸ES_24
+  server: 217.217.207.18
   type: ss
   port: 19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   cipher: aes-256-gcm
-- name: 🇪🇸ES_31
-  server: 93.177.115.45
+- name: 🇪🇸ES_25
+  server: 93.177.115.9
   type: ss
   port: 19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   cipher: aes-256-gcm
-- name: 🇪🇸ES_32
+- name: 🇪🇸ES_26
   server: 93.177.115.81
   type: ss
   port: 19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   cipher: aes-256-gcm
+- name: 🇪🇸ES_27
+  server: 93.177.115.45
+  type: ss
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+- name: 🇪🇸ES_28
+  server: 93.177.115.18
+  type: ss
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+- name: 🇪🇸ES_29
+  server: 93.177.115.72
+  type: ss
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+- name: 🇪🇸ES_30
+  server: 93.177.115.63
+  type: ss
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+- name: 🇪🇸ES_31
+  server: 93.177.115.27
+  type: ss
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+- name: 🇪🇸ES_32
+  server: 93.177.115.36
+  type: ss
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
 - name: 🇪🇸ES_33
-  server: 93.177.115.9
+  server: 93.177.115.90
   type: ss
   port: 19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -2420,26 +2567,26 @@ proxies:
   port: 19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   cipher: aes-256-gcm
+- name: 🇧🇷 巴西 | BRA 4
+  server: 201.24.113.15
+  port: 7443
+  type: vless
+  uuid: 69d4ab17-6127-4dd2-a5da-b583f29c1993
+  tls: true
+  servername: rockdash113.argonaft2.online
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /api
+    headers:
+      Host: rockdash113.argonaft2.online
+  udp: true
 - name: 🇧🇷 巴西 | BRA 9
   server: 91.110.234.25
   port: 8443
   type: ss
   cipher: 2022-blake3-aes-128-gcm
   password: bKIHb0CgTGgMgRsBOqI02w==
-  udp: true
-- name: 🇩🇪 德国 | DEU 3
-  server: 144.31.150.26
-  port: 443
-  type: vless
-  uuid: 06285b43-b428-4512-9e49-715154406d4a
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: 9wwyOpRPvpdPCyzLiV_6HQNG8gJdpFkrw0oyS0FcCww
-    short-id: 56cf3d9448b626bf
-  servername: fi-outgress.cdn.msemse.ru
-  client-fingerprint: firefox
-  network: tcp
   udp: true
 - name: 🇩🇪 德国 | DEU 4
   server: 47.87.178.184
@@ -2579,19 +2726,6 @@ proxies:
   client-fingerprint: chrome
   network: tcp
   udp: true
-- name: 🇳🇱 荷兰 | NLD
-  server: 95.155.131.115
-  port: 52014
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-  network: tcp
 - name: 🇳🇱 荷兰 | NLD 2
   server: 31691bg.nl19.velvetoak.icu
   port: 443
@@ -2874,13 +3008,13 @@ proxies:
   type: vmess
   uuid: 88888888-8888-8888-8888-888888888888
 - cipher: aes-256-gcm
-  name: '🇨🇦[www.v2nodes.com] ss-CA-1625... #3 #2'
+  name: '🇨🇦[www.v2nodes.com] ss-CA-1625... #4'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 178.93.212.153
   type: ss
 - cipher: aes-256-gcm
-  name: '🇨🇦[www.v2nodes.com] ss-CA-1625... #4'
+  name: '🇨🇦[www.v2nodes.com] ss-CA-1625... #5'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 178.93.212.72
@@ -2940,83 +3074,23 @@ proxies:
   server: 95.177.109.35
   type: ss
 - cipher: aes-256-gcm
-  name: '🏳[www.v2nodes.com] ss- #3'
+  name: '🇩🇪[www.v2nodes.com] ss-DE-1626... #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 82.153.62.54
   type: ss
 - cipher: aes-256-gcm
-  name: '🇩🇪[www.v2nodes.com] ss-DE-1626... #1'
+  name: '🇩🇪[www.v2nodes.com] ss-DE-1626... #2'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 64.204.147.180
   type: ss
 - cipher: aes-256-gcm
-  name: '🇩🇪[www.v2nodes.com] ss-DE-1626... #2'
+  name: '🇩🇪[www.v2nodes.com] ss-DE-1626... #3'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 82.153.62.99
   type: ss
-- name: 🇺🇸 美国|@ripaojiedian
-  server: 172.235.51.71
-  port: 443
-  type: vless
-  uuid: 3c17ead6-201a-4fba-8246-6327b911a1be
-  tls: true
-  tfo: false
-  skip-cert-verify: true
-  reality-opts:
-    public-key: rzeXNEmuocvPVMnmettRsJbHQGjQGaZoH7jNw_3GUD8
-    short-id: 4bf84b30
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-    v2ray-http-upgrade: false
-  udp: true
-- name: 🇺🇸 美国2|@ripaojiedian
-  server: 172.235.50.209
-  port: 443
-  type: vless
-  uuid: 1d53bb9d-5c26-4706-b067-a09df0d22578
-  tls: true
-  tfo: false
-  skip-cert-verify: true
-  reality-opts:
-    public-key: eHN-Pl9ZQX_SHlIYSUWV-YF4BHDo2d2zKRC4FPF-HTU
-    short-id: 0c2ca327
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-    v2ray-http-upgrade: false
-  udp: true
-- name: 🇺🇸 美国3|@ripaojiedian
-  server: 172.233.137.94
-  port: 443
-  type: vless
-  uuid: 12977668-4261-42cb-b781-46cfa7f91689
-  tls: true
-  tfo: false
-  skip-cert-verify: true
-  reality-opts:
-    public-key: iAXj0LmuJ05ItYqh_TMhR8Neydo9yb1gP2LyPds1EBU
-    short-id: 9ff1b261
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-    v2ray-http-upgrade: false
-  udp: true
 - name: 🇯🇵 日本4|@ripaojiedian
   server: 139.162.91.247
   port: 443
@@ -3137,13 +3211,6 @@ proxies:
       Host: itunes.apple.com
     v2ray-http-upgrade: false
   udp: true
-- name: 🇩🇪 德国|@ripaojiedian
-  server: a-3f5364904830.cuivert.ir
-  port: 443
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: gAw6IR1oWX52SIqv3kQJPl3pOWcBI-Z20F3YpXYsADo
-  udp: true
 - name: 🇺🇸 美国1|@ripaojiedian
   server: 172.235.58.87
   port: 443
@@ -3197,77 +3264,6 @@ proxies:
     headers:
       Host: guanwang.awsno.com
   udp: true
-- name: 🇩🇪 德国2|@ripaojiedian
-  server: 34.247.66.20
-  port: 443
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: c/bwraFtXztWMXYr2+1fnF6F3sfTZSITFRjMt7P1upY=
-  udp: true
-- name: 🇭🇰 香港|@ripaojiedian
-  server: 191.223.39.205
-  port: 443
-  type: vless
-  uuid: b6f850f8-9e07-49e4-82bb-4d0cc0cd6a01
-  tls: true
-  tfo: false
-  flow: xtls-rprx-vision
-  skip-cert-verify: true
-  reality-opts:
-    public-key: pXPZwv2ozs6qlhDc_yQ6cQRHnSLEitYW999qyD3-qHM
-    short-id: c6b71ca78e0b8edf
-  servername: www.17173.com
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
-- name: 🇯🇵 日本6|@ripaojiedian
-  server: 172.81.96.16
-  port: 443
-  type: vless
-  uuid: 6130c65b-4c30-4837-986e-bcbafed14344
-  tls: true
-  tfo: false
-  flow: xtls-rprx-vision
-  skip-cert-verify: true
-  reality-opts:
-    public-key: L2PXlm7SPJfrbtRYr_AFKBurqhnI3K8HCRa9udBgcxw
-    short-id: 6fe1b8edbe2e29e7
-  servername: www.17173.com
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
-- name: 🇰🇷 韩国|@ripaojiedian
-  server: 107.149.126.51
-  port: 443
-  type: vless
-  uuid: 52d0b94b-dc57-4344-9376-4d7c74dde267
-  tls: true
-  tfo: false
-  flow: xtls-rprx-vision
-  skip-cert-verify: true
-  reality-opts:
-    public-key: e1beBiMjrdapDLRqDbOpKDFxJNMc6PsK4jCTNlfIOwU
-    short-id: bd4d01addd9e9d51
-  servername: www.17173.com
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
-- name: 🇹🇼 台湾|@ripaojiedian
-  server: 104.192.82.14
-  port: 443
-  type: vless
-  uuid: ce230b1c-49bf-4768-a504-bfef48cbf689
-  tls: true
-  tfo: false
-  flow: xtls-rprx-vision
-  skip-cert-verify: true
-  reality-opts:
-    public-key: k-AA9X2MUfS1okFJce-5Cxv8FR3Jg0WwCpM8rs8Ul1M
-    short-id: 664f6c2dcbea3b3d
-  servername: www.apple.com
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
 - name: 🇺🇸 美国5|@ripaojiedian
   server: 172.67.190.164
   port: 443
@@ -3283,6 +3279,42 @@ proxies:
     path: /hls/cctv5phd.m3u8
     headers:
       Host: guanwang.awsno.com
+  udp: true
+- name: 🇩🇪 德国|@ripaojiedian
+  server: 94.103.90.148
+  port: 8111
+  type: vless
+  uuid: 368f7f2a-6d52-44ad-88a4-da5a8f6c29f7
+  tls: true
+  alpn:
+  - http/1.1
+  tfo: false
+  skip-cert-verify: true
+  servername: cascade-va304.axolab.org
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /pilot-ws
+    headers:
+      Host: cascade-va304.axolab.org
+    v2ray-http-upgrade: false
+  udp: true
+- name: 🇨🇦 加拿大|@ripaojiedian
+  server: anecdotal-part.video-streams.org
+  port: 443
+  type: vless
+  uuid: 90e2a611-00c9-48b5-b101-7e0fc7a77438
+  tls: true
+  tfo: false
+  skip-cert-verify: true
+  servername: anecdotal-part.video-streams.org
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: anecdotal-part.video-streams.org
+    v2ray-http-upgrade: false
   udp: true
 - name: SS-加拿大>英国-NF解锁英国地区非自制剧-ChatGPT-144.217.164.29:12000
   type: ss
@@ -3554,59 +3586,76 @@ proxies:
       HOST: cg1c14.waimaojd.com
 - name: 美国+V2CROSS.COM
   type: vless
-  server: 68.67.199.70
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  server: cst2423asjhdwgajas.0816bet.top
+  port: 443
+  uuid: 0656dfce-6bdc-4dec-8c0b-c4a1291678e6
   udp: true
   flow: xtls-rprx-vision
   tls: true
-  servername: cloudflare.com
+  servername: e-business.co.jp
   reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
+    public-key: PSZE2TrEOaMG-k4h-Q7k3891yIn0FY8BOedBnscnPC8
+    short-id: 0a8659461d
   client-fingerprint: chrome
-- name: 法国+V2CROSS.COM
+- name: '美国+V2CROSS.COM #2'
   type: vless
-  server: 185.126.66.103
-  port: 8444
-  uuid: 68e18236-7c1d-4649-b7a1-34a530e50b16
-  udp: true
-  tls: true
-  servername: ru-366-72e2.tunel-to-russia.site
-- name: '美国+V2CROSS.COM #3'
-  type: vless
-  server: 132.243.65.220
+  server: 143.203.216.2
   port: 8443
-  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
-  udp: true
-  tls: true
-  servername: ee3.relayhub.icu
-- name: '美国+V2CROSS.COM #4'
-  type: vless
-  server: 199.19.77.70
-  port: 443
-  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
+  uuid: ec25f1e3-9a28-4222-ab0e-1f2d8ac8d426
   udp: true
   flow: xtls-rprx-vision
   tls: true
-  servername: da1c91t.es2.hopnode.icu
+  servername: max.ru
   reality-opts:
-    public-key: DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ
-    short-id: 495b02e4ce9bacd3
-  client-fingerprint: firefox
-- name: 法国+国际航空电讯集团公司(SITA)
+    public-key: EVrXNyxaF7gfm8gWVr8UtMOAluOn3nmZfKxPQn-5Fj0
+    short-id: ddb96e4b4dc953d5
+  client-fingerprint: qq
+- name: 巴西+V2CROSS.COM
   type: vless
-  server: 57.128.159.177
+  server: 177.202.71.170
   port: 443
-  uuid: 0574bf4a-8d71-4eb0-898c-e0505d2bcd06
+  uuid: 06285b43-b428-4512-9e49-715154406d4a
   udp: true
   flow: xtls-rprx-vision
   tls: true
-  servername: www.cloudflare.com
+  servername: plcdn-a1.msemse.ru
   reality-opts:
-    public-key: ZxEUAHeyhwAY6Pd_mYrDmXvLLpIWYrDreKMRoEa6A3k
-    short-id: 91caff7495c0
+    public-key: 0pHfu_qLUW9ZwWoc-XD86zA3eunem5_xCptVmBs3lTA
+    short-id: 58b281371fb21d07
   client-fingerprint: chrome
+- name: 德国+V2CROSS.COM
+  type: vless
+  server: 194.242.46.101
+  port: 443
+  uuid: 06285b43-b428-4512-9e49-715154406d4a
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: buchacloud.msemse.ru
+  reality-opts:
+    public-key: O9yxLy77NJhH6PTE3WpGepSfyHFrZ2lodsQ4hgJ6mWE
+    short-id: 15a718e184b318cd
+  client-fingerprint: firefox
+- name: 乌克兰+V2CROSS.COM
+  type: vless
+  server: 91.196.163.185
+  port: 443
+  uuid: fda89998-7e9a-4494-857a-cd0d00661b58
+  udp: true
+  network: ws
+  ws-opts:
+    path: /cdn-cgi/ws
+    headers:
+      Host: uk1.connectsuite.org
+  tls: true
+  servername: uk1.connectsuite.org
+- name: '美国+V2CROSS.COM #3'
+  type: ss
+  server: 172.99.189.26
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 法国+AMEN网络
   type: vless
   server: 85.10.147.85
@@ -3620,6 +3669,25 @@ proxies:
     public-key: 0fJjHaM598JLiE4O9esOI71L2kbend4mid_FxgVEfmA
     short-id: 7c41e6ab7c162a95
   client-fingerprint: chrome
+- name: '德国+V2CROSS.COM #2'
+  type: vless
+  server: uk.soonteam.online
+  port: 443
+  uuid: 84bee45a-6ccc-446b-8bf1-65cbc04bbe77
+  udp: true
+  tls: true
+  servername: mongodb.com
+  reality-opts:
+    public-key: sXkN3GZh4w2kdsiTrskKEqvZw-CfSIv8M6XHKBzbYj8
+    short-id: 3c139a393c813a
+  client-fingerprint: chrome
+- name: 新西兰+V2CROSS.COM
+  type: ss
+  server: 202.50.253.110
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - alpn:
   - h3
   auth-str: dongtaiwang.com
@@ -3654,24 +3722,12 @@ proxies:
   skip-cert-verify: true
   tls: false
   type: hysteria2
-- name: '@monix_shop8 🇰🇿'
-  obfs: salamander
-  obfs-password: aef2161e904b6499eb1f8dbe880f344f293f59dcb8ca667b
-  password: '1798670539'
+- name: 🚹97@v2ray_configs_pools
+  password: 2c366360-0333-4738-9423-6d5b378e3594
   port: 443
-  server: 84.38.185.57
-  skip-cert-verify: false
-  sni: kz2.lumacache.com
-  tls: false
-  type: hysteria2
-- name: 🇮🇹254896 | ⚡️Telegram = t.me/S...
-  obfs: salamander
-  obfs-password: 38db7215428a2328ac66f512b3782c7d
-  password: 28b48446ccb714a831ed40b9dbd845e9
-  port: 52446
-  server: 104.105.95.80
+  server: 108.181.9.242
   skip-cert-verify: true
-  sni: api.push.apple.com
+  sni: iosapps.itunes.apple.com
   tls: false
   type: hysteria2
 - alpn:
@@ -3684,16 +3740,6 @@ proxies:
   server: dl.shayanshopsoftnew.ir
   skip-cert-verify: false
   sni: dl.shayanshopsoftnew.ir
-  tls: false
-  type: hysteria2
-- name: 🇩🇪254894 | ⚡️Telegram = t.me/S...
-  obfs: salamander
-  obfs-password: DuyU1j1JaA426Xyo3yowNl1BWmghYQC2
-  password: 582a847f01e579fdf56d299f5ea7e080bb40988b434bd5b63c6f36175d2742fe
-  port: 31443
-  server: 172.104.203.43
-  skip-cert-verify: true
-  sni: api.push.apple.com
   tls: false
   type: hysteria2
 - name: vpnbaz
@@ -3726,6 +3772,14 @@ proxies:
   sni: dash.mahdighofran.xyz
   tls: false
   type: hysteria2
+- name: 🚹100@v2ray_configs_pools
+  password: AJ02ZEa6nTedX4HpVsdk
+  port: 8444
+  server: 176.122.142.220
+  skip-cert-verify: true
+  sni: www.lovelive-anime.jp
+  tls: false
+  type: hysteria2
 - name: 🩵+@Azarakhsh_Proxy+🩷
   obfs: salamander
   obfs-password: KevinZakarian
@@ -3734,6 +3788,15 @@ proxies:
   server: 179.61.132.96
   skip-cert-verify: true
   sni: 179.61.132.96
+  tls: false
+  type: hysteria2
+- name: 👽8@oneclickvpnkeys
+  obfs: salamander
+  obfs-password: SalamanderNL2026
+  password: NL2026hy
+  port: 8443
+  server: 147.45.149.88
+  sni: nl.nobelchat.ru
   tls: false
   type: hysteria2
 - name: '@prrofile_purple | ViP ⚡'
@@ -3749,7 +3812,7 @@ proxies:
 - name: Telegram@vpnjey
   obfs: salamander
   obfs-password: Telegram@vpnjey
-  password: VpnjeY
+  password: VpnjEY
   port: 36264
   server: 179.61.138.145
   skip-cert-verify: true
@@ -3757,6 +3820,26 @@ proxies:
   tls: false
   type: hysteria2
 - name: 'Telegram@vpnjey #1'
+  obfs: salamander
+  obfs-password: Telegram@vpnjey
+  password: VpnjEY
+  port: 5707
+  server: 2a0f:5707:aaf1:11a6::1
+  skip-cert-verify: true
+  sni: de2.jey.cc.cd
+  tls: false
+  type: hysteria2
+- name: 'Telegram@vpnjey #2'
+  obfs: salamander
+  obfs-password: Telegram@vpnjey
+  password: VpnjeY
+  port: 36264
+  server: 179.61.138.145
+  skip-cert-verify: true
+  sni: de2.jey.cc.cd
+  tls: false
+  type: hysteria2
+- name: 'Telegram@vpnjey #3'
   obfs: salamander
   obfs-password: Telegram@vpnjey
   password: VpnjeY
@@ -3811,13 +3894,6 @@ proxies:
   tls: false
   type: hysteria2
 - name: '@OutlineReleasedKey #5'
-  password: b652305a-0c63-4527-8cb3-0ea582076124
-  port: 2443
-  server: 51.81.87.73
-  sni: rs6.freeguard.org
-  tls: false
-  type: hysteria2
-- name: '@OutlineReleasedKey #6'
   password: d4ca9415f0eac7897472e1e5b86d2e96
   port: 443
   server: promo.betust.net
@@ -3834,24 +3910,15 @@ proxies:
   sni: cn2-1.biuioi.eu.org
   tls: false
   type: hysteria2
-- name: '@WallWeb Enzonic 🇫🇷 France Rou...'
+- alpn:
+  - h3
+  name: '@monix_shop8 🔥'
   obfs: salamander
-  obfs-password: HR2Dh9ApVDAaAUqv3LSGpSfG
-  password: frRpTvTxsCwm4vWGz88LMgoe
-  port: 21401
-  server: 51.254.243.107
-  skip-cert-verify: false
-  sni: eu1.px.enzonic.com
-  tls: false
-  type: hysteria2
-- name: '@WallWeb Enzonic 🇫🇷 France Rou... #1'
-  obfs: salamander
-  obfs-password: HR2Dh9ApVDAaAUqv3LSGpSfG
-  password: frRpTvTxsCwm4vWGz88LMgoe
-  port: 21401
-  server: eu1.px.enzonic.com
-  skip-cert-verify: false
-  sni: eu1.px.enzonic.com
+  obfs-password: pv89kly46rg8hhfu
+  password: e99789c6898d4203bcd49ffa4f1aa6c4
+  port: 59591
+  server: 88.210.10.197
+  sni: ''
   tls: false
   type: hysteria2
 - name: 美国 001
@@ -3994,149 +4061,128 @@ proxies:
     headers:
       Host: jiangjc.pages.dev
     path: /
-- name: 🇨🇦CA-178.93.212.171-0351
-  type: ss
-  server: 178.93.212.171
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇦CA-178.93.212.216-0177
-  type: ss
-  server: 178.93.212.216
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸US-76.9.109.72-5747
+- name: 🇺🇸US-76.9.109.72-0149
   type: ss
   server: 76.9.109.72
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇺🇸US-76.9.109.63-5746
+- name: 🇨🇦CA-178.93.212.189-0206
   type: ss
-  server: 76.9.109.63
+  server: 178.93.212.189
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇨🇦CA-178.93.212.234-0198
+- name: 🇺🇸US-157.254.25.9-0187
   type: ss
-  server: 178.93.212.234
+  server: 157.254.25.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇨🇦CA-178.93.212.126-0167
-  type: ss
-  server: 178.93.212.126
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸US-40.27.216.27-0163
-  type: ss
-  server: 40.27.216.27
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸US-40.27.216.63-5752
+- name: 🇺🇸US-40.27.216.63-0200
   type: ss
   server: 40.27.216.63
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇨🇦CA-178.93.212.162-0186
+- name: 🇺🇸US-188.208.49.18-0188
+  type: ss
+  server: 188.208.49.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇦CA-178.93.212.225-0165
+  type: ss
+  server: 178.93.212.225
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸US-40.27.216.45-0195
+  type: ss
+  server: 40.27.216.45
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇦CA-178.93.212.162-0176
   type: ss
   server: 178.93.212.162
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇨🇦CA-178.93.212.207-0278
+- name: 🇨🇦CA-178.93.212.144-0199
   type: ss
-  server: 178.93.212.207
+  server: 178.93.212.144
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇺🇸US-40.27.216.81-0162
+- name: 🇨🇦CA-178.93.212.171-0177
   type: ss
-  server: 40.27.216.81
+  server: 178.93.212.171
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇺🇸US-76.9.109.18-5777
-  type: ss
-  server: 76.9.109.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸US-23.108.41.72-0189
+- name: 🇺🇸US-23.108.41.72-0154
   type: ss
   server: 23.108.41.72
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇺🇸US-76.9.109.54-0221
+- name: 🇺🇸US-216.122.186.45-0147
   type: ss
-  server: 76.9.109.54
+  server: 216.122.186.45
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇺🇸US-40.27.216.18-5755
+- name: 🇨🇦CA-178.93.212.234-0167
   type: ss
-  server: 40.27.216.18
+  server: 178.93.212.234
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇺🇸US-76.9.109.45-0173
+- name: 🇺🇸US-76.9.109.18-0150
   type: ss
-  server: 76.9.109.45
+  server: 76.9.109.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇺🇸US-76.9.109.81-0179
+- name: 🇺🇸US-40.27.216.27-0210
   type: ss
-  server: 76.9.109.81
+  server: 40.27.216.27
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇺🇸US-40.27.216.72-0172
+- name: 🇺🇸US-40.27.216.54-0204
+  type: ss
+  server: 40.27.216.54
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇦CA-178.93.212.216-0163
+  type: ss
+  server: 178.93.212.216
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸US-40.27.216.72-0198
   type: ss
   server: 40.27.216.72
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇦CA-178.93.212.135-0192
-  type: ss
-  server: 178.93.212.135
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸US-76.9.109.27-0196
-  type: ss
-  server: 76.9.109.27
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇦CA-178.93.212.144-0181
-  type: ss
-  server: 178.93.212.144
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -4148,58 +4194,93 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇺🇸US-152.233.5.163-0170
+- name: 🇺🇸US-40.27.216.18-0184
   type: ss
-  server: 152.233.5.163
+  server: 40.27.216.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇺🇸US-76.9.109.9-0171
+- name: 🇺🇸US-76.9.109.45-0153
+  type: ss
+  server: 76.9.109.45
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸US-76.9.109.27-0157
+  type: ss
+  server: 76.9.109.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸US-62.169.132.9-0192
+  type: ss
+  server: 62.169.132.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸US-76.9.109.9-0156
   type: ss
   server: 76.9.109.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇨🇦CA-178.93.212.189-0168
-  type: ss
-  server: 178.93.212.189
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸US-40.27.216.45-0188
-  type: ss
-  server: 40.27.216.45
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸US-188.208.49.18-0178
-  type: ss
-  server: 188.208.49.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸US-40.27.216.9-0180
+- name: 🇺🇸US-40.27.216.9-0193
   type: ss
   server: 40.27.216.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇲🇽MX-151.242.20.27-0205
+- name: 🇺🇸US-76.9.109.63-0164
   type: ss
-  server: 151.242.20.27
+  server: 76.9.109.63
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇨🇦CA-178.93.212.225-0182
+- name: 🇲🇽MX-151.242.20.18-0171
   type: ss
-  server: 178.93.212.225
+  server: 151.242.20.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸US-40.27.216.81-0191
+  type: ss
+  server: 40.27.216.81
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇲🇽MX-151.242.20.9-0155
+  type: ss
+  server: 151.242.20.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇦CA-178.93.212.108-0166
+  type: ss
+  server: 178.93.212.108
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇦CA-178.93.212.126-0170
+  type: ss
+  server: 178.93.212.126
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸US-185.122.130.9-0158
+  type: ss
+  server: 185.122.130.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -4412,136 +4493,133 @@ proxy-groups:
   - JP-HTTP-03
   - JP-HTTP-04
   - JP-HTTP-05
-  - JP-HTTP-06
-  - NL-HTTP-01
   - DE-HTTP-01
-  - NL-HTTP-02
-  - NL-HTTP-03
   - DE-HTTP-02
-  - NL-HTTP-04
-  - NL-HTTP-05
-  - US-HTTP-01
-  - RS-HTTP-01
-  - NL-HTTP-06
-  - NL-HTTP-07
-  - US-HTTP-02
   - AT-HTTP-01
+  - DE-HTTP-03
+  - DE-HTTP-04
+  - DE-HTTP-05
+  - DE-HTTP-06
+  - NL-HTTP-01
+  - NL-HTTP-02
+  - PL-HTTP-01
+  - NL-HTTP-03
+  - FR-HTTP-01
+  - NL-HTTP-04
+  - US-HTTP-01
+  - US-HTTP-02
   - US-HTTP-03
   - US-HTTP-04
-  - US-HTTP-05
-  - NL-HTTP-09
   - US-HTTP-06
-  - DE-HTTP-03
-  - NL-HTTP-11
   - US-HTTP-07
-  - DE-HTTP-04
-  - PL-HTTP-01
   - US-HTTP-08
   - US-HTTP-09
   - US-HTTP-10
-  - DE-HTTP-05
-  - US-HTTP-11
+  - NL-HTTP-05
+  - NL-HTTP-06
+  - US-HTTP-13
+  - NL-HTTP-07
+  - US-HTTP-16
+  - NL-HTTP-08
+  - FR-HTTP-02
   - 🇦🇪[www.v2nodes.com] vless-AE-1...
   - 🇰🇷[www.v2nodes.com] vless-KR
   - 🇸🇬[www.v2nodes.com] vless-SG-3...
   - '🇸🇬[www.v2nodes.com] vless-SG-3... #1'
-  - '🇩🇪 德国 | DEU #1'
   - 🏳[www.v2nodes.com] vless-
-  - '🇩🇪[www.v2nodes.com] vless-DE-1... #1'
-  - '🏳[www.v2nodes.com] vless- #1'
+  - '🇩🇪 德国 | DEU #1'
+  - '🏳[www.v2nodes.com] vless- #2'
+  - 🇩🇪[www.v2nodes.com] vless-DE-1...
+  - '🏳[www.v2nodes.com] vless- #3'
   - '🇫🇷[www.v2nodes.com] vless-FR-1... #2'
-  - '🇬🇧 英国 | GBR #4'
-  - '🇬🇧[www.v2nodes.com] vless-GB-1... #2'
-  - 🇭🇰HK_1|1.1MB/s
+  - '🏳[www.v2nodes.com] vless- #4'
+  - '🇬🇧[www.v2nodes.com] vless-GB-1... #1'
+  - '🇭🇰[www.v2nodes.com] vless-HK-1... #1'
   - 🇯🇵[www.v2nodes.com] vless-JP-1...
   - '🇰🇷 韩国 | KOR #2'
   - 🇱🇻[www.v2nodes.com] vless-LV-1...
-  - '🇳🇱[www.v2nodes.com] vless-NL-1... #1'
+  - '🇳🇱[www.v2nodes.com] vless-NL-1... #2'
   - '🇸🇪[www.v2nodes.com] vless-SE-1... #1'
   - '🇸🇬[www.v2nodes.com] vless-SG-1... #1'
   - '🇸🇬[www.v2nodes.com] vless-SG-1... #2'
   - '🇸🇬[www.v2nodes.com] vless-SG-1... #3'
-  - '🇸🇬[www.v2nodes.com] vless-SG-1... #4'
-  - '🇸🇬[www.v2nodes.com] vless-SG-1... #6'
+  - 🇸🇬[www.v2nodes.com] vless-SG-7...
   - 🇹🇭[www.v2nodes.com] vless-TH-1...
   - '🇻🇳[www.v2nodes.com] vless-VN-1... #1'
   - 🇦🇱[www.v2nodes.com] ss-AL-1490...
-  - 🏳[www.v2nodes.com] ss-
+  - 🇦🇹[www.v2nodes.com] ss-AT-1614...
   - 🇦🇺[www.v2nodes.com] ss-AU-1626...
-  - '🏳[www.v2nodes.com] ss- #1'
+  - 🏳[www.v2nodes.com] ss-
   - 🇧🇪[www.v2nodes.com] ss-BE-1625...
   - 🇨🇦[www.v2nodes.com] ss-CA-1626...
   - '🇨🇦[www.v2nodes.com] ss-CA-1626... #1'
   - 🇨🇦[www.v2nodes.com] ss-CA-1625...
+  - '🏳[www.v2nodes.com] ss- #1'
   - '🇨🇦[www.v2nodes.com] ss-CA-1625... #1'
   - '🇨🇦[www.v2nodes.com] ss-CA-1625... #2'
-  - '🇨🇦[www.v2nodes.com] ss-CA-1625... #3'
   - '[freeSub#034] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_e6ed9bec'
-  - '[freeSub#035] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_b04d8b50'
-  - CA - zhuhai.uk
-  - JP - zhuhai.uk
-  - JP - zhuhai.uk 02
-  - NL - zhuhai.uk
-  - JP - zhuhai.uk 03
-  - DE - zhuhai.uk
-  - NL - zhuhai.uk 02
-  - JP - zhuhai.uk 04
-  - FR - zhuhai.uk
-  - ES - zhuhai.uk
-  - NL - zhuhai.uk 04
-  - JP - zhuhai.uk 05
-  - NL - zhuhai.uk 05
-  - AL - zhuhai.uk
-  - IN - zhuhai.uk
-  - NL - zhuhai.uk 07
   - US - zhuhai.uk
+  - TH - zhuhai.uk
+  - TH - zhuhai.uk 02
   - US - zhuhai.uk 02
-  - NL - zhuhai.uk 08
-  - NL - zhuhai.uk 09
+  - US - zhuhai.uk 03
   - HK - zhuhai.uk
-  - HK - zhuhai.uk 02
-  - KR - zhuhai.uk
-  - KR - zhuhai.uk 02
-  - SG - zhuhai.uk
-  - SG - zhuhai.uk 02
-  - US - zhuhai.uk 05
   - US - zhuhai.uk 04
+  - SG - zhuhai.uk
+  - US - zhuhai.uk 06
+  - US - zhuhai.uk 07
+  - DE - zhuhai.uk 02
+  - DE - zhuhai.uk 03
+  - DE - zhuhai.uk 04
+  - SG - zhuhai.uk 02
+  - HK - zhuhai.uk 02
+  - SG - zhuhai.uk 03
+  - US - zhuhai.uk 08
+  - ID - zhuhai.uk
+  - TH - zhuhai.uk 03
+  - VN - zhuhai.uk
+  - PL - zhuhai.uk
+  - US - zhuhai.uk 10
+  - JP - zhuhai.uk
+  - KR - zhuhai.uk
+  - US - zhuhai.uk 11
   - CL - zhuhai.uk 01
   - DE - zhuhai.uk 01
-  - 🇹🇼_台湾_youtube@资源分享师_02
-  - 🇯🇵_日本_youtube@资源分享师_03
-  - 🇸🇬_新加坡_youtube@资源分享师_04
-  - 🇸🇬_新加坡_youtube@资源分享师_05
-  - 🇸🇬_新加坡_youtube@资源分享师_06
-  - 🇮🇳_印度_youtube@资源分享师_07
-  - 🇰🇷_韩国_youtube@资源分享师_08
-  - 🇯🇵_日本_youtube@资源分享师_09
-  - 🇭🇰_香港_youtube@资源分享师_10
-  - 🇯🇵_日本_youtube@资源分享师_12
-  - 🇺🇸_美国_youtube@资源分享师_13
-  - 🇺🇸_美国_youtube@资源分享师_14
-  - 🇺🇸_美国_youtube@资源分享师_15
-  - 🇺🇸_美国_youtube@资源分享师_16
-  - 🇺🇸_美国_youtube@资源分享师_18
-  - 🇯🇵_日本_youtube@资源分享师_19
-  - 🇯🇵_日本_youtube@资源分享师_20
-  - 🇺🇸_美国_youtube@资源分享师_21
-  - 🇩🇪_德国_youtube@资源分享师_22
-  - 🇺🇸_美国_youtube@资源分享师_23
-  - 🇩🇪_德国_youtube@资源分享师_24
-  - 🇺🇸_美国_youtube@资源分享师_25
-  - 🇺🇸_美国_youtube@资源分享师_26
-  - 🇸🇬_新加坡_youtube@资源分享师_27
-  - 🇺🇸_美国_youtube@资源分享师_28
-  - 🇭🇰_香港_youtube@资源分享师_29
-  - 🇺🇸_美国_youtube@资源分享师_30
-  - 🇺🇸_美国_youtube@资源分享师_31
-  - 🇨🇭_瑞士_youtube@资源分享师_33
-  - 🇯🇵_日本_youtube@资源分享师_35
-  - 🇺🇸_美国_youtube@资源分享师_36
-  - 🇺🇸_美国_youtube@资源分享师_37
-  - 🇺🇸_美国_youtube@资源分享师_38
-  - 🇺🇸_美国_youtube@资源分享师_39
+  - 🇰🇷_韩国_youtube@资源分享师_01
+  - 🇸🇬_新加坡_youtube@资源分享师_02
+  - 🇳🇱_荷兰_youtube@资源分享师_03
+  - 🇷🇺_俄罗斯_youtube@资源分享师_04
+  - 🇯🇵_日本_youtube@资源分享师_05
+  - 🇺🇸_美国_youtube@资源分享师_06
+  - 🇺🇸_美国_youtube@资源分享师_07
+  - 🇳🇱_荷兰_youtube@资源分享师_09
+  - 🇯🇵_日本_youtube@资源分享师_10
+  - 🇺🇸_美国_youtube@资源分享师_11
+  - youtube@资源分享师_12
+  - 🇰🇷_韩国_youtube@资源分享师_14
+  - youtube@资源分享师_15
+  - youtube@资源分享师_18
+  - 🇩🇪_德国_youtube@资源分享师_19
+  - 🇳🇱_荷兰_youtube@资源分享师_20
+  - 🇫🇮_芬兰_youtube@资源分享师_21
+  - 🇩🇪_德国_youtube@资源分享师_23
+  - 🇮🇪_爱尔兰_youtube@资源分享师_29
+  - 🇸🇬_新加坡_youtube@资源分享师_30
+  - 🇮🇪_爱尔兰_youtube@资源分享师_33
+  - 🇷🇺_俄罗斯_youtube@资源分享师_38
+  - 🇪🇪_爱沙尼亚_youtube@资源分享师_39
+  - 🇫🇷_法国_youtube@资源分享师_40
+  - 🇫🇷_法国_youtube@资源分享师_41
+  - 🇺🇸_美国_youtube@资源分享师_42
+  - 🇳🇱_荷兰_youtube@资源分享师_43
+  - 🇸🇨_塞舌尔_youtube@资源分享师_44
+  - 🇺🇸_美国_youtube@资源分享师_45
+  - 🇷🇺_俄罗斯_youtube@资源分享师_46
+  - 🇯🇵_日本_youtube@资源分享师_47
+  - 🇺🇸_美国_youtube@资源分享师_48
+  - 🇵🇱_波兰_youtube@资源分享师_50
+  - 🇩🇪_德国_youtube@资源分享师_51
+  - 🇺🇸_美国_youtube@资源分享师_52
   - 🇺🇸 美国 | TROJAN | 001
   - 🇨🇦 加拿大 | SS | 001
   - 🇳🇱 荷兰 | VMESS | 001
@@ -4562,7 +4640,6 @@ proxy-groups:
   - 🇺🇸 美国 | VLESS | 011
   - 🇺🇸 美国 | VLESS | 012
   - 🇺🇸 美国 | VLESS | 013
-  - 🇺🇸 美国 | VMESS | 001
   - 🇺🇸 美国 | VLESS | 014
   - 🇺🇸 美国 | VLESS | 015
   - 🇺🇸 美国 | VLESS | 016
@@ -4577,11 +4654,29 @@ proxy-groups:
   - 🇺🇸 美国 | VLESS | 026
   - 🇺🇸 美国 | VLESS | 027
   - 🇺🇸 美国 | VLESS | 028
-  - 🇫🇷FR - udptoos.com
-  - 🇹🇭TH - udptoos.com
   - 🇺🇸US - udptoos.com
+  - 🇲🇽MX - udptoos.com
   - '🇺🇸US - udptoos.com #2'
   - '🇺🇸US - udptoos.com #3'
+  - '🇺🇸US - udptoos.com #5'
+  - '🇲🇽MX - udptoos.com #2'
+  - '🇺🇸US - udptoos.com #7'
+  - '🇺🇸US - udptoos.com #8'
+  - '🇺🇸US - udptoos.com #9'
+  - '🇺🇸US - udptoos.com #10'
+  - '🇺🇸US - udptoos.com #11'
+  - 🇳🇱NL - udptoos.com
+  - '🇺🇸US - udptoos.com #12'
+  - '🇺🇸US - udptoos.com #13'
+  - '🇺🇸US - udptoos.com #14'
+  - '🇺🇸US - udptoos.com #15'
+  - '🇺🇸US - udptoos.com #16'
+  - '🇺🇸US - udptoos.com #17'
+  - '🇺🇸US - udptoos.com #18'
+  - '🇺🇸US - udptoos.com #19'
+  - '🇺🇸US - udptoos.com #20'
+  - '🇺🇸US - udptoos.com #21'
+  - 🇯🇵JP - udptoos.com
   - 🇦🇺 AU_01
   - 🇦🇺 AU_02
   - 🇦🇺AU_03
@@ -4596,7 +4691,7 @@ proxy-groups:
   - 🇩🇰DK_12
   - 🇩🇰DK_13
   - 🇩🇰DK_14
-  - 🇩🇰DK_15
+  - 🇩🇰DK_16
   - 🇩🇰DK_17
   - 🇩🇰DK_18
   - 🇩🇰DK_19
@@ -4616,8 +4711,8 @@ proxy-groups:
   - 🇪🇸ES_33
   - 🇬🇧 GB_34
   - 🇬🇧 GB_35
+  - 🇧🇷 巴西 | BRA 4
   - 🇧🇷 巴西 | BRA 9
-  - 🇩🇪 德国 | DEU 3
   - 🇩🇪 德国 | DEU 4
   - 🇩🇪 德国 | DEU 5
   - 🇪🇸 西班牙 | ESP
@@ -4630,7 +4725,6 @@ proxy-groups:
   - 🇯🇵 日本 | JPN 3
   - 🇰🇷 韩国 | KOR
   - 🇰🇷 韩国 | KOR 3
-  - 🇳🇱 荷兰 | NLD
   - 🇳🇱 荷兰 | NLD 2
   - 🇸🇦 SA_259
   - 🇸🇬 新加坡 | SGP
@@ -4655,8 +4749,8 @@ proxy-groups:
   - '防范境外势力渗透 #7'
   - '防范境外势力渗透 #8'
   - '防范境外势力渗透 #9'
-  - '🇨🇦[www.v2nodes.com] ss-CA-1625... #3 #2'
   - '🇨🇦[www.v2nodes.com] ss-CA-1625... #4'
+  - '🇨🇦[www.v2nodes.com] ss-CA-1625... #5'
   - '🏳[www.v2nodes.com] ss- #2'
   - 🇨🇦[www.v2nodes.com] ss-CA-1538...
   - 🇨🇭[www.v2nodes.com] ss-CH-1626...
@@ -4666,28 +4760,21 @@ proxy-groups:
   - 🇨🇿[www.v2nodes.com] ss-CZ-1625...
   - 🇩🇪[www.v2nodes.com] ss-DE-1627...
   - 🇩🇪[www.v2nodes.com] ss-DE-1626...
-  - '🏳[www.v2nodes.com] ss- #3'
   - '🇩🇪[www.v2nodes.com] ss-DE-1626... #1'
   - '🇩🇪[www.v2nodes.com] ss-DE-1626... #2'
-  - 🇺🇸 美国|@ripaojiedian
-  - 🇺🇸 美国2|@ripaojiedian
-  - 🇺🇸 美国3|@ripaojiedian
+  - '🇩🇪[www.v2nodes.com] ss-DE-1626... #3'
   - 🇯🇵 日本4|@ripaojiedian
   - 🇯🇵 日本|@ripaojiedian
   - 🇯🇵 日本1|@ripaojiedian
   - 🇯🇵 日本2|@ripaojiedian
   - 🇯🇵 日本3|@ripaojiedian
   - 🇯🇵 日本5|@ripaojiedian
-  - 🇩🇪 德国|@ripaojiedian
   - 🇺🇸 美国1|@ripaojiedian
   - 🇰🇷 韩国2|@ripaojiedian
   - 🇺🇸 美国4|@ripaojiedian
-  - 🇩🇪 德国2|@ripaojiedian
-  - 🇭🇰 香港|@ripaojiedian
-  - 🇯🇵 日本6|@ripaojiedian
-  - 🇰🇷 韩国|@ripaojiedian
-  - 🇹🇼 台湾|@ripaojiedian
   - 🇺🇸 美国5|@ripaojiedian
+  - 🇩🇪 德国|@ripaojiedian
+  - 🇨🇦 加拿大|@ripaojiedian
   - SS-加拿大>英国-NF解锁英国地区非自制剧-ChatGPT-144.217.164.29:12000
   - VMESS-未知>德国-NF解锁印度地区非自制剧-ChatGPT-TikTok-YouTube-547.rtxconfigz.shop:8080
   - VMESS-美国>日本-NF解锁日本地区非自制剧-ChatGPT-YouTube-t1.620720.xyz:8443
@@ -4715,36 +4802,39 @@ proxy-groups:
   - VMESS-美国-ChatGPT-TikTok-YouTube-cg1c04.waimaojd.com:443
   - VMESS-美国-ChatGPT-TikTok-YouTube-cg1c14.waimaojd.com:443
   - 美国+V2CROSS.COM
-  - 法国+V2CROSS.COM
+  - '美国+V2CROSS.COM #2'
+  - 巴西+V2CROSS.COM
+  - 德国+V2CROSS.COM
+  - 乌克兰+V2CROSS.COM
   - '美国+V2CROSS.COM #3'
-  - '美国+V2CROSS.COM #4'
-  - 法国+国际航空电讯集团公司(SITA)
   - 法国+AMEN网络
+  - '德国+V2CROSS.COM #2'
+  - 新西兰+V2CROSS.COM
   - 'https://a*******9.com #2'
   - 🇺🇸139909 | ⚡️Telegram = t.me/S...
   - '@OutlineReleasedKey'
   - '@OutlineReleasedKey #1'
-  - '@monix_shop8 🇰🇿'
-  - 🇮🇹254896 | ⚡️Telegram = t.me/S...
+  - 🚹97@v2ray_configs_pools
   - ' ⚜️Join ->[Telegram:tik7net_vp...'
-  - 🇩🇪254894 | ⚡️Telegram = t.me/S...
   - vpnbaz
   - Telegram:@v2rayng3
   - '@EXPRESSVPN_420'
+  - 🚹100@v2ray_configs_pools
   - 🩵+@Azarakhsh_Proxy+🩷
+  - 👽8@oneclickvpnkeys
   - '@prrofile_purple | ViP ⚡'
   - Telegram@vpnjey
   - 'Telegram@vpnjey #1'
+  - 'Telegram@vpnjey #2'
+  - 'Telegram@vpnjey #3'
   - '@KAFING_2'
   - '@KAFING_2 #2'
   - '@OutlineReleasedKey #2'
   - '@OutlineReleasedKey #3'
   - '@OutlineReleasedKey #4'
   - '@OutlineReleasedKey #5'
-  - '@OutlineReleasedKey #6'
   - '@zyzzzoao'
-  - '@WallWeb Enzonic 🇫🇷 France Rou...'
-  - '@WallWeb Enzonic 🇫🇷 France Rou... #1'
+  - '@monix_shop8 🔥'
   - 美国 001
   - 美国 002
   - IPV6 001
@@ -4755,36 +4845,38 @@ proxy-groups:
   - 美国 005
   - 美国 012
   - 美国 014
-  - 🇨🇦CA-178.93.212.171-0351
-  - 🇨🇦CA-178.93.212.216-0177
-  - 🇺🇸US-76.9.109.72-5747
-  - 🇺🇸US-76.9.109.63-5746
-  - 🇨🇦CA-178.93.212.234-0198
-  - 🇨🇦CA-178.93.212.126-0167
-  - 🇺🇸US-40.27.216.27-0163
-  - 🇺🇸US-40.27.216.63-5752
-  - 🇨🇦CA-178.93.212.162-0186
-  - 🇨🇦CA-178.93.212.207-0278
-  - 🇺🇸US-40.27.216.81-0162
-  - 🇺🇸US-76.9.109.18-5777
-  - 🇺🇸US-23.108.41.72-0189
-  - 🇺🇸US-76.9.109.54-0221
-  - 🇺🇸US-40.27.216.18-5755
-  - 🇺🇸US-76.9.109.45-0173
-  - 🇺🇸US-76.9.109.81-0179
-  - 🇺🇸US-40.27.216.72-0172
-  - 🇨🇦CA-178.93.212.135-0192
-  - 🇺🇸US-76.9.109.27-0196
-  - 🇨🇦CA-178.93.212.144-0181
+  - 🇺🇸US-76.9.109.72-0149
+  - 🇨🇦CA-178.93.212.189-0206
+  - 🇺🇸US-157.254.25.9-0187
+  - 🇺🇸US-40.27.216.63-0200
+  - 🇺🇸US-188.208.49.18-0188
+  - 🇨🇦CA-178.93.212.225-0165
+  - 🇺🇸US-40.27.216.45-0195
+  - 🇨🇦CA-178.93.212.162-0176
+  - 🇨🇦CA-178.93.212.144-0199
+  - 🇨🇦CA-178.93.212.171-0177
+  - 🇺🇸US-23.108.41.72-0154
+  - 🇺🇸US-216.122.186.45-0147
+  - 🇨🇦CA-178.93.212.234-0167
+  - 🇺🇸US-76.9.109.18-0150
+  - 🇺🇸US-40.27.216.27-0210
+  - 🇺🇸US-40.27.216.54-0204
+  - 🇨🇦CA-178.93.212.216-0163
+  - 🇺🇸US-40.27.216.72-0198
   - 🇺🇸US-176.116.32.9-0190
-  - 🇺🇸US-152.233.5.163-0170
-  - 🇺🇸US-76.9.109.9-0171
-  - 🇨🇦CA-178.93.212.189-0168
-  - 🇺🇸US-40.27.216.45-0188
-  - 🇺🇸US-188.208.49.18-0178
-  - 🇺🇸US-40.27.216.9-0180
-  - 🇲🇽MX-151.242.20.27-0205
-  - 🇨🇦CA-178.93.212.225-0182
+  - 🇺🇸US-40.27.216.18-0184
+  - 🇺🇸US-76.9.109.45-0153
+  - 🇺🇸US-76.9.109.27-0157
+  - 🇺🇸US-62.169.132.9-0192
+  - 🇺🇸US-76.9.109.9-0156
+  - 🇺🇸US-40.27.216.9-0193
+  - 🇺🇸US-76.9.109.63-0164
+  - 🇲🇽MX-151.242.20.18-0171
+  - 🇺🇸US-40.27.216.81-0191
+  - 🇲🇽MX-151.242.20.9-0155
+  - 🇨🇦CA-178.93.212.108-0166
+  - 🇨🇦CA-178.93.212.126-0170
+  - 🇺🇸US-185.122.130.9-0158
   - github.com/freefq - 俄罗斯  1
   - github.com/freefq - 印度  2
   - github.com/freefq - 印度  3
@@ -4828,35 +4920,30 @@ proxy-groups:
   - US-HTTP-02
   - US-HTTP-03
   - US-HTTP-04
-  - US-HTTP-05
   - US-HTTP-06
   - US-HTTP-07
   - US-HTTP-08
   - US-HTTP-09
   - US-HTTP-10
-  - US-HTTP-11
+  - US-HTTP-13
+  - US-HTTP-16
   - '[freeSub#034] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_e6ed9bec'
-  - '[freeSub#035] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_b04d8b50'
   - US - zhuhai.uk
   - US - zhuhai.uk 02
-  - US - zhuhai.uk 05
+  - US - zhuhai.uk 03
   - US - zhuhai.uk 04
-  - 🇺🇸_美国_youtube@资源分享师_13
-  - 🇺🇸_美国_youtube@资源分享师_14
-  - 🇺🇸_美国_youtube@资源分享师_15
-  - 🇺🇸_美国_youtube@资源分享师_16
-  - 🇺🇸_美国_youtube@资源分享师_18
-  - 🇺🇸_美国_youtube@资源分享师_21
-  - 🇺🇸_美国_youtube@资源分享师_23
-  - 🇺🇸_美国_youtube@资源分享师_25
-  - 🇺🇸_美国_youtube@资源分享师_26
-  - 🇺🇸_美国_youtube@资源分享师_28
-  - 🇺🇸_美国_youtube@资源分享师_30
-  - 🇺🇸_美国_youtube@资源分享师_31
-  - 🇺🇸_美国_youtube@资源分享师_36
-  - 🇺🇸_美国_youtube@资源分享师_37
-  - 🇺🇸_美国_youtube@资源分享师_38
-  - 🇺🇸_美国_youtube@资源分享师_39
+  - US - zhuhai.uk 06
+  - US - zhuhai.uk 07
+  - US - zhuhai.uk 08
+  - US - zhuhai.uk 10
+  - US - zhuhai.uk 11
+  - 🇺🇸_美国_youtube@资源分享师_06
+  - 🇺🇸_美国_youtube@资源分享师_07
+  - 🇺🇸_美国_youtube@资源分享师_11
+  - 🇺🇸_美国_youtube@资源分享师_42
+  - 🇺🇸_美国_youtube@资源分享师_45
+  - 🇺🇸_美国_youtube@资源分享师_48
+  - 🇺🇸_美国_youtube@资源分享师_52
   - 🇺🇸 美国 | TROJAN | 001
   - 🇺🇸 美国 | VLESS | 001
   - 🇺🇸 美国 | VLESS | 002
@@ -4871,7 +4958,6 @@ proxy-groups:
   - 🇺🇸 美国 | VLESS | 011
   - 🇺🇸 美国 | VLESS | 012
   - 🇺🇸 美国 | VLESS | 013
-  - 🇺🇸 美国 | VMESS | 001
   - 🇺🇸 美国 | VLESS | 014
   - 🇺🇸 美国 | VLESS | 015
   - 🇺🇸 美国 | VLESS | 016
@@ -4883,6 +4969,12 @@ proxy-groups:
   - 🇺🇸 美国 | VLESS | 022
   - 🇺🇸 美国 | VLESS | 024
   - 🇺🇸 美国 | VLESS | 025
+  - 🇺🇸 美国 | VLESS | 026
+  - 🇺🇸 美国 | VLESS | 027
+  - 🇺🇸 美国 | VLESS | 028
+  - 🇺🇸US - udptoos.com
+  - '🇺🇸US - udptoos.com #2'
+  - '🇺🇸US - udptoos.com #3'
   - 🌐 Global
   - DIRECT
 - name: ⚡ 自动优选
@@ -4892,64 +4984,64 @@ proxy-groups:
   - C🟠🇸🇬hos[🤖💬🔮🧩]_dokng.com_4b7d8a75
   - D🔴🇺🇸hos[🤖💬🔮🎵]_dokng.com_1db8b948
   - A🟢🇺🇸res[🤖💬🔮🧩]_dokng.com_0e08af6f
-  - D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_7e2a1103
-  - D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_cf54b49d
-  - JP-HTTP-05
-  - DE-HTTP-02
-  - US-HTTP-02
-  - DE-HTTP-03
+  - A🟢🇺🇸res[🤖💬🔮🧩]_dokng.com_c77efe76
+  - D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_dc6e4e95
+  - DE-HTTP-01
+  - NL-HTTP-01
+  - US-HTTP-01
   - US-HTTP-09
-  - '🇸🇬[www.v2nodes.com] vless-SG-3... #1'
-  - '🇬🇧[www.v2nodes.com] vless-GB-1... #2'
-  - '🇸🇪[www.v2nodes.com] vless-SE-1... #1'
-  - '🇻🇳[www.v2nodes.com] vless-VN-1... #1'
-  - '🇨🇦[www.v2nodes.com] ss-CA-1626... #1'
-  - CA - zhuhai.uk
-  - NL - zhuhai.uk 02
-  - AL - zhuhai.uk
-  - HK - zhuhai.uk
-  - US - zhuhai.uk 05
-  - 🇸🇬_新加坡_youtube@资源分享师_05
-  - 🇺🇸_美国_youtube@资源分享师_13
-  - 🇯🇵_日本_youtube@资源分享师_20
-  - 🇸🇬_新加坡_youtube@资源分享师_27
-  - 🇺🇸_美国_youtube@资源分享师_36
-  - 🇳🇱 荷兰 | VMESS | 001
-  - 🇺🇸 美国 | VLESS | 004
-  - 🇺🇸 美国 | VLESS | 010
-  - 🇺🇸 美国 | VLESS | 015
-  - 🇺🇸 美国 | VLESS | 022
-  - 🇹🇭TH - udptoos.com
-  - 🇦🇺AU_04
-  - 🇨🇳CN_10
-  - 🇩🇰DK_18
-  - 🇪🇸ES_25
-  - 🇪🇸ES_31
-  - 🇩🇪 德国 | DEU 4
-  - 🇯🇵 日本 | JPN
-  - 🇳🇱 荷兰 | NLD 2
-  - 🇺🇸 美国 | USA 6
-  - 防范境外势力渗透
-  - '防范境外势力渗透 #6'
-  - 🇨🇦[www.v2nodes.com] ss-CA-1538...
-  - 🇩🇪[www.v2nodes.com] ss-DE-1626...
-  - 🇺🇸 美国3|@ripaojiedian
-  - 🇩🇪 德国|@ripaojiedian
-  - 🇰🇷 韩国|@ripaojiedian
-  - SS-英国-NF解锁自制剧-ChatGPT-TikTok-146.19.49.251:443
-  - SS-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-92.118.112.101:9483
-  - VMESS-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-cg1c07.waimaojd.com:443
-  - VMESS-美国-ChatGPT-TikTok-YouTube-cg1c04.waimaojd.com:443
-  - 法国+国际航空电讯集团公司(SITA)
-  - 🇮🇹254896 | ⚡️Telegram = t.me/S...
+  - NL-HTTP-08
+  - '🇩🇪 德国 | DEU #1'
+  - '🇭🇰[www.v2nodes.com] vless-HK-1... #1'
+  - '🇸🇬[www.v2nodes.com] vless-SG-1... #2'
+  - 🇦🇺[www.v2nodes.com] ss-AU-1626...
+  - '🏳[www.v2nodes.com] ss- #1'
+  - US - zhuhai.uk 02
+  - DE - zhuhai.uk 02
+  - ID - zhuhai.uk
+  - US - zhuhai.uk 11
+  - 🇯🇵_日本_youtube@资源分享师_05
+  - 🇰🇷_韩国_youtube@资源分享师_14
+  - 🇩🇪_德国_youtube@资源分享师_23
+  - 🇫🇷_法国_youtube@资源分享师_41
+  - 🇺🇸_美国_youtube@资源分享师_48
+  - 🇬🇧 英国 | SS | 001
+  - 🇺🇸 美国 | VLESS | 005
+  - 🇺🇸 美国 | VLESS | 011
+  - 🇺🇸 美国 | VLESS | 018
+  - 🇺🇸 美国 | VLESS | 025
+  - '🇺🇸US - udptoos.com #3'
+  - '🇺🇸US - udptoos.com #11'
+  - '🇺🇸US - udptoos.com #17'
+  - 🇦🇺 AU_02
+  - 🇨🇦CA_09
+  - 🇩🇰DK_17
+  - 🇪🇸ES_23
+  - 🇪🇸ES_30
+  - 🇧🇷 巴西 | BRA 9
+  - 🇭🇰 香港 | HKG
+  - 🇸🇦 SA_259
+  - 🇺🇸 美国 | USA 7
+  - '防范境外势力渗透 #1'
+  - '防范境外势力渗透 #7'
+  - 🇨🇭[www.v2nodes.com] ss-CH-1626...
+  - '🇩🇪[www.v2nodes.com] ss-DE-1626... #1'
+  - 🇯🇵 日本3|@ripaojiedian
+  - 🇨🇦 加拿大|@ripaojiedian
+  - SS-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-71.19.148.143:443
+  - SS-英国-NF解锁加拿大地区非自制剧-ChatGPT-TikTok-YouTube-79.127.233.170:990
+  - VMESS-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-209.126.84.189:443
+  - 美国+V2CROSS.COM
+  - '德国+V2CROSS.COM #2'
+  - ' ⚜️Join ->[Telegram:tik7net_vp...'
   - '@prrofile_purple | ViP ⚡'
-  - '@OutlineReleasedKey #3'
-  - 美国 001
+  - '@OutlineReleasedKey #2'
+  - 美国 002
   - 美国 005
-  - 🇺🇸US-76.9.109.63-5746
-  - 🇺🇸US-40.27.216.81-0162
-  - 🇺🇸US-40.27.216.72-0172
-  - 🇺🇸US-76.9.109.9-0171
+  - 🇺🇸US-188.208.49.18-0188
+  - 🇺🇸US-216.122.186.45-0147
+  - 🇺🇸US-176.116.32.9-0190
+  - 🇺🇸US-76.9.109.63-0164
   - github.com/freefq - 俄罗斯  1
   - github.com/freefq - 广东省江门市移动 8
   url: https://www.gstatic.com/generate_204
